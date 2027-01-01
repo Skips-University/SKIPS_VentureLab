@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SKIPS Entrepreneurship Project – Brief</title>
+<style>
+:root{--ink:#1c2233;--muted:#5d6579;--line:#e4e2dc;--bg:#f7f5f0;--card:#fff;--navy:#1f2a44;--accent:#c8772e;--soft:#fbf3ea;--green:#2f8a57}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,sans-serif}
+#prog{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:9}
+.wrap{display:grid;grid-template-columns:250px minmax(0,780px);gap:48px;max-width:1120px;margin:0 auto;padding:40px 24px 100px}
+aside{position:sticky;top:30px;align-self:start;max-height:calc(100vh - 60px);overflow:auto;font-size:14px}
+aside b{display:block;font:600 13px/1 "Segoe UI";letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+aside a{display:block;padding:5px 10px;color:var(--ink);text-decoration:none;border-left:2px solid var(--line)}
+aside a:hover,aside a.on{border-left-color:var(--accent);color:var(--accent)}
+aside a.sub{padding-left:22px;font-size:13px;color:var(--muted)}
+h1{font:600 38px/1.15 Georgia,serif;margin:0 0 10px;color:var(--navy)}
+.lede{font-size:19px;color:var(--muted);margin:0 0 28px}
+h2{font:600 26px/1.25 Georgia,serif;color:var(--navy);margin:56px 0 14px;padding-top:8px;border-top:1px solid var(--line)}
+h3{font:600 18px/1.3 Georgia,serif;margin:26px 0 8px}
+p{margin:0 0 14px}
+.callout{background:var(--soft);border-left:4px solid var(--accent);padding:16px 20px;border-radius:6px;margin:20px 0;font-size:17px}
+.callout b{color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:14px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.card .n{font:600 13px "Segoe UI";color:var(--accent);letter-spacing:.05em}
+.card h4{margin:4px 0 6px;font:600 16px/1.3 Georgia,serif}
+.card p{margin:0;font-size:14px;color:var(--muted)}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin:3px 0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}
+.chips span{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:2px 11px;font-size:13.5px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:12px 0;overflow:hidden}
+summary{cursor:pointer;padding:16px 20px;font:600 17px/1.3 Georgia,serif;list-style:none;display:flex;gap:12px;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";color:var(--accent);font:700 18px "Segoe UI";width:14px}
+details[open] summary::before{content:"–"}
+summary small{margin-left:auto;font:13px "Segoe UI";color:var(--muted)}
+details .body{padding:0 22px 18px 46px}
+.file{display:inline-block;font:13px Consolas,monospace;background:#eef0f4;border-radius:5px;padding:2px 8px;color:var(--navy);text-decoration:none}
+a.file:hover{background:#dfe5f1}
+.tl{border-left:2px solid var(--line);margin-left:8px;padding-left:22px}
+.tl div{position:relative;margin-bottom:18px}
+.tl div::before{content:"";position:absolute;left:-29px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--card);border:2px solid var(--accent)}
+.tl b{display:block;color:var(--navy)}
+.status{font:600 11px "Segoe UI";padding:2px 8px;border-radius:10px;background:#eceef3;color:var(--muted);margin-left:8px;vertical-align:middle}
+.status.done{background:#dcf1e3;color:var(--green)}
+.check li{list-style:none;margin-left:-22px}
+.check li::before{content:"☐ ";color:var(--accent)}
+.layers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.layers .card{border-top:4px solid var(--navy)}
+.top-links{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.top-links a{font-size:14px;padding:7px 14px;border-radius:8px;background:var(--navy);color:#fff;text-decoration:none}
+.top-links a.alt{background:var(--card);color:var(--navy);border:1px solid var(--line)}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}aside{position:static;max-height:none}.layers{grid-template-columns:1fr}}
+@media print{aside,#prog,.top-links{display:none}.wrap{grid-template-columns:1fr}details{break-inside:avoid}details .body{display:block}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<div class="wrap">
+<aside>
+  <b>Contents</b>
+  <a href="#idea">The big idea</a>
+  <a href="#name">Name &amp; vision</a>
+  <a href="#layers">Three layers</a>
+  <a href="#benchmarks">Benchmark models</a>
+  <a href="#rules">Research rules</a>
+  <a href="#phases">The 10 phases</a>
+  <a class="sub" href="#p1">1 · University benchmark</a>
+  <a class="sub" href="#p2">2 · Startup programmes</a>
+  <a class="sub" href="#p3">3 · SKIPS curriculum</a>
+  <a class="sub" href="#p4">4 · Across disciplines</a>
+  <a class="sub" href="#p5">5 · International partners</a>
+  <a class="sub" href="#p6">6 · India &amp; Gujarat</a>
+  <a class="sub" href="#p7">7 · Incubation ecosystem</a>
+  <a class="sub" href="#p8">8 · Finance</a>
+  <a class="sub" href="#p9">9 · Student journey</a>
+  <a class="sub" href="#p10">10 · Final proposal</a>
+  <a href="#roadmap">Launch roadmap</a>
+  <a href="#deliverables">Deliverables</a>
+  <a href="#checklist">Quality checklist</a>
+  <a href="#stages">How we'll execute</a>
+  <a href="#sources">Priority sources</a>
+</aside>
+
+<main>
+<div class="top-links"><a href="13_Master_Research_Dashboard.html">Open research dashboard →</a><a class="alt" href="#stages">Where we are now</a></div>
+<h1>SKIPS School of Entrepreneurship &amp; Venture Creation</h1>
+<p class="lede">The project brief in one place: what we're building at SKIPS University, Ahmedabad, how we'll research it, and what we'll deliver.</p>
+
+<section id="idea">
+<h2>The big idea</h2>
+<p>This is more than adding an Entrepreneurship subject. The goal is an <b>entrepreneurship education and startup ecosystem</b> at SKIPS. Students from MBA, PGDM, B.Tech and other disciplines learn entrepreneurship, build real products, validate ideas, launch startups and connect with global startup ecosystems.</p>
+<div class="callout"><b>The key distinction:</b> students don't just <i>study</i> entrepreneurship. They go through the <i>complete startup journey</i>.</div>
+<h3>Five outcomes of the research</h3>
+<div class="grid">
+  <div class="card"><div class="n">01</div><h4>Global academic benchmarking</h4><p>100+ universities offering entrepreneurship, innovation and venture-creation courses.</p></div>
+  <div class="card"><div class="n">02</div><h4>Startup programme directory</h4><p>50+ accelerators, incubators and fellowships, including Y Combinator.</p></div>
+  <div class="card"><div class="n">03</div><h4>SKIPS curriculum</h4><p>3-month, 6-month and 3-trimester programmes for different student backgrounds.</p></div>
+  <div class="card"><div class="n">04</div><h4>Collaborations</h4><p>Universities, incubators, founders, VCs and international institutions to partner with.</p></div>
+  <div class="card"><div class="n">05</div><h4>Implementation blueprint</h4><p>Faculty, infrastructure, mentors, costs, assessments and student outcomes.</p></div>
+</div>
+</section>
+
+<section id="name">
+<h2>Name &amp; vision</h2>
+<div class="card">
+<p><b>Initiative:</b> SKIPS School of Entrepreneurship &amp; Venture Creation</p>
+<p><b>Academic area:</b> Entrepreneurship, Innovation &amp; Startup Development</p>
+<p><b>Flagship course:</b> From Idea to Enterprise – Entrepreneurship &amp; Venture Building</p>
+<p style="margin:0"><b>Vision:</b> Transform students from learners into opportunity seekers, innovators, founders and enterprise leaders.</p>
+</div>
+<h3>Alternative course titles</h3>
+<div class="chips"><span>Innovation, Entrepreneurship &amp; New Venture Creation</span><span>Startup Management &amp; Venture Development</span><span>Entrepreneurship, Product Innovation &amp; Business Creation</span><span>Applied Entrepreneurship &amp; Startup Ecosystem</span><span>Technology Entrepreneurship &amp; Venture Building</span></div>
+<p>Keep the school's name broad. Pick a course title that fits the university's academic regulations.</p>
+</section>
+
+<section id="layers">
+<h2>Three connected layers</h2>
+<p>Don't launch it as one common subject for everyone. Build three layers:</p>
+<div class="layers">
+  <div class="card"><div class="n">LAYER 1 · ACADEMIC</div><h4>Entrepreneurship as a course</h4><p>12-week foundation, 24-week venture building and a three-trimester advanced programme.</p></div>
+  <div class="card"><div class="n">LAYER 2 · PRACTICAL</div><h4>Pre-Incubation &amp; Venture Studio</h4><p>Teams form, build MVPs, meet customers, test products and work with mentors.</p></div>
+  <div class="card"><div class="n">LAYER 3 · GLOBAL</div><h4>SKIPS Global Startup Network</h4><p>YC, Techstars, Antler, IIT/IIM incubators, Dubai hubs, investors and international universities.</p></div>
+</div>
+<div class="callout"><b>Strongest recommendation:</b> the final student outcome should be a working product, a validated business opportunity or a credible startup proposal. It should not be a business plan written just for marks.</div>
+</section>
+
+<section id="benchmarks">
+<h2>Benchmark models to start from</h2>
+<p>These are starting points, not the limit of the research.</p>
+<div class="grid">
+  <div class="card"><h4>IIT Bombay – DSSE</h4><p>UG/PG entrepreneurship courses, incl. technology venture creation and AI for business.</p></div>
+  <div class="card"><h4>MIT Martin Trust Center</h4><p>Entrepreneurship education and action-learning courses.</p></div>
+  <div class="card"><h4>UC Berkeley Learn2Launch</h4><p>A practical, semester-long startup creation course.</p></div>
+  <div class="card"><h4>NPTEL – Incubation &amp; Entrepreneurship</h4><p>12-week academic model.</p></div>
+  <div class="card"><h4>O.P. Jindal – IDEATE Lab</h4><p>University-wide interdisciplinary venture-building ecosystem.</p></div>
+</div>
+</section>
+
+<section id="rules">
+<h2>Research rules</h2>
+<p>The research takes on seven roles at once: higher-education researcher, curriculum designer, ecosystem analyst, university–industry consultant, accelerator specialist, programme developer and financial planner. <b>Reference date: January 2027.</b></p>
+<div class="grid">
+  <div class="card"><h4>Use original sources</h4><p>Official sites, handbooks, catalogues, syllabi, brochures and government publications, ahead of third-party summaries.</p></div>
+  <div class="card"><h4>Never invent anything</h4><p>No made-up syllabus, session plan, partnership, fee, eligibility rule or deadline.</p></div>
+  <div class="card"><h4>Label the evidence</h4><p>Keep verified facts, reasonable interpretations and recommendations separate.</p></div>
+  <div class="card"><h4>Say what's missing</h4><p>Mark missing material as unavailable, capture the closest public information, and report any shortfall honestly.</p></div>
+  <div class="card"><h4>Record every URL and date</h4><p>Record the research date and the source's publication date, and download public PDFs.</p></div>
+  <div class="card"><h4>Hit the targets</h4><p>Don't stop at 10 or 20. Remove duplicates, flag outdated programmes and work in tracked batches.</p></div>
+</div>
+</section>
+
+<section id="phases">
+<h2>The 10 phases</h2>
+<p>Click a phase to expand it.</p>
+
+<details id="p1" open><summary>Phase 1 · Global academic benchmarking <small>100+ institutions</small></summary><div class="body">
+<p><b>Objective:</b> find and study at least 100 universities, colleges and business schools that teach entrepreneurship, innovation, startup management or venture creation.</p>
+<h3>Regional targets</h3>
+<div class="chips"><span>USA 30+</span><span>Europe 20+</span><span>India 20+</span><span>Middle East 10+</span><span>Singapore/HK/China/Asia 10+</span><span>Australia/Canada/other 10+</span></div>
+<h3>Starting list (to expand)</h3>
+<p>MIT, Stanford, Harvard, UC Berkeley, Babson, Wharton, Cornell, Columbia, Northwestern, Michigan, CMU, UT Austin · Imperial, Cambridge, Oxford, UCL, INSEAD, LBS, ETH Zurich, EPFL, TU Munich · NUS, NTU, HKUST · IIT Bombay, Delhi, Madras, Kanpur, Hyderabad · IIM Ahmedabad, Bangalore, Calcutta, Kozhikode · ISB, Ashoka, O.P. Jindal, EDII, Ahmedabad University.</p>
+<h3>Collected for each institution</h3>
+<div class="chips"><span>Name, country, city</span><span>Website</span><span>Entrepreneurship centre</span><span>Programme name &amp; type</span><span>Target students</span><span>Eligibility</span><span>Duration</span><span>Credits</span><span>Full curriculum</span><span>Modules</span><span>Week/session plan</span><span>Assignments &amp; projects</span><span>Venture-building requirement</span><span>Incubation / internships</span><span>Faculty &amp; mentors</span><span>Assessment</span><span>Final deliverables</span><span>Funding / investor access</span><span>Fees</span><span>Outcomes</span><span>International partners</span><span>Syllabus URL</span><span>Source URL</span><span>Research date</span><span>Lessons for SKIPS</span></div>
+<p><b>Go deeper than course titles:</b> gather syllabi, learning outcomes, session plans, teaching methods, exercises, project guidelines, rubrics, reading lists, case studies and student startup examples.</p>
+<p>Deliverable: <a class="file" href="01_Global_University_Entrepreneurship_Benchmark.xlsx">01_Global_University_Entrepreneurship_Benchmark.xlsx</a></p>
+</div></details>
+
+<details id="p2"><summary>Phase 2 · Startup programmes, accelerators &amp; fellowships <small>50+ programmes</small></summary><div class="body">
+<p><b>Objective:</b> find at least 50 recognised programmes that students, faculty and early-stage founders can access. Cover accelerators, incubators, fellowships, university programmes, venture builders, grants, competitions, challenges, founder communities, government schemes, deep-tech programmes and immersions.</p>
+<h3>Global starting list</h3>
+<p>Y Combinator, Techstars, 500 Global, Antler, Entrepreneur First, Plug and Play, MassChallenge, SOSV, Berkeley SkyDeck, StartX, MIT delta v, MIT Sandbox, Harvard i-lab, Founder Institute, On Deck, HAX, IndieBio, Google for Startups, Microsoft for Startups, AWS Activate, NVIDIA Inception, Startupbootcamp, Creative Destruction Lab, Village Capital, VentureWell, NSF I-Corps, Rice Alliance, Seedstars, Draper University.</p>
+<h3>India &amp; Middle East</h3>
+<p>Startup India, Atal Innovation Mission, NIDHI, iCreate, CIIE.CO, NSRCEL, SINE IIT Bombay, IIT Madras Incubation Cell, T-Hub, Kerala Startup Mission, IIM Calcutta Innovation Park and Gujarat incubators. In the Middle East, programmes in Dubai, Abu Dhabi, Saudi Arabia, Qatar and Bahrain.</p>
+<h3>How SKIPS can take part (classification)</h3>
+<ol type="A"><li>Students can apply directly</li><li>Needs an existing startup or founding team</li><li>Faculty/university institutional collaboration</li><li>University becomes an ecosystem partner</li><li>Funding or investment</li><li>International immersion or exchange</li></ol>
+<h3>Y Combinator deep dive</h3>
+<p>How YC works, selection criteria, application, interview, founder expectations, structure, mentorship, funding and equity, Demo Day, alumni, success stories, <b>what students should achieve before applying</b>, and <b>how SKIPS can prepare them</b>. Plus 10 similar programmes.</p>
+<p>Deliverable: <a class="file" href="02_Global_Accelerators_Incubators_and_Startup_Programs.xlsx">02_Global_Accelerators_Incubators_and_Startup_Programs.xlsx</a></p>
+</div></details>
+
+<details id="p3"><summary>Phase 3 · The SKIPS curriculum <small>3 formats</small></summary><div class="body">
+<p>The course is interdisciplinary and <b>doesn't assume anyone can code or knows business</b>. MBA students bring strategy and markets. PGDM students bring management, marketing, finance and operations. B.Tech students bring engineering and prototyping. Students from other streams bring domain knowledge, research and creativity.</p>
+<div class="grid">
+  <div class="card"><div class="n">PROGRAMME A · 12 WEEKS</div><h4>Entrepreneurship Foundation</h4><p>From a real problem to a validated idea and an initial prototype.</p></div>
+  <div class="card"><div class="n">PROGRAMME B · 24 WEEKS</div><h4>Startup &amp; Venture Building</h4><p>Tested MVP, first customers and an investor-ready proposition. Students must build something real.</p></div>
+  <div class="card"><div class="n">PROGRAMME C · 3 TRIMESTERS</div><h4>Venture Creation</h4><p>T1 Discover &amp; Validate → T2 Build &amp; Launch → T3 Grow &amp; Fundraise → Demo Day.</p></div>
+</div>
+<h3>Programme B covers</h3>
+<div class="chips"><span>Foundations</span><span>Opportunity discovery</span><span>Design thinking</span><span>Customer interviews</span><span>Market research</span><span>Competitors</span><span>Business models</span><span>Product development</span><span>AI &amp; no-code building</span><span>Prototyping</span><span>Marketing &amp; branding</span><span>Sales</span><span>Financial modelling</span><span>Unit economics</span><span>Legal structure</span><span>Registration</span><span>IPR &amp; patents</span><span>Funding</span><span>Pitch decks</span><span>Investor communication</span><span>Go-to-market</span><span>Operations</span><span>Growth</span></div>
+<h3>Every session includes</h3>
+<p>Title, duration, learning outcome, pre-class prep, faculty explanation, real-world example, hands-on exercise, group activity, assignment, assessment, and reading links.</p>
+<h3>Assessment: practical, not exam-only</h3>
+<p>Problem discovery → customer interviews → market research → business model → MVP → user testing → prototype demo → sales experiments → financial plan → final pitch, each with a detailed marks rubric.</p>
+<p>One common foundation with role-based pathways for MBA, PGDM, B.Tech and other students, not four separate programmes.</p>
+<p>Deliverables: <a class="file" href="05_Three_Month_Entrepreneurship_Curriculum.xlsx">05</a> <a class="file" href="06_Six_Month_Startup_Venture_Building_Curriculum.xlsx">06</a> <a class="file" href="07_Three_Trimester_Venture_Creation_Curriculum.xlsx">07</a> <a class="file" href="08_Detailed_Session_Plans.xlsx">08</a> <a class="file" href="09_Assessment_and_Rubrics.xlsx">09</a></p>
+</div></details>
+
+<details id="p4"><summary>Phase 4 · Entrepreneurship across disciplines <small>10+ team models</small></summary><div class="body">
+<div class="chips"><span>MBA + B.Tech → SaaS</span><span>PGDM + B.Tech → AI business tool</span><span>Finance + Tech → FinTech</span><span>Marketing + Tech → E-commerce</span><span>Management + Healthcare → HealthTech</span><span>Engineering + Business → Hardware</span><span>Agriculture + Tech → AgriTech</span><span>Design + Business → Consumer product</span><span>Commerce + Tech → Financial automation</span><span>Social sciences + Tech → Social impact</span></div>
+<p>For each model: the problem, customers, opportunity, team, each student's role, possible MVP, revenue model, validation plan, a suitable startup programme and the expected outcome. Also a <b>team-formation mechanism</b> for SKIPS.</p>
+</div></details>
+
+<details id="p5"><summary>Phase 5 · International collaborations <small>UAE focus</small></summary><div class="body">
+<p>Regions: Dubai, Abu Dhabi, Singapore, US, UK, Europe. Candidates include MBZUAI, Dubai Future Foundation, in5, Hub71, Dubai Silicon Oasis, DIFC Innovation Hub, Dubai Chamber and university AI/innovation centres.</p>
+<h3>Collaboration formats</h3>
+<div class="chips"><span>Joint certificates</span><span>Guest lectures</span><span>Faculty exchange</span><span>Student startup exchange</span><span>Startup immersion</span><span>Joint hackathons</span><span>Cross-border competitions</span><span>Joint incubation</span><span>International mentoring</span><span>Research collaboration</span><span>Joint venture-building</span><span>International demo days</span></div>
+<p>Each partner gets a <b>priority score</b> based on relevance, accessibility, cost, credibility and student benefit. No partnership is claimed unless it's officially verified.</p>
+<p>Deliverable: <a class="file" href="03_International_University_and_Ecosystem_Partnerships.xlsx">03_International_University_and_Ecosystem_Partnerships.xlsx</a></p>
+</div></details>
+
+<details id="p6"><summary>Phase 6 · India &amp; Gujarat ecosystem <small>Ahmedabad · Gandhinagar</small></summary><div class="body">
+<p>Startup India and DPIIT recognition, Gujarat Startup Policy, Gujarat incubators, government grants, IIT/IIM incubators, angel networks, VCs, communities, industry associations, corporate programmes and student competitions. For each, record the latest eligibility, funding limits and official links.</p>
+<p>For each opportunity, note whether students can access it on their own or SKIPS needs a formal relationship.</p>
+<p>Deliverable: <a class="file" href="04_India_Gujarat_Startup_Ecosystem.xlsx">04_India_Gujarat_Startup_Ecosystem.xlsx</a></p>
+</div></details>
+
+<details id="p7"><summary>Phase 7 · SKIPS incubation ecosystem <small>structure &amp; policy</small></summary><div class="body">
+<p>Structure: academic programme, Entrepreneurship Development Cell, student E-Cell, pre-incubation, incubation, and networks for mentors, industry, investors and international partners, plus an annual Demo Day. Check AICTE, UGC and government guidelines first.</p>
+<h3>Operating model</h3>
+<div class="chips"><span>Governance</span><span>Faculty roles</span><span>Programme director</span><span>Mentors</span><span>Industry experts</span><span>Startup selection</span><span>Idea evaluation</span><span>Pre-incubation</span><span>Incubation</span><span>Funding help</span><span>IP ownership</span><span>Founder rights</span><span>Equity policy</span><span>External investment</span><span>Revenue share</span><span>Monitoring</span></div>
+<div class="callout"><b>Don't assume</b> the university takes equity in student startups. Compare models and recommend a <b>student-friendly</b> policy.</div>
+<p>Infrastructure: a minimum setup and an advanced setup, covering collaboration space, meeting rooms, prototyping, AI/software lab, demo space, founder desks, mentor rooms and an online portal. Costs in INR, split into essential and optional.</p>
+</div></details>
+
+<details id="p8"><summary>Phase 8 · Financial &amp; operational feasibility <small>3 models · 3 years</small></summary><div class="body">
+<p>Three models: <b>A</b> low-budget pilot, <b>B</b> medium-scale programme, <b>C</b> advanced centre.</p>
+<p><b>Costs:</b> faculty, mentors, speakers, infrastructure, software, events, startup grants, international work, marketing, admin.</p>
+<p><b>Revenue:</b> programme fees, executive education, sponsored programmes, corporate workshops, government grants, industry partners, alumni, sponsored challenges.</p>
+<p>A 3-year projection with stated assumptions, break-even analysis and KPIs.</p>
+<p>Deliverable: <a class="file" href="10_Three_Year_Financial_and_Operational_Model.xlsx">10_Three_Year_Financial_and_Operational_Model.xlsx</a></p>
+</div></details>
+
+<details id="p9"><summary>Phase 9 · Student journey &amp; outcomes <small>Year 1–3 targets</small></summary><div class="body">
+<p>Registration → orientation → problem discovery → team formation → validation → MVP → market testing → pre-incubation → incubation → accelerator applications → fundraising and growth.</p>
+<h3>Outcomes to measure</h3>
+<div class="chips"><span>Students enrolled</span><span>Teams formed</span><span>Customer interviews</span><span>Validated problems</span><span>Prototypes</span><span>MVPs</span><span>Pilot customers</span><span>Revenue projects</span><span>Registrations</span><span>Accelerator applications</span><span>Selected startups</span><span>Mentors</span><span>Partnerships</span><span>12-month survival</span></div>
+<p>Startup registration is <b>not</b> the only measure of success.</p>
+</div></details>
+
+<details id="p10"><summary>Phase 10 · Final strategic proposal <small>22 sections</small></summary><div class="body">
+<p>"Establishing the SKIPS School of Entrepreneurship &amp; Venture Creation": executive summary, vision, why it matters, global and Indian benchmarks, programme findings, academic structure, all three curricula, interdisciplinary model, international strategy, Gujarat integration, incubation model, faculty and mentors, infrastructure, finance, roadmap, outcomes, risks, recommendations and the full source directory.</p>
+<p>Deliverable: <a class="file" href="12_Final_SKIPS_Entrepreneurship_Proposal.docx">12_Final_SKIPS_Entrepreneurship_Proposal.docx</a></p>
+</div></details>
+</section>
+
+<section id="roadmap">
+<h2>Launch roadmap</h2>
+<div class="tl">
+  <div><b>First 30 days</b>Finish initial benchmarking · set the programme structure · identify faculty and experts · shortlist startup partners · draft the curriculum</div>
+  <div><b>Days 31–60</b>Finalise course design · develop session plans · approach incubators and accelerators · identify international partners · design student selection</div>
+  <div><b>Days 61–90</b>Launch pilot cohort · orientation · begin problem discovery · set up student E-Cell · start mentor engagement</div>
+  <div><b>Months 4–6</b>MVP development · customer validation · startup challenge · pre-incubation · first Demo Day</div>
+  <div><b>Months 7–12</b>Expand the programme · formalise partnerships · submit accelerator applications · annual calendar · evaluate the first cohort</div>
+</div>
+<p>Details: <a class="file" href="11_Implementation_Roadmap.xlsx">11_Implementation_Roadmap.xlsx</a></p>
+</section>
+
+<section id="deliverables">
+<h2>Deliverables</h2>
+<div class="grid">
+  <div class="card"><h4>Research</h4><p><a class="file" href="01_Global_University_Entrepreneurship_Benchmark.xlsx">01 University benchmark</a><br><a class="file" href="02_Global_Accelerators_Incubators_and_Startup_Programs.xlsx">02 Startup programmes</a><br><a class="file" href="03_International_University_and_Ecosystem_Partnerships.xlsx">03 Partnerships</a><br><a class="file" href="04_India_Gujarat_Startup_Ecosystem.xlsx">04 India &amp; Gujarat</a></p></div>
+  <div class="card"><h4>Curriculum</h4><p><a class="file" href="05_Three_Month_Entrepreneurship_Curriculum.xlsx">05 Twelve weeks</a><br><a class="file" href="06_Six_Month_Startup_Venture_Building_Curriculum.xlsx">06 Twenty-four weeks</a><br><a class="file" href="07_Three_Trimester_Venture_Creation_Curriculum.xlsx">07 Three trimesters</a><br><a class="file" href="08_Detailed_Session_Plans.xlsx">08 Session plans</a><br><a class="file" href="09_Assessment_and_Rubrics.xlsx">09 Rubrics</a></p></div>
+  <div class="card"><h4>Plan &amp; proposal</h4><p><a class="file" href="10_Three_Year_Financial_and_Operational_Model.xlsx">10 Financial model</a><br><a class="file" href="11_Implementation_Roadmap.xlsx">11 Roadmap</a><br><a class="file" href="12_Final_SKIPS_Entrepreneurship_Proposal.docx">12 Proposal</a><br><a class="file" href="13_Master_Research_Dashboard.html">13 Dashboard</a><br><a class="file" href="14_Complete_Research_Sources_and_References.xlsx">14 Sources</a></p></div>
+</div>
+</section>
+
+<section id="checklist">
+<h2>Quality checklist</h2>
+<p>Checked before the project is declared complete. Any target that isn't met gets reported honestly.</p>
+<ul class="check">
+<li>At least 100 unique academic institutions researched</li><li>At least 50 unique startup programmes researched</li><li>Official links captured</li><li>Available syllabi and course documents downloaded or linked</li><li>Session plans collected wherever public</li><li>India and Gujarat opportunities included</li><li>Dubai and UAE opportunities researched</li><li>All three programme durations fully developed</li><li>MBA, PGDM, B.Tech and other disciplines accommodated</li><li>Interdisciplinary projects included</li><li>International partnerships prioritised</li><li>Incubation and pre-incubation models designed</li><li>Financial model prepared</li><li>Assessment rubrics prepared</li><li>Implementation roadmap prepared</li><li>All deliverables reachable from the dashboard</li>
+</ul>
+</section>
+
+<section id="stages">
+<h2>How we'll execute</h2>
+<p>One stage at a time. The tracker and dashboard are updated after each stage.</p>
+<div class="tl">
+  <div><b>Stage 1 · Research infrastructure <span class="status done">Done</span></b>Folder, templates, tracker and dashboard built</div>
+  <div><b>Stage 2 · Academic benchmarking <span class="status">Next</span></b>100+ institutions, official syllabi, course materials and session plans</div>
+  <div><b>Stage 3 · Startup ecosystem</b>50+ accelerators, founder programmes and funding opportunities, plus the YC deep dive</div>
+  <div><b>Stage 4 · Academic curriculum</b>Three formats, session plans, exercises and assessments (Phases 3–4)</div>
+  <div><b>Stage 5 · Partnerships</b>International and UAE partners, Indian incubators and Gujarat (Phases 5–6)</div>
+  <div><b>Stage 6 · Implementation</b>Governance, infrastructure, finance and the 3-year plan (Phases 7–8)</div>
+  <div><b>Stage 7 · Final consolidation</b>Outcomes, proposal and validation of every file and link (Phases 9–10)</div>
+</div>
+</section>
+
+<section id="sources">
+<h2>Priority sources</h2>
+<p>These hold actual academic documents, not just marketing pages.</p>
+<ul>
+<li><a href="https://www.dsse.iitb.ac.in/academics" target="_blank" rel="noopener">IIT Bombay DSSE – Academics</a>: course catalogues</li>
+<li><a href="https://entrepreneurship.mit.edu/wp-content/uploads/EI-MBA-Course-Curriculum-2025-2026-v2.pdf" target="_blank" rel="noopener">MIT Entrepreneurship MBA Curriculum 2025–26 (PDF)</a>: action learning</li>
+<li><a href="https://learn2launch.berkeley.edu/curriculum" target="_blank" rel="noopener">UC Berkeley Learn2Launch – Curriculum</a>: session structure</li>
+<li><a href="https://nptel.ac.in/courses/107101092" target="_blank" rel="noopener">NPTEL – Understanding Incubation and Entrepreneurship</a>: 12-week syllabus</li>
+<li><a href="https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/uploads/Course%20framework%20-%20MBA-PGDM%20in%20Innovation%2C%20Entrepreneurship%20%26%20Venture%20Development_639944.pdf" target="_blank" rel="noopener">AICTE MBA/PGDM Innovation, Entrepreneurship &amp; Venture Development framework (PDF)</a></li>
+<li><a href="https://jgu.s3.ap-south-1.amazonaws.com/Student-Handbook.pdf" target="_blank" rel="noopener">JGU Student Handbook – IDEATE Lab (p.132)</a></li>
+<li><a href="https://nptel.ac.in/courses/110101011" target="_blank" rel="noopener">NPTEL – Foundations of Entrepreneurship</a></li>
+<li><a href="https://cimp.ac.in/wp-content/uploads/2025/10/Brochure_PGDM_IEV_2026-28-c.pdf" target="_blank" rel="noopener">CIMP PGDM Innovation &amp; Venture Development brochure (PDF)</a></li>
+</ul>
+<div class="callout"><b>Final expectation:</b> not a theoretical syllabus, but a research-backed, globally benchmarked, financially feasible ecosystem. Students find real problems, build real products and become eligible for programmes like Y Combinator, Techstars and Antler.</div>
+</section>
+</main>
+</div>
+<script>
+const bar=document.getElementById('prog');
+addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(100*h.scrollTop/(h.scrollHeight-h.clientHeight))+'%'});
+const links=[...document.querySelectorAll('aside a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-30% 0px -65% 0px'});
+document.querySelectorAll('main section, details[id]').forEach(s=>io.observe(s));
+links.forEach(a=>a.addEventListener('click',()=>{const d=document.querySelector(a.hash);if(d&&d.tagName==='DETAILS')d.open=true}));
+</script>
+</body>
+</html>

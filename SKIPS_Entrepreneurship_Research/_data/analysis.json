@@ -1,0 +1,305 @@
+{
+ "_note": "Phase 2 & 5 analysis. Findings cite sources; implications/rankings are RECOMMENDATIONS.",
+ "yc": [
+  [
+   "How YC works",
+   "Seed accelerator running batches in San Francisco; founders work with group partners; ends with Demo Day.",
+   "Model SKIPS Programme C on cohort + partner office hours + Demo Day.",
+   "https://ycombinator.com/about",
+   "Verified fact"
+  ],
+  [
+   "Startup selection criteria",
+   "Team quality and complementarity is the primary signal; ability to explain the idea clearly, fast progress and understanding of users.",
+   "Assess SKIPS teams on progress velocity and user insight, not idea novelty.",
+   "https://www.ycombinator.com/howtoapply.html",
+   "Reasonable interpretation"
+  ],
+  [
+   "Application process",
+   "Online written application with founder video; YC's essay says applications are taken several times a year (four in the essay).",
+   "Use YC application questions as the template for SKIPS pre-incubation applications (U37).",
+   "https://www.ycombinator.com/apply/",
+   "Verified fact"
+  ],
+  [
+   "Interview process",
+   "Short, intense partner interview (widely reported ~10 minutes); all co-founders attend.",
+   "Run mock YC-style 10-minute interviews in U38.",
+   "https://ycombinator.com/interviews",
+   "Reasonable interpretation"
+  ],
+  [
+   "Founder expectations",
+   "Full commitment during batch; in-person programme (visa constraints noted for international founders).",
+   "Advise students on commitment and visa realities before applying.",
+   "https://techcrunch.com/2023/09/19/yc-says-visa-challenges-hampering-participation-of-international-founders",
+   "Verified fact"
+  ],
+  [
+   "Programme structure",
+   "Sections of 6–10 companies led by group partners; group office hours every two weeks; unlimited 1:1 office hours.",
+   "Adopt section-based mentoring with fortnightly group office hours.",
+   "https://ycombinator.com/about",
+   "Verified fact"
+  ],
+  [
+   "Mentorship",
+   "Group partners mostly former founders; office hours continue after the batch.",
+   "Recruit founder-mentors; keep alumni office hours open.",
+   "https://ycombinator.com/about",
+   "Verified fact"
+  ],
+  [
+   "Funding and equity model",
+   "US$500,000 standard deal: $125k for 7% + $375k uncapped MFN SAFE; 4% pro-rata right.",
+   "Teach SAFE mechanics using the YC deal (U20).",
+   "https://www.ycombinator.com/deal",
+   "Verified fact"
+  ],
+  [
+   "Demo Day",
+   "Founders present to selected investors and press; partners help interpret investor responses.",
+   "Annual SKIPS Demo Day with invited Ahmedabad investors.",
+   "https://ycombinator.com/about",
+   "Verified fact"
+  ],
+  [
+   "Alumni network",
+   "Bookface platform; community channels; Alumni Demo Day preview.",
+   "Build a SKIPS founder alumni network (WhatsApp/portal).",
+   "https://latent.space/wiki/y-combinator/",
+   "Reasonable interpretation"
+  ],
+  [
+   "Startup success stories",
+   "YC directory lists 177 India-headquartered companies (Dec 2026); Indian examples include Razorpay (public record).",
+   "Use Indian YC alumni as case guests.",
+   "https://ycombinator.com/companies/location/india",
+   "Verified fact"
+  ],
+  [
+   "What students should achieve before applying",
+   "A committed (ideally technical + business) founding team; a working product or strong user evidence; measurable progress; clear explanation.",
+   "Programme B/C exit criteria mirror these.",
+   "https://scet.berkeley.edu/how-to-have-an-outstanding-y-combinator-application",
+   "Reasonable interpretation"
+  ],
+  [
+   "How SKIPS can prepare students for YC applications",
+   "Startup School is free; co-founder matching platform exists.",
+   "Embed Startup School in Programme A/B; YC-style application in U37; mock interviews in U38; target 1–2 applications per year from Programme C.",
+   "https://www.startupschool.org/faq",
+   "Recommendation"
+  ]
+ ],
+ "similar": [
+  [
+   "Techstars Accelerators",
+   "Cohort + mentors + Demo Day; investment for equity",
+   "$220k (CEA + uncapped MFN SAFE); city/sector programmes",
+   "Alumni teams with traction",
+   "https://www.techstars.com/investment-terms"
+  ],
+  [
+   "500 Global Accelerator",
+   "Seed accelerator with investment",
+   "$150k for ~6%; ~4 months; strong emerging-market network",
+   "Alumni with revenue",
+   "https://500.co/founders/flagship"
+  ],
+  [
+   "Berkeley SkyDeck",
+   "University-linked accelerator with fund",
+   "$200k at ~7.5%; global cohorts",
+   "Top teams",
+   "https://skydeck.berkeley.edu/invest"
+  ],
+  [
+   "Entrepreneur First",
+   "Selective, early-stage",
+   "Invests in individuals before team/idea; Bengaluru presence",
+   "Technical graduates",
+   "https://www.joinef.com"
+  ],
+  [
+   "Antler Residency",
+   "Selective, pre-seed",
+   "Team formation inside residency; India AI residency",
+   "Graduates seeking co-founders",
+   "https://www.antler.co/blog/introducing-antlers-ai-residency"
+  ],
+  [
+   "SOSV programmes",
+   "Investment accelerator",
+   "Deep-tech focus (HAX, IndieBio)",
+   "Hardware/bio teams",
+   "https://sosv.com/legal-faqs"
+  ],
+  [
+   "Creative Destruction Lab",
+   "Mentor-driven cohort",
+   "Objectives-based, no standard investment; science-based",
+   "Deep-tech teams",
+   "https://creativedestructionlab.com/program/"
+  ],
+  [
+   "Founder Institute",
+   "Structured cohort",
+   "Online, fee-based, equity pledge; idea stage",
+   "Graduating students",
+   "https://fi.co/faq/overview"
+  ],
+  [
+   "Hub71 Access Programme",
+   "Cohort with capital",
+   "Relocation to Abu Dhabi; in-kind + SAFE",
+   "Alumni expanding to UAE",
+   "https://www.adsmehub.ae/en/incentive-details/access-programme"
+  ],
+  [
+   "Flat6Labs",
+   "Seed accelerator with investment",
+   "MENA focus; tickets $50k–500k",
+   "Alumni relocating to MENA",
+   "https://www.zawya.com/en/press-release/companies-news/flat6labs-deploys-10.2mln-in-start-up-funding-to-enrich-abu-dhabi-entrepreneurship-ecosystem-579798"
+  ]
+ ],
+ "top": [
+  [
+   "Student Startup and Innovation Policy (SSIP 2.0)",
+   "A, C, E",
+   "Every SKIPS team can access ₹2.5 lakh PoC grants once SKIPS is an SSIP institution",
+   "Institutional registration",
+   "Register SKIPS under SSIP 2.0; appoint nodal officer",
+   "Director, SKIPS School of Entrepreneurship",
+   "Within 60 days"
+  ],
+  [
+   "Gujarat Student Startup and Innovation Hub (i-Hub)",
+   "A, D, E",
+   "Ahmedabad-based student incubator – natural next step after SKIPS pre-incubation",
+   "Validated MVP",
+   "MoU discussion + Startup Grow referrals",
+   "Incubation manager",
+   "Within 90 days"
+  ],
+  [
+   "iCreate",
+   "A, D, E",
+   "Ahmedabad incubator with student bootcamps and PoC funding; NIDHI-PRAYAS route",
+   "Idea to PoC",
+   "Invite to Demo Day; explore bootcamp partnership",
+   "Incubation manager",
+   "Within 90 days"
+  ],
+  [
+   "CIIE.CO",
+   "B, D, E",
+   "IIM Ahmedabad ecosystem; mentors; accelerators; Dubai link via IIMA Dubai",
+   "Traction",
+   "Mentor and accelerator referral relationship",
+   "Director",
+   "Within 6 months"
+  ],
+  [
+   "Microsoft for Startups",
+   "A",
+   "Free credits and tools with no funding requirement",
+   "Software team",
+   "Every Programme B team applies in U09",
+   "Faculty (technology)",
+   "Each cohort"
+  ],
+  [
+   "AWS Activate",
+   "A, D",
+   "Credits; SKIPS incubator could become a provider",
+   "Company website",
+   "Apply; explore provider Org ID",
+   "Incubation manager",
+   "Within 6 months"
+  ],
+  [
+   "YC Startup School",
+   "A",
+   "Free world-class content + co-founder matching",
+   "None",
+   "Required self-study in Programme A",
+   "Programme faculty",
+   "Each cohort"
+  ],
+  [
+   "Smart India Hackathon",
+   "A, C",
+   "National competition via internal hackathon",
+   "Student teams",
+   "Run internal SIH round annually",
+   "E-Cell faculty",
+   "Annual (Aug–Dec)"
+  ],
+  [
+   "Hult Prize",
+   "A, C",
+   "US$1M prize; campus round hosted by university",
+   "Student social ventures",
+   "Host campus round",
+   "E-Cell",
+   "Annual"
+  ],
+  [
+   "NSRCEL",
+   "A, E",
+   "Campus Founders Programme for student entrepreneurs across India",
+   "Idea/early",
+   "Encourage applications",
+   "Programme faculty",
+   "Each cohort"
+  ],
+  [
+   "Startup India",
+   "A, D, E",
+   "SISFS ₹20 lakh grants via approved incubators",
+   "DPIIT recognition",
+   "Plan SKIPS incubator eligibility (≥5 incubatees)",
+   "Director",
+   "Year 2"
+  ],
+  [
+   "NIDHI",
+   "A, E",
+   "PRAYAS up to ₹10 lakh for hardware prototypes",
+   "Prototype-stage hardware",
+   "Refer teams to a PRAYAS centre",
+   "Incubation manager",
+   "Ongoing"
+  ],
+  [
+   "MeitY TIDE 2.0",
+   "A, E",
+   "₹4–7 lakh for ICT startups via TIDE centres",
+   "ICT startup",
+   "Refer teams via host incubator",
+   "Incubation manager",
+   "Ongoing"
+  ],
+  [
+   "Dubai Chambers (Dubai Chamber of Digital Economy / Dubai International Chamber)",
+   "F",
+   "Expand North Star – Dubai showcase accessible to Indian startups",
+   "Demo-ready startup",
+   "Route Demo Day winners to Expand North Star",
+   "International relations",
+   "Annual (Oct)"
+  ],
+  [
+   "Y Combinator",
+   "B, E",
+   "Aspirational target for strongest teams",
+   "Product + progress + team",
+   "Prepare 1–2 applications/year from Programme C",
+   "Programme director",
+   "Year 2+"
+  ]
+ ]
+}

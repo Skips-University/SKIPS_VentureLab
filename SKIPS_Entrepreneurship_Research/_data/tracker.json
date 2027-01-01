@@ -1,0 +1,347 @@
+{
+ "reference_date": "2027-01-01",
+ "phases": [
+  {
+   "stage": 1,
+   "phase": "Stage 1",
+   "name": "Research infrastructure: folders, templates, tracker, dashboard",
+   "status": "Done",
+   "pct": 100,
+   "notes": "All 14 deliverable templates generated from _data/*.json by _tools/build.py."
+  },
+  {
+   "stage": 2,
+   "phase": "Phase 1",
+   "name": "Global academic benchmarking (100+ institutions)",
+   "status": "Done",
+   "pct": 100,
+   "notes": "109 institutions benchmarked: USA 31, Europe 22, India 23, Middle East 11, Asia 11, Australia/Canada/Other 11. 1 Verified (NPTEL), 107 Partially verified, 1 Outdated (Peking Univ: sources 2012–17). Key facts come from official pages found via search. Full syllabi and session plans were mostly not public; 33 institutions have linked syllabus/curriculum documents for transcription in Phase 3. Closed programmes flagged: Oxford Foundry/Elevate, Aalto Ventures Program."
+  },
+  {
+   "stage": 3,
+   "phase": "Phase 2",
+   "name": "Global accelerators, incubators & programmes (50+) + YC deep dive",
+   "status": "Done",
+   "pct": 100,
+   "notes": "61 programmes (USA 11, Global 23, India 16, Middle East 11). Status: 60 Partially verified, 1 Outdated / inactive. Facts from official-page search excerpts (Partially verified); fees/deadlines change often – recheck before each cohort. YC deep dive (13 topics), 10 YC-similar programmes and 15 ranked SKIPS opportunities in workbook 02 (rankings = Recommendation). Seedstars flagged Outdated. All 61 programmes enriched (Jan 2027) with funding given, sectors invested in, eligibility and portfolio."
+  },
+  {
+   "stage": 4,
+   "phase": "Phase 3",
+   "name": "SKIPS curriculum: 12-week, 24-week, 3-trimester",
+   "status": "Done",
+   "pct": 100,
+   "notes": "Designed (Recommendation): Programme A 12 wk, B 24 wk, C 36 wk (3 trimesters) = 72 weekly plans in workbooks 05–07; 144 session plans (24/48/72) in 08; 10-component assessment weights (sum 100), 30 rubric criteria, peer/mentor and Demo Day scorecards in 09. Each week cites Phase 1 benchmark records. Credits assume 30 h/credit – SKIPS academic council to confirm. No institution's syllabus is reproduced. UI/UX content removed on request (usability testing replaced by customer pilots & value validation)."
+  },
+  {
+   "stage": 4,
+   "phase": "Phase 4",
+   "name": "Interdisciplinary venture models (10+)",
+   "status": "Done",
+   "pct": 100,
+   "notes": "12 interdisciplinary venture models + 8-step team-formation mechanism (workbook 07 sheets 'Interdisciplinary Ventures' and 'Team Formation'; dashboard). Illustrative – problems must be validated by students."
+  },
+  {
+   "stage": 5,
+   "phase": "Phase 5",
+   "name": "International collaborations (UAE focus)",
+   "status": "Done",
+   "pct": 100,
+   "notes": "19 partner candidates (14 UAE) with priority scores, 12 collaboration formats and a ranked shortlist (workbook 03). Facts Partially verified from official/press pages; scores are research-team judgements. No partnership with SKIPS exists or is claimed. Gaps: no public partnership contacts; Hub71/Dtec academic-partnership items date from 2021–22; no Indian-university MoU found for MBZUAI or NUS."
+  },
+  {
+   "stage": 5,
+   "phase": "Phase 6",
+   "name": "India & Gujarat startup ecosystem",
+   "status": "Done",
+   "pct": 100,
+   "notes": "28 India/Gujarat entries (22 researched + 6 cross-references to programme records): schemes, state policy, incubators (iCreate, GUSEC, GTU Ventures, PDEU IIC, CrAdLE, AU VentureStudio, IIMA Ventures, AICs), investors (GVFL, TiE Angels, networks), communities. Status: 27 Partially verified, 1 Outdated / inactive. Conflicts flagged: Gujarat sustenance allowance amounts; 2026 industrial policy notification unconfirmed; TiE Angels application status. Potential Mentors sheet left empty (no personal data collected)."
+  },
+  {
+   "stage": 6,
+   "phase": "Phase 7",
+   "name": "SKIPS incubation ecosystem & governance",
+   "status": "Done",
+   "pct": 100,
+   "notes": "Incubation design (Recommendation): 5 stages (E-Cell → pre-incubation → incubation → acceleration → alumni), 6 governance bodies, IP/equity/academic-flexibility policies, team roles, infrastructure, incubation KPIs – workbook 11 'P7' sheets and proposal."
+  },
+  {
+   "stage": 6,
+   "phase": "Phase 8",
+   "name": "Financial & operational feasibility (3-year model)",
+   "status": "Done",
+   "pct": 100,
+   "notes": "3-year model for A/B/C with formula-driven drivers (workbook 10). All inputs are ASSUMPTIONS (SKIPS fees/salaries not public). Surplus Y1/Y3: A ₹-23.5L/₹-14.6L; B ₹-72.0L/₹-16.1L; C ₹-256.0L/₹2.4L. Roadmap with owners/dates, annual calendar, 12 risks (workbook 11)."
+  },
+  {
+   "stage": 7,
+   "phase": "Phase 9",
+   "name": "Student journey & outcome framework",
+   "status": "Done",
+   "pct": 100,
+   "notes": "Student journey (6 stages), 6 career pathways, 11 outcome KPIs with Y1–Y3 targets – workbook 11 'P9' sheets (Recommendation)."
+  },
+  {
+   "stage": 7,
+   "phase": "Phase 10",
+   "name": "Final strategic proposal & validation",
+   "status": "Done",
+   "pct": 100,
+   "notes": "Proposal (12) written: 22 sections from project data, facts vs recommendations labelled; final recommendations. Validation: all workbooks rebuilt and checked; still needs SKIPS management review and re-verification of fees/deadlines before use."
+  }
+ ],
+ "targets": {
+  "institutions": 100,
+  "programmes": 50,
+  "usa": 30,
+  "europe": 20,
+  "india": 20,
+  "middle_east": 10,
+  "asia": 10,
+  "other": 10
+ },
+ "batch_log": [
+  {
+   "date": "2027-01-01",
+   "phase": "Stage 1",
+   "batch": "Setup",
+   "added": 79,
+   "verified": 0,
+   "notes": "Seed lists from the brief loaded as 'Queued'; no facts entered."
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 1",
+   "batch": "P1-B01 USA",
+   "added": 11,
+   "verified": 11,
+   "notes": "MIT, Stanford, Harvard, Berkeley, Babson, Wharton, Cornell, Columbia, Northwestern, Michigan, CMU"
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 1",
+   "batch": "P1-B02 USA",
+   "added": 10,
+   "verified": 10,
+   "notes": "UT Austin, Princeton, Yale, Duke, USC, Georgia Tech, Utah, NYU, UCLA, ASU"
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 1",
+   "batch": "P1-B03 USA",
+   "added": 10,
+   "verified": 10,
+   "notes": "Rice, Darden, Tuck, Northeastern, Purdue, UIUC, Brown, Booth, WashU, Syracuse"
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 1",
+   "batch": "P1-B04 Europe",
+   "added": 11,
+   "verified": 11,
+   "notes": "Imperial, Cambridge, Oxford (Foundry closed), UCL, INSEAD, LBS, ETH, EPFL, TUM, HEC, Aalto (AVP closed)"
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 1",
+   "batch": "P1-B05 Europe",
+   "added": 11,
+   "verified": 11,
+   "notes": "ESADE, IE, Chalmers, SSE, TU Delft, St. Gallen, CBS, WHU, Bocconi, KTH, Trinity"
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 1",
+   "batch": "P1-B06 India",
+   "added": 11,
+   "verified": 11,
+   "notes": "IIT B/D/M/K/H, IIM A/B/C/K, ISB, Ashoka"
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 1",
+   "batch": "P1-B07 India",
+   "added": 12,
+   "verified": 12,
+   "notes": "JGU, EDII, Ahmedabad Univ, NPTEL (Verified), IIT KGP, BITS, Nirma, PDEU, CIMP, GTU, AUD, IIIT-D"
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 1",
+   "batch": "P1-B08 Middle East",
+   "added": 11,
+   "verified": 11,
+   "notes": "MBZUAI, Khalifa, AUS, UAEU, NYUAD, HBKU, Qatar U, KAUST, AUB, AUC, Technion"
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 1",
+   "batch": "P1-B09 Asia",
+   "added": 8,
+   "verified": 8,
+   "notes": "NUS, NTU, HKUST (seeds researched) + SMU, HKU, Tsinghua, KAIST, UTokyo (Technion status corrected in same batch)"
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 1",
+   "batch": "P1-B10 Asia/Other",
+   "added": 12,
+   "verified": 12,
+   "notes": "CUHK; Toronto, Waterloo, UBC, McGill, TMU, Melbourne, UNSW, Sydney, Monash, Auckland, UCT GSB"
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 1",
+   "batch": "P1-B11 Asia",
+   "added": 2,
+   "verified": 1,
+   "notes": "Seoul National; Peking (flagged Outdated)"
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 2",
+   "batch": "P2-B01 Programmes",
+   "added": 21,
+   "verified": 60,
+   "notes": "40 seeds researched + 21 new (Gujarat/India schemes, fellowships, competitions, Middle East). Total 61."
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 2",
+   "batch": "P2-B02 YC & opportunities",
+   "added": 38,
+   "verified": 0,
+   "notes": "13 YC deep-dive topics, 10 YC-similar programmes, 15 ranked opportunities (_data/analysis.json)."
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 3",
+   "batch": "P3-B01 Curriculum",
+   "added": 216,
+   "verified": 0,
+   "notes": "72 weekly plans + 144 session plans + rubrics (_data/curriculum.json). Recommendation – not counted as verified."
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 4",
+   "batch": "P4-B01 Venture models",
+   "added": 12,
+   "verified": 0,
+   "notes": "12 venture models + team formation (_data/ventures.json). Recommendation."
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 5",
+   "batch": "P5-B01 Partners",
+   "added": 12,
+   "verified": 19,
+   "notes": "7 UAE seeds researched + 12 new; 14 UAE. Formats + shortlist (_data/partner_formats.json)."
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 3",
+   "batch": "P3-B02 Remove UI/UX",
+   "added": 0,
+   "verified": 0,
+   "notes": "User request: U10 'Prototyping & user testing' → 'Customer pilots & value validation'; usability/SUS/Figma removed; assessment component renamed 'Customer pilot validation'."
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 6",
+   "batch": "P6-B01 Ecosystem",
+   "added": 22,
+   "verified": 27,
+   "notes": "6 seeds researched + 22 new (incl. 6 cross-references). Headstart Ahmedabad flagged Outdated."
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 7–10",
+   "batch": "P7-10 Design",
+   "added": 0,
+   "verified": 0,
+   "notes": "_data/plan.json: incubation model, financial assumptions, journey/KPIs, roadmap, risks, proposal text. Recommendation/Assumption."
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "Phase 2",
+   "batch": "P2-B03",
+   "added": 0,
+   "verified": 61,
+   "notes": "Enrichment of all 61 programmes: what they give, sectors/startup types they invest in, founder eligibility, stage, portfolio; Website column added to dashboard and workbook 02"
+  },
+  {
+   "date": "2027-01-01",
+   "phase": "All phases",
+   "batch": "BOOK-01",
+   "added": 0,
+   "verified": 0,
+   "notes": "Master Book (deliverable 15, HTML + Word), chapter owners (_data/owners.json) and daily update routine (_tools/daily_update.py, Windows task SKIPS_Research_Daily_Update 07:00)"
+  }
+ ],
+ "checklist": {
+  "1": [
+   "Met",
+   "109 institutions (Phase 1)"
+  ],
+  "2": [
+   "Met",
+   "61 programmes (Phase 2)"
+  ],
+  "3": [
+   "Met",
+   "Official URLs recorded for institutions, programmes and partners"
+  ],
+  "4": [
+   "Partly met",
+   "33 institutions have linked syllabus/curriculum documents; most full syllabi not public"
+  ],
+  "5": [
+   "Partly met",
+   "Public session plans rare; 32 institution session records; SKIPS session plans designed (workbook 08)"
+  ],
+  "6": [
+   "Met",
+   "28 India/Gujarat entries (workbook 04)"
+  ],
+  "7": [
+   "Met",
+   "14 UAE partner candidates + 11 Middle East programmes"
+  ],
+  "8": [
+   "Met",
+   "Programmes A, B, C fully developed (workbooks 05–08)"
+  ],
+  "9": [
+   "Met",
+   "Learning Pathways sheets: MBA, PGDM, B.Tech, other roles"
+  ],
+  "10": [
+   "Met",
+   "12 interdisciplinary venture models (Phase 4)"
+  ],
+  "11": [
+   "Met",
+   "Priority-scored shortlist (workbook 03)"
+  ],
+  "12": [
+   "Met",
+   "Workbook 11 P7 sheets"
+  ],
+  "13": [
+   "Met",
+   "Workbook 10 (assumption-driven)"
+  ],
+  "14": [
+   "Met",
+   "Workbook 09"
+  ],
+  "15": [
+   "Met",
+   "Workbook 11 roadmap, calendar, risks"
+  ],
+  "16": [
+   "Met",
+   "All files linked from dashboard Deliverables section"
+  ]
+ }
+}

@@ -1,0 +1,2540 @@
+{
+ "https://entrepreneurship.mit.edu": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://orbit.mit.edu/classes/entrepreneurship-101-systematic-approach-to-new-venture-creation-15.3901": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/pages/syllabus/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.gsb.stanford.edu/experience/learning/entrepreneurship/courses": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.gsb.stanford.edu/experience/learning/entrepreneurship/startup-garage": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://bulletin.stanford.edu/course/stramgt-356": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://innovationlabs.harvard.edu": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://innovationlabs.harvard.edu/labs/student-i-lab/stages": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://learn2launch.berkeley.edu": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://haas.berkeley.edu/lean-launchpad/course-details/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://learn2launch.berkeley.edu/curriculum": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.babson.edu/undergraduate/academics/curriculum/foundations-of-management-and-entrepreneurship": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://undergraduatecatalog.babson.edu/node/993": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://mgmt.wharton.upenn.edu/programs/mba/entrepreneurial-management/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://catalog.upenn.edu/graduate/programs/entrepreneurship-innovation-mba/": {
+  "code": 202,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://eship.cornell.edu": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://experience.cornell.edu/opportunities/elab": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://business.columbia.edu/lang": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Lang/Resource_Map_and_Roadmaps_01_28_25.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://farley.northwestern.edu": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://farley.northwestern.edu/programs-and-support/nuvention/index.html": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://cfe.umich.edu": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ent-minor.umich.edu/courses": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.cmu.edu/swartz-center-for-entrepreneurship/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.cmu.edu/swartz-center-for-entrepreneurship/education-and-resources/courses-and-degrees.html": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://herbkellehercenter.mccombs.utexas.edu/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.imperial.ac.uk/business-school/study/masters/innovation-entrepreneurship-management/": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.imperial.ac.uk/media/imperial-college/study/programme-specifications/icbs/2627/N201T-MSc-Innovation-Entrepreneurship-and-Management-2026-27.pdf": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.jbs.cam.ac.uk/entrepreneurship/programmes/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.jbs.cam.ac.uk/entrepreneurship/programmes/accelerate-cambridge/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.sbs.ox.ac.uk/research/entrepreneurship-centre": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.sbs.ox.ac.uk/oxford-foundry": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ucl.ac.uk/enterprise/students": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.ucl.ac.uk/enterprise/students/grow-your-startup-hatchery-incubator-programme": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.insead.edu/centres/entrepreneurship": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.insead.edu/centres/entrepreneurship/venture-competition": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.london.edu/entrepreneurship": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.london.edu/faculty-and-research/institute-of-entrepreneurship-and-private-capital/teaching": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ethz-foundation.ch/en/pioneer-fellowship": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ethz-foundation.ch/en/projects/topics/talents/student-project-house/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.epfl.ch/schools/cdm/college-of-management-of-technology/education/minors/minor-mte/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://edu.epfl.ch/studyplan/en/minor/management-technology-and-entrepreneurship-minor": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.tum.de/en/studies/degree-programs/key-skill-programs/entrepreneurship": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://unternehmertum.de/en/services/manage-more": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://enterprise.nus.edu.sg": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ntu.edu.sg/ntupreneur": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ntu.edu.sg/ntupreneur/programmes/undergraduate-programmes/MiE": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://isd.hkust.edu.hk/entrepreneurship": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://prog-crs.hkust.edu.hk/ugprog/2024-25/MINOR-ENTR": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.dsse.iitb.ac.in/academics": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://archive.nptel.ac.in/content/syllabus_pdf/110101628.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://fitt-iitd.in/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.fitt-iitd.in/web/document/entrepreneurship/FAQs-FITT.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.iitm.ac.in/campus-life/technology-and-innovation": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-launches-school-innovation-and-entrepreneurship": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://emasters.iitk.ac.in": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://emasters.iitk.ac.in/faqs": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://em.iith.ac.in/minors_program.html": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://iith.ac.in/academics/iith-advantages/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://iima.ac.in/news/fostering-entrepreneurship-iima": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.nsrcel.org/women-startup-program/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.iimb.ac.in/nsrcel-women-startup-program": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.iimcal.ac.in/faculty/centers-of-excellence/centre-for-entrepreneurship-innovation/iim-calcutta-innovation-park": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://iimcal.ac.in/programs/pgpex/iimc-inaugural-feature/startup-garage": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.iimklive.org": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://iimk.ac.in/uploads/courseDetails/1087627564_2026-05-18_11-55-32.pdf": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.isb.edu/programmes/post-graduate-programmes/pgp-in-management/entrepreneurship-at-isb": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.isb.edu/programmes/entrepreneurship-programmes/ivi": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ashoka.edu.in/programme/undergraduate-in-entrepreneurship/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ashoka-web.ashoka.edu.in/wp-content/uploads/2021/06/ENT-handbook-2021-22.docx.pdf": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://jgu.edu.in/ideate/ideate-lab": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://jgu.edu.in/ideate/programmes-for-jgu-students-and-alumni": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://jgu.s3.ap-south-1.amazonaws.com/Student-Handbook.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ediindia.ac.in/programmes/post-graduate-diploma-in-management-iev/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ahduni.edu.in/academics/schools-centres/venturestudio/student-programmes/venturestudio-fellowship-programme": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://ahduni.edu.in/academics/schools-centres/venturestudio/student-programmes/student-start-up-and-innovation-policy": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://nptel.ac.in/courses/107101092": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://archive.nptel.ac.in/content/syllabus_pdf/107101092.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://kellercenter.princeton.edu": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://kellercenter.princeton.edu/programs/elab": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://city.yale.edu": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://city.yale.edu/programs/vdp_accelerator": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://entrepreneurship.duke.edu": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://entrepreneurship.duke.edu/courses-certificates/undergraduate-certificate/courses-requirements/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.marshall.usc.edu/departments/lloyd-greif-center-entrepreneurial-studies": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://create-x.gatech.edu": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://startuplaunch.gatech.edu/programs-overview": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://lassonde.utah.edu/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://lassonde.utah.edu/x": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://entrepreneur.nyu.edu": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://entrepreneur.nyu.edu/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.anderson.ucla.edu/centers/price-center-for-entrepreneurship-and-innovation": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.anderson.ucla.edu/accelerator": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://entrepreneurship.asu.edu": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://entrepreneurship.asu.edu/programs": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://business.rice.edu/lilie-lab": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ga.rice.edu/programs-study/departments-programs/business/entrepreneurship/entrepreneurship-minor": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://darden.virginia.edu/batten-institute/ventures/ilab": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://news.darden.virginia.edu/2025/06/18/i-lab-incubator-kicks-off-summer-of-entrepreneurial-excellence/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ce.tuck.dartmouth.edu/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ce.tuck.dartmouth.edu/center-activity/courses-electives/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.northeastern.edu/idea": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://damore-mckim.northeastern.edu/idea": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.purdue.edu/entr/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.purdue.edu/entr/student-success/entr-courses-offered/intro-core-courses": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://tec.illinois.edu": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://tec.illinois.edu/programs/cozad": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://entrepreneurship.brown.edu/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://polsky.uchicago.edu/programs-events/new-venture-challenge": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://news.uchicago.edu/story/polsky-centers-new-venture-challenge-marks-25-years-pioneering-startup-accelerator": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://skandalaris.wustl.edu": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://olin.washu.edu/student-resources/entrepreneurship.php": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://launchpad.syr.edu": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://news.syr.edu/2025/12/08/launchpad-celebrates-10-years-empowering-student-entrepreneurs": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.hec.edu/en/hec-institute/incubation-et-acceleration-center/hec-paris-incubateur": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.hec.edu/en/news-room/73-hec-startups-move-station-f": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://aalto.fi/en/founder-school": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://aalto.fi/en/minors/founder-minor": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.esade.edu/eei": {
+  "code": 503,
+  "result": "error",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://esade.edu/faculty-research/en/esade-entrepreneurship-institute": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ie.edu/entrepreneurship/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ie.edu/entrepreneurship/programs-initiatives/initiatives/venture-lab/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.chalmers.se/en/collaborate-with-us/entrepreneurship-and-innovation/chalmers-school-of-entrepreneurship/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.chalmers.se/en/education/find-masters-programme/entrepreneurship-and-business-design-msc/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://hhs.se/ssebusinesslab": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://hhs.se/all-courses/course/M08115": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://tudelft.nl/tbm/dce/education/bachelor-minor-programs/technology-based-entrepreneurship": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://startuphsg.unisg.ch": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.unisg.ch/en/transfer/hsg-entrepreneurship/teaching/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://cse.cbs.dk": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.cbs.dk/en/study-programmes/courses/startup-internship-cse": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://whu.edu/ec": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.whu.edu/en/faculty-research/entrepreneurship-and-innovation-group/entrepreneurship-center/": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.b4i.unibocconi.it/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.unibocconi.it/en/programs/master-science/innovation-technology-and-entrepreneurship": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.kth.se/en/student/stod/jobb-och-framtid/innovation": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.kth.se/en/om/innovation/program-extra-stod/ideate-1.1267553": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.tcd.ie/tangent/": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.tcd.ie/tangent/programmes/undergraduate/": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://see.iitkgp.ac.in/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://see.iitkgp.ac.in/?p=12522": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.bits-pilani.ac.in/pilani/technology-business-incubator/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://universe.bits-pilani.ac.in/Uploads/Pilani/centerforentrepreneurial/BITS-Innovation-and-Startup-Policy-2022.pdf": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://management.nirmauni.ac.in/academics/academic-programmes/mba-family-business-entrepreneurship/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.pdeuiic.in": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.pdpu.ac.in/downloads/Final - PDEU Innovation  Entrepreneurship Policy PP edited 6th June 2022.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.cimp.ac.in/p/pgdm-iev-1": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://cimp.ac.in/wp-content/uploads/2024/12/PGDM_IEV_2025_27-min.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ssipgujarat.in/KeyObjectives": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://lit.laxmi.edu.in/psoacmee/2024/04/4360207_Entrepreneurship-Start-ups.pdf": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://aud.delhi.gov.in/mba-ievd": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://aud.delhi.gov.in/sites/default/files/2026-06/mba_ievd_programme_structure-full-sept_24_260402_121243.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.iiitd.ac.in": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://iiitd.ac.in/sites/default/files/docs/education/2024/2024-July-Regulations for Minor in Entrepreneurship.pdf": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://mbzuai.ac.ae/innovate/entrepreneurship/": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://mbzuai.ac.ae/news/mbzuai-incubation-and-entrepreneurship-center-powers-next-gen-ai-ventures-with-technical-expertise-and-network/": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ku.ac.ae/khalifa-innovation-center": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ku.ac.ae/khalifa-university-and-arizona-state-university-launch-uaes-first-dual-masters-program-in-entrepreneurship-and-innovation": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.aus.edu/sba/department-of-management-strategy-and-entrepreneurship/minor-in-entrepreneurship-and-innovation": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.uaeu.ac.ae/en/sip/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://uaeu.ac.ae/en/news/2025/june/uaeu-highlights-31-startup-innovations-at-ideas-to-prototype-demo-day.shtml": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://nyuad.nyu.edu/en/research/research-translation-and-entrepreneurship/entrepreneurs.html": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://nyuad.nyu.edu/en/news/latest-news/science-and-technology/2021/april/startad-youth-entrepreneurship-program.html": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://innovation.hbku.edu.qa/innovation-center/epf": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.hbku.edu.qa/en/news/innovative-entrepreneurship-program": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.qu.edu.qa/en-us/Colleges/business/cfe": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.qu.edu.qa/en-us/Colleges/business/programs/Pages/Innovation-and-Entrepreneurship-Certificate.aspx": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://innovation.kaust.edu.sa/taqadam": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.kaust.edu.sa/innovate/kaust-entrepreneurship-programs": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.aub.edu.lb/osb/research/Darwazah/Pages/default.aspx": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.aub.edu.lb/osb/research/Darwazah/Pages/Buss350.aspx": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://business.aucegypt.edu/entrepreneurship-minor": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.aucegypt.edu/academics/undergraduate-programs/entrepreneurship-minor": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://t-hub.technion.ac.il/biztec-en/": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://humanities.technion.ac.il/en/?p=13916": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://mba.technion.ac.il/wp-content/uploads/2026/03/Intro-to-entrepreneurship-MBA-Syllabus-2026-SAUL.pdf": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://iie.smu.edu.sg": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://business.smu.edu.sg/disciplines/strategy-and-entrepreneurship/innovation-entrepreneurship-major": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://tec.hku.hk": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://gradsch.hku.hk/news_and_events/newsletter/transform-your-research-innovation": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.x-lab.tsinghua.edu.cn/xlaben/438/list.htm": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://gmba.sem.tsinghua.edu.cn/info/1068/1217.htm": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://kschool.kaist.ac.kr/Eng/Kschool_info": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://kschool.kaist.ac.kr/Eng/Minor_01": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.ducr.u-tokyo.ac.jp/en/activity/venture/education/index.html": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.u-tokyo.ac.jp/focus/en/features/entrepreneurs26.html": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.bschool.cuhk.edu.hk/centres/centre-for-entrepreneurship/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://cutv.cpr.cuhk.edu.hk/detail/830?lang=en": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://hatchery.engineering.utoronto.ca": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://discover.engineering.utoronto.ca/experiential-learning/entrepreneurship/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://uwaterloo.ca/conrad": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://uwaterloo.ca/news/five-waterloo-pathways-helping-students-turn-ideas-ventures": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/venture-founder": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ubctoday.ubc.ca/news/april-04-2026/apply-venture-founder-fall-2026-innovation-ubcs-16-week-entrepreneurship-program": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.mcgill.ca/dobson/entrepreneurship-programs/mcgill-dobson-cup": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.mcgill.ca/dobson/entrepreneurship-programs/mcgill-lean-startup-program": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://dmz.torontomu.ca/about": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.torontomu.ca/zone-learning/getstarted/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://unimelb.edu.au/mec": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.unimelb.edu.au/mec/initiatives/melbourne-accelerator-program": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://handbook.unimelb.edu.au/2024/courses/mc-etrenh/print": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.founders.unsw.edu.au/10x-accelerator": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.inside.unsw.edu.au/campus-culture/apply-the-2026-unsw-founders-10x-accelerator-program": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.sydney.edu.au/study/student-life/employability-and-careers/student-entrepreneurship.html": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.sydney.edu.au/business/industry-and-community/community-initiatives/sydney-genesis.html": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.monash.edu/entrepreneurship": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.monash.edu/innovation-guarantee": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.auckland.ac.nz/en/cie.html": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.auckland.ac.nz/en/cie/about-us/velocity/about-velocity.html": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://gsbsolutionspace.uct.ac.za": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://gsbsolutionspace.uct.ac.za/about": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://cba.snu.ac.kr/en/academics/entrepreneurship": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://cba.snu.ac.kr/en/academics/entrepreneurship/introduction": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ostd.pku.edu.cn/newsevents/events/24572.htm": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.ycombinator.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ycombinator.com/apply/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ycombinator.com/deal": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.techstars.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.techstars.com/accelerators": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.techstars.com/investment-terms": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://500.co/founders/flagship": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://flagship.aplica.500.co": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://antler.co/location/india": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.antler.co/blog/introducing-antlers-ai-residency": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.joinef.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.plugandplaytechcenter.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.profellow.com/fellowship/the-plug-and-play-startup-accelerator-programs/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://masschallenge.org": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://eufundingportal.eu/masschallenge-accelerator/": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://sosv.com/programs/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://sosv.com/apply": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://sosv.com/legal-faqs": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://skydeck.berkeley.edu/program": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://skydeck.berkeley.edu/invest": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://web.startx.com/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://web.startx.com/faqs": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://entrepreneurship.mit.edu/accelerator/program/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://entrepreneurship.mit.edu/accelerator/faq": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://orbit.mit.edu/resources/mit-sandbox-innovation-fund": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://innovationlabs.harvard.edu/labs/alumni-launch-lab/application": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://fi.co": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://fi.co/a/mumbai": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://fi.co/faq/overview": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.beondeck.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://yespress.io/odf": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://indiebio.co": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://indiebio.co/we-are-sosv": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://startup.google.com/programs/accelerator/india/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://foundershub.startups.microsoft.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://learn.microsoft.com/en-us/microsoft-for-startups/overview": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://aws.amazon.com/startups/credits": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.nvidia.com/en-in/startups/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://startupbootcamp.org": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://startupbootcamp.org/energy-climate-3": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://creativedestructionlab.com/program/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://vilcap.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.macfound.org/press/grantee-publications/peer-selection-and-democratizing-entrepreneurship": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://venturewell.org/e-team-program/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.nsf.gov/funding/initiatives/i-corps/national-teams-applicants": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://business.rice.edu/event/rice-business-plan-competition": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://rbpc.rice.edu": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://news.rice.edu/news/2026/material-tech-startup-brce-michigan-state-takes-home-grand-prize-rice-business-plan": {
+  "code": 406,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.seedstars.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.seedstarsworld.com/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://draperuniversity.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://en.wikipedia.org/wiki/Draper_University": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://seedfund.startupindia.gov.in/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.startupindia.gov.in/content/dam/invest-india/Templates/public/Guidelines%20for%20Startup%20India%20Seed%20Fund%20Scheme.pdf": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://aim.gov.in": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://pib.gov.in/PressReleasePage.aspx?PRID=2199237": {
+  "code": 401,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://nidhi.dst.gov.in": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.nstedb.com:443/may2022/NIDHI-EIR_Guidelines_updated_April-2022.pdf": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://icreate.org.in": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.indiascienceandtechnology.gov.in/hi/innovations/incubators/international-centre-entrepreneurship-and-technology-icreate-gujarat-foundation-entrepreneurial": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://sineiitb.org/incubation": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://iimaventures.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://en.wikipedia.org/wiki/CIIE.CO": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://nsrcel.org/about": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.startupgrantsindia.com/nsrcel-campus-founders-programme-iim-bangalore": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.iitm.ac.in/hi/research-park/incubation-cell": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-incubation-cell-crosses-500-startup-milestone": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://t-hub.co": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://t-hub.co/programs/lab32-cohort12/": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://startupmission.kerala.gov.in": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://sites.google.com/startupmission.in/innovationgrant/home": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ssipgujarat.in/index": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ssipgujarat.in/higher_pmu": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ihubgujarat.in/about": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://msh.meity.gov.in": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ic.iiitb.ac.in/TIDE/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://sih.gov.in": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://pib.gov.in/PressReleasePage.aspx?PRID=2085000": {
+  "code": 401,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.startupschool.org": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.startupschool.org/faq": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://thielfellowship.org": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://thielfellowship.org/faq": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.zfellows.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://techcrunch.com/2020/12/29/zfellows-offers-10k-to-stop-what-youre-doing-for-a-week-and-work-on-a-side-project/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://mercatus.org/emergent-ventures": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://mercatus.org/emergentventures/application": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.hultprize.org": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://en.wikipedia.org/wiki/Hult_Prize": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://gsea.org": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://eonetwork.org/gsea/faqs/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://sheraa.ae": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.wam.ae/en/article/bj8o1vk-sheraa%E2%80%99s-startup-dojo-2025-expands-nationwide-with": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://infive.ae": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://mena.entrepreneur.com/?p=5950": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.hub71.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.adsmehub.ae/en/incentive-details/access-programme": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.dubaifuture.ae/programs/dubai-future-accelerators/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.difc.ae": {
+  "code": 429,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://mena.entrepreneur.com/finance/difc-innovation-hub-launches-the-ninth-edition-of-its/456502": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://flat6labs.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.zawya.com/en/press-release/companies-news/flat6labs-deploys-10.2mln-in-start-up-funding-to-enrich-abu-dhabi-entrepreneurship-ecosystem-579798": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://hub.misk.org.sa/programs/entrepreneurship/misk-accelerator/": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://qstp.org.qa": {
+  "code": 520,
+  "result": "error",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://qstp.org.qa/xlr8": {
+  "code": 520,
+  "result": "error",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://qstp.org.qa/?p=9189": {
+  "code": 520,
+  "result": "error",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://startupbahrain.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://startupbahrain.com/blog/startup-bahrain-and-brinc-sign-a-strategic-partnership-to-accelerate-innovation-in-bahrains-startup-ecosystem": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://mbzuai.ac.ae/innovate/partnership/": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.dubaifuture.ae": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.dubaifuture.ae/latest-news/100-university-students-participate-in-inaugural-academia-accelerators-for-the-future-program-to-address-future-challenges-in-key-sectors/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.thenationalnews.com/business/technology/hub71-forges-academic-partnerships-to-groom-future-tech-entrepreneurs-and-attract-top-talent-1.1156797": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://dso.ae/dubai-technology-entrepreneurship-campus-dtec-": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://gulfnews.com/business/dubai-silicon-oasis-launches-programme-to-support-early-stage-startups-1.83010564": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.dubaichambers.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.wam.ae/en/article/bm78mv2-300-indian-startups-participate-expand-north-star": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://iima.ac.in/iima-dubai-campus": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://iima.ac.in/inmediahh-sheikh-hamdan-bin-mohammed-opens-first-international-campus-indian-institute-management": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.education.gov.in/sites/upload_files/mhrd/files/PIB2165460.pdf": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.siasat.com/india-opens-first-overseas-atal-incubation-centre-at-iit-delhi-abu-dhabi-3270257/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.bits-pilani.ac.in/dubai/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.zawya.com/en/business/dubai-sme-adds-bits-pilani-campus-to-its-network-of-incubators-ijbfbz8v": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://aus.edu/sba/research/ceisd": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://enterprise.nus.edu.sg/supporting-entrepreneurs/block71-global-incubation": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.imperial.ac.uk/about/global/india/": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.imperial.ac.uk/news/articles/2026/iit-bombay-and-imperial-college-london-launch-strategic-partnership-in-research-innovation-and-education/": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.babson.edu/academics/babson-academy/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.babson.edu/academics/babson-academy/price-babson-symposium-for-entrepreneurship-educators/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://sses.se/networks/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://sses.se/our-story/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.startupindia.gov.in/content/sih/en/form80iac.html": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.startupindia.gov.in": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.startupindia.gov.in/content/sih/en/startup-scheme/state-startup-policies/Gujarat-state-policy.html": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.startupindia.gov.in/content/dam/invest-india/compendium/Startup%20India%20-%20State%20report_Gujarat.pdf": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ic.gujarat.gov.in/documents/pagecontent/GR-FAQs-startups-new.pdf": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.indiascienceandtechnology.gov.in/technologyincubators/international-centre-entrepreneurship-and-technology-icreate": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://icreate.accubate.app": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.iimaventures.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.gujaratchamber.org/assets/printmedia/1665654689.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ediindia.org": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ediindia.org/edii-newsletter/edii-report-135/driving-innovation-and-entrepreneurshipcentre-for-advancing-and-launching-enterprises/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ahduni.edu.in/academics/schools-centres/venturestudio/about-us": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://ahduni.edu.in/vs/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://gusec.edu.in": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://inc42.com/buzz/gujarat-university-startup-council-receives-inr-10-cr-grant-from-govt/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.gtu.ac.in": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ssipgujarat.in/admin20/files/event/report1_path/7938/Report of GTU Ventures Incubatees Kickoff Session 30 Dec 2025.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://gtuventures.pages.dev/startupform": {
+  "code": 0,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://iic.pdeu.ac.in": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://ssipgujarat.in/admin20/files/event/report1_path/8532/NSD 2026.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://cenu.nirmauni.ac.in": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://cenu.nirmauni.ac.in/about/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://iitgnrp.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://indiascienceandtechnology.gov.in/major-achievements/nidhi-national-initiative-developing-harnessing-innovation": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://gujarat.coe-iot.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.deshgujarat.com/2018/05/20/gujarat-govt-nasscom-sin-mou-to-set-up-centre-of-excellence-for-iot-at-iitgn/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://aim.gov.in/aic.php": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://aim.gov.in/pdf/AIC_List_data.pdf": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.gvfl.com": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://yourstory.com/2024/06/gvfls-seed-stage-focused-prarambh-fund-achieves-first-close-rs-100-crore": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ahmedabad.tie.org": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ahmedabad.tie.org/programs/tie-ahmedabad-angels/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ellty.com/investors/ahmedabad-angel-investors": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://gujaratchamber.org": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.tice.news/tice-trending/inside-gujarats-startup-boom-aspire-driving-women-agritech-innovation-9738592": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.headstart.in/ahmedabad": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://headstart.in/blog/ecosystem-reports-ahmedabad": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://echai.ventures": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.meetup.com/startupahmedabad/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.startupindia.gov.in/content/sih/en/credit-guarantee-scheme-for-startups.html": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://pib.gov.in/PressReleasePage.aspx?PRID=2127843": {
+  "code": 401,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ncgtc.in": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.birac.nic.in": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.indiascienceandtechnology.gov.in/announcementsopportunity/birac-call-proposal-under-biotechnology-ignition-grant-big-scheme": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.birac.nic.in/webcontent/1761936564_big_new_guidelines_nov_2025.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://dst.gujarat.gov.in/Home/gjstateititespolicy": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://directorit.gujarat.gov.in/Content/downloads/Implementation-Guidelines_IT_ITeS_Policy_2022-27.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://directorit.gujarat.gov.in/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://entrepreneurship.mit.edu/wp-content/uploads/EI-MBA-Course-Curriculum-2025-2026-v2.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://s3-ap-southeast-1.amazonaws.com/gtusitecirculars/uploads/Course%20framework%20-%20MBA-PGDM%20in%20Innovation%2C%20Entrepreneurship%20%26%20Venture%20Development_639944.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://nptel.ac.in/courses/110101011": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://cimp.ac.in/wp-content/uploads/2025/10/Brochure_PGDM_IEV_2026-28-c.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://haas.berkeley.edu/lean-launchpad": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://students.marshall.usc.edu/sites/default/files/2026-06/BAEP%20Grad%20Electives%20-%20Fall%202026.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://create-x.gatech.edu/sites/default/files/files/2022/04/CREATE-X_Toward_student_entrepreneurial_confidence%5B26%5D.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://tucklab.tuck.dartmouth.edu/uploads/content/TuckLAB-Schedule_WINTER-2026.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.purdue.edu/entr/wp-content/uploads/2026/08/FY-2026-27-Approved-Course-List-8-27-2026.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://assets.london.edu/hxo16fanegqh/4yW21nrNMHetEj3oOLWZq6/d28df06152d2fa84f15616f44498b7d2/IEPC_ImpactReport_2025.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.epfl.ch/schools/cdm/wp-content/uploads/2025/09/MTE_Minor_studyplan-2025-2026-1.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ie.mgt.tum.de/fileadmin/w00cem/ent/_my_direct_uploads/Interdisciplinary_EE_Journey_010824.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.chalmers.se/en/education/your-studies/find-course-and-programme-syllabi/course-syllabus/CIP017/": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://filelist.tudelft.nl/TBM/Onderwijs/Minor/TBE_Minor_Manual_2024.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.tudelftcampus.nl/wp-content/uploads/2023/07/Student-Entrepreneurial-Journey-5.0.pdf": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.unisg.ch/fileadmin/user_upload/form_csv/Startup-HSG/HSG_Entrepreneurship_Monitor_-_2025.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://online.iitk.ac.in/documents/eMasters Student Handbook_last updated on May 26, 2025.pdf": {
+  "code": 404,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://iith.ac.in/assets/files/pdf/IITH-Innovation-and-Startup-Policy.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://cse.iith.ac.in/assets/pdf/Fractal%20Academic%20Booklet.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://archive.nptel.ac.in/content/syllabus_pdf/110101011.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://management.nirmauni.ac.in/wp-content/uploads/sites/24/2022/07/Student-Handbook-MBAFB-E-Vol-2.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ritindia.edu/ritwebsite/admin/upload/file/IEV-Program-Structure-Guideline-2021-22.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://aicte.gov.in/sites/default/files/Additional Documents Information to be Submitted at the time of Scrutiny for Approval of MBA PGDM IEV.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ku.ac.ae/wp-content/uploads/2026/04/Dual-Master-Arizona-Uni.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://ibir-api.hbku.edu.qa/sites/default/files/2021-05/Ongoing%20Project%20-%20Localizing%20Entrepreneurship%20Education%20in%20Qatar.pdf": {
+  "code": 0,
+  "result": "broken",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.aub.edu.lb/osb/research/Darwazah/Documents/BUSS%20350%20D%202022%20Updated%20Course%20Presentation.pdf": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://mba.technion.ac.il/wp-content/uploads/2023/02/Syllabus-MBA-99777-Project-in-Entrepreneurship-2023-by-Dr-Zeev-Ganor.pdf": {
+  "code": 0,
+  "result": "unreachable",
+  "checked": "2027-01-01",
+  "fails": 2
+ },
+ "https://www.cuhk.edu.hk/eLearning/expo2018/poster-su/U09_HKUST_2018.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://mbs.unimelb.edu.au/__data/assets/pdf_file/0004/3085474/RFQ01004-17031-Master-of-Entrepreneurship-2020-Brochure_v7.pdf": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://500.co/accelerators": {
+  "code": 403,
+  "result": "blocked",
+  "checked": "2027-01-01",
+  "fails": 0
+ },
+ "https://www.ycombinator.com/companies": {
+  "code": 200,
+  "result": "ok",
+  "checked": "2027-01-01",
+  "fails": 0
+ }
+}

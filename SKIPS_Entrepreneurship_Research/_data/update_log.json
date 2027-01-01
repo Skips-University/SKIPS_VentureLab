@@ -1,0 +1,397 @@
+{
+ "_note": "Written by _tools/daily_update.py. Do not edit by hand.",
+ "runs": [
+  {
+   "date": "2027-01-01",
+   "checked": 423,
+   "broken": 68,
+   "stale": 0,
+   "summary": "312 ok, 43 refuse automated checks (not broken), 24 broken, 4 HTTP errors, 40 unreachable; 47 open issues for owners"
+  },
+  {
+   "date": "2027-01-01",
+   "checked": 423,
+   "broken": 65,
+   "stale": 0,
+   "summary": "312 ok, 46 refuse automated checks (not broken), 24 broken, 4 HTTP errors, 37 unreachable; 47 open issues for owners"
+  }
+ ],
+ "open_issues": [
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-011 Carnegie Mellon University",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/education-and-resources/courses-and-degrees.html",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-013 Imperial College London",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://www.imperial.ac.uk/business-school/study/masters/innovation-entrepreneurship-management/",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-016 University College London",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://www.ucl.ac.uk/enterprise/students",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-016 University College London",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://www.ucl.ac.uk/enterprise/students/grow-your-startup-hatchery-incubator-programme",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-024 Hong Kong University of Science and Technology",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://isd.hkust.edu.hk/entrepreneurship",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-033 IIM Kozhikode",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://iimk.ac.in/uploads/courseDetails/1087627564_2026-05-18_11-55-32.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-038 Ahmedabad University",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://ahduni.edu.in/academics/schools-centres/venturestudio/student-programmes/venturestudio-fellowship-programme",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-038 Ahmedabad University",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://ahduni.edu.in/academics/schools-centres/venturestudio/student-programmes/student-start-up-and-innovation-policy",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-064 Stockholm School of Economics",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://hhs.se/ssebusinesslab",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-073 BITS Pilani",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://universe.bits-pilani.ac.in/Uploads/Pilani/centerforentrepreneurial/BITS-Innovation-and-Startup-Policy-2022.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-076 Chandragupt Institute of Management Patna (CIMP)",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://www.cimp.ac.in/p/pgdm-iev-1",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-077 Gujarat Technological University (GTU)",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://lit.laxmi.edu.in/psoacmee/2024/04/4360207_Entrepreneurship-Start-ups.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-077 Gujarat Technological University (GTU)",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://lit.laxmi.edu.in/psoacmee/2024/04/4360207_Entrepreneurship-Start-ups.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-085 Hamad Bin Khalifa University",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://innovation.hbku.edu.qa/innovation-center/epf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "01",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "INS-108 Seoul National University",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://cba.snu.ac.kr/en/academics/entrepreneurship",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "02",
+   "owner": "Incubation Manager",
+   "record": "PRG-022 Startupbootcamp",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://startupbootcamp.org/energy-climate-3",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "02",
+   "owner": "Incubation Manager",
+   "record": "PRG-038 T-Hub",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://t-hub.co/programs/lab32-cohort12/",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "03",
+   "owner": "International Relations Officer",
+   "record": "PTN-009 IIT Delhi – Abu Dhabi",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/PIB2165460.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "04",
+   "owner": "Incubation Manager",
+   "record": "ECO-006 Ahmedabad University VentureStudio",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://ahduni.edu.in/academics/schools-centres/venturestudio/about-us",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "04",
+   "owner": "Incubation Manager",
+   "record": "ECO-006 Ahmedabad University VentureStudio",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://ahduni.edu.in/academics/schools-centres/venturestudio/about-us",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "04",
+   "owner": "Incubation Manager",
+   "record": "ECO-008 GTU Ventures (GTU Innovation Council, GISC, AIC-GISC)",
+   "issue": "Link broken (HTTP no response, 2 days)",
+   "url": "https://gtuventures.pages.dev/startupform",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "04",
+   "owner": "Incubation Manager",
+   "record": "ECO-013 Atal Incubation Centres in Gujarat",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://aim.gov.in/aic.php",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "04",
+   "owner": "Incubation Manager",
+   "record": "ECO-013 Atal Incubation Centres in Gujarat",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://aim.gov.in/pdf/AIC_List_data.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "04",
+   "owner": "Incubation Manager",
+   "record": "ECO-013 Atal Incubation Centres in Gujarat",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://aim.gov.in/pdf/AIC_List_data.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-033 Carnegie Mellon University – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/education-and-resources/courses-and-degrees.html",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-074 Imperial College London – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://www.imperial.ac.uk/business-school/study/masters/innovation-entrepreneurship-management/",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-080 University College London – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://www.ucl.ac.uk/enterprise/students",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-081 University College London – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://www.ucl.ac.uk/enterprise/students/grow-your-startup-hatchery-incubator-programme",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-106 Stockholm School of Economics – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://hhs.se/ssebusinesslab",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-110 Delft University of Technology – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://www.tudelftcampus.nl/wp-content/uploads/2023/07/Student-Entrepreneurial-Journey-5.0.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-131 IIT Kanpur – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://online.iitk.ac.in/documents/eMasters Student Handbook_last updated on May 26, 2025.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-142 IIM Kozhikode – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://iimk.ac.in/uploads/courseDetails/1087627564_2026-05-18_11-55-32.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-150 Ahmedabad University – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://ahduni.edu.in/academics/schools-centres/venturestudio/student-programmes/venturestudio-fellowship-programme",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-151 Ahmedabad University – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://ahduni.edu.in/academics/schools-centres/venturestudio/student-programmes/student-start-up-and-innovation-policy",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-157 BITS Pilani – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://universe.bits-pilani.ac.in/Uploads/Pilani/centerforentrepreneurial/BITS-Innovation-and-Startup-Policy-2022.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-162 Chandragupt Institute of Management Patna (CIMP) – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://www.cimp.ac.in/p/pgdm-iev-1",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-167 Gujarat Technological University (GTU) – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://lit.laxmi.edu.in/psoacmee/2024/04/4360207_Entrepreneurship-Start-ups.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-182 Hamad Bin Khalifa University – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://innovation.hbku.edu.qa/innovation-center/epf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-184 Hamad Bin Khalifa University – source",
+   "issue": "Link broken (HTTP no response, 2 days)",
+   "url": "https://ibir-api.hbku.edu.qa/sites/default/files/2021-05/Ongoing%20Project%20-%20Localizing%20Entrepreneurship%20Education%20in%20Qatar.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-201 Hong Kong University of Science and Technology – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://isd.hkust.edu.hk/entrepreneurship",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-240 Seoul National University – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://cba.snu.ac.kr/en/academics/entrepreneurship",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-281 Startupbootcamp – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://startupbootcamp.org/energy-climate-3",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-309 T-Hub – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://t-hub.co/programs/lab32-cohort12/",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-357 IIT Delhi – Abu Dhabi – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://www.education.gov.in/sites/upload_files/mhrd/files/PIB2165460.pdf",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-378 Ahmedabad University VentureStudio – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://ahduni.edu.in/academics/schools-centres/venturestudio/about-us",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-391 Atal Incubation Centres in Gujarat – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://aim.gov.in/aic.php",
+   "since": "2027-01-01"
+  },
+  {
+   "chapter": "14",
+   "owner": "Research Assistant (Entrepreneurship Research Cell)",
+   "record": "SRC-392 Atal Incubation Centres in Gujarat – source",
+   "issue": "Link broken (HTTP 404, 2 days)",
+   "url": "https://aim.gov.in/pdf/AIC_List_data.pdf",
+   "since": "2027-01-01"
+  }
+ ]
+}

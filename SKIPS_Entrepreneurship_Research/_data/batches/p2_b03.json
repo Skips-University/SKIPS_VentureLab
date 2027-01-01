@@ -1,0 +1,554 @@
+[
+ {
+  "id": "PRG-001",
+  "invests_in": "Sector-agnostic tech; heavy recent AI share",
+  "gives": "US$500k standard deal + batch programme + Demo Day",
+  "portfolio": "≈5,700 companies across 48+ batches (Eqvista 2026; dealroom lists ~6,100); 4 batches a year since 2025",
+  "extra_urls": [
+   "https://www.ycombinator.com/companies"
+  ],
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-002",
+  "invests_in": "Almost all tech verticals via city/industry accelerators",
+  "gives": "US$220k investment + 3-month accelerator + Techstars network",
+  "portfolio": "11,171 founders accelerated; 29 unicorns (Techstars figures)",
+  "app_url": "https://www.techstars.com/accelerators",
+  "founder_elig": "Early-stage tech founding teams; application per accelerator",
+  "duration": "~3 months",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-003",
+  "invests_in": "Sector-agnostic: AI, fintech, SaaS, health, climate",
+  "gives": "US$150k (Flagship) + 4-month programme",
+  "portfolio": "2,900+ companies (500 Global)",
+  "app_url": "https://flagship.aplica.500.co",
+  "duration": "4 months",
+  "founder_elig": "Early-stage startups with product and early traction",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-004",
+  "invests_in": "AI, SaaS, fintech, health, climate, D2C, deeptech",
+  "gives": "India: $250k for 10% (AI residency; up to $400k over two instruments, reported) + residency, co-founder matching",
+  "portfolio": "80 India portfolio companies (2024, reported)",
+  "founder_elig": "Individuals, pre-team and pre-product",
+  "duration": "~3 months residency (reported)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-005",
+  "invests_in": "Deep tech and software built by technical founders",
+  "gives": "Up to $250k: $125k post-money SAFE for 8% + optional $125k uncapped MFN SAFE (reported)",
+  "portfolio": "45 Indian startups funded by 2022 (reported)",
+  "founder_elig": "Individuals before team or idea; strong technical or domain talent",
+  "duration": "~3 months to form team + investment decision",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-006",
+  "invests_in": "25+ verticals matched to corporate partners (fintech, mobility, health, supply chain, etc.)",
+  "gives": "No equity, no fee; corporate pilots and investor access",
+  "portfolio": "Alumni include Dropbox, PayPal (Plug and Play claims)",
+  "duration": "~3 months",
+  "funding": "No direct funding in accelerator; investment separately via Plug and Play Ventures",
+  "founder_elig": "Startups selected by corporate partners for fit",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-007",
+  "invests_in": "Any sector; vertical tracks (health, food, climate)",
+  "gives": "Zero-equity, no fee; mentors, corporate partners; cash prizes on some tracks",
+  "portfolio": "Thousands of alumni (MassChallenge claims)",
+  "duration": "4 months (vertical programmes ~6)",
+  "funding": "No equity investment; prizes vary by programme",
+  "founder_elig": "Early stage: <$1M raised and <$2M revenue (vertical programmes <$10M)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-008",
+  "invests_in": "Deep tech: hardware (HAX), life sciences/bio (IndieBio), climate, health",
+  "gives": "Pre-seed up to ~$550k across tranches (reported)",
+  "portfolio": "200+ deep-tech investments a year (SOSV)",
+  "app_url": "https://sosv.com/apply",
+  "founder_elig": "Deep-tech founders; US incorporation preferred",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-009",
+  "invests_in": "Industry-agnostic; tech with global ambition",
+  "gives": "$200k (SkyDeck Fund) + Berkeley mentors, 6-month programme",
+  "portfolio": "~20 funded startups every 6 months; ~2/3 from outside the US",
+  "duration": "6 months",
+  "founder_elig": "Open to non-UC founders since July 2024; at least one founder available on-site",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-010",
+  "invests_in": "Any sector (Stanford community)",
+  "gives": "Zero equity, no fees; mentors, perks, StartX Fund access",
+  "portfolio": "21 unicorns; 146 companies >$100M (StartX)",
+  "stage": "Seed to scale",
+  "founder_elig": "Stanford-affiliated founders only (students, alumni, faculty)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-011",
+  "invests_in": "Any sector; MIT student teams",
+  "gives": "Equity-free funding (headline $75k) + summer accelerator",
+  "portfolio": "Alumni teams raised >$1B (2023, MIT)",
+  "duration": "Summer, June to early September",
+  "stage": "Early / pre-seed",
+  "founder_elig": "Current MIT students (solo founders allowed from 2026)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-012",
+  "invests_in": "Any idea by MIT students",
+  "gives": "Up to $25k non-dilutive + mentoring",
+  "portfolio": "",
+  "stage": "Idea to early",
+  "founder_elig": "MIT students",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-013",
+  "invests_in": "Any sector (Harvard community)",
+  "gives": "Workspace, mentors; Social Impact Fellowship $4k–15k; Allston Venture Fund for alumni ventures",
+  "portfolio": "",
+  "stage": "Idea to seed (Alumni Launch Lab: pre-seed to seed, <$2M revenue)",
+  "duration": "Alumni Launch Lab 6 months",
+  "founder_elig": "Harvard students and alumni only",
+  "funding": "No funding in Venture Incubation Program; fellowships/fund separate",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-014",
+  "invests_in": "Any sector; idea-stage founders",
+  "gives": "Structured pre-accelerator (10 sessions + Funding Day); pays a fee",
+  "portfolio": "",
+  "fees": "≈$1,099–1,299 (SV cohort, reported)",
+  "duration": "~10 sessions (≈3–4 months)",
+  "founder_elig": "Individuals 18+; ~30% admitted (reported)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-015",
+  "invests_in": "Any sector",
+  "gives": "ODF: one-week founder programme in SF (no equity); ODX invests $125k for 7%",
+  "portfolio": "",
+  "stage": "Pre-seed",
+  "duration": "One week (ODF)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-016",
+  "invests_in": "Hard tech: robotics, manufacturing, energy, health devices",
+  "gives": "First investment ~$250k (cash + in-kind)",
+  "portfolio": "Part of SOSV portfolio",
+  "app_url": "https://sosv.com/apply",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-017",
+  "invests_in": "Life sciences, synthetic biology, food tech, biomaterials",
+  "gives": "~$250k initial for single-digit equity; tranche to ~$525k (reported)",
+  "portfolio": "Part of SOSV portfolio",
+  "app_url": "https://sosv.com/apply",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-018",
+  "invests_in": "AI-first startups (India accelerator); cloud credits across sectors",
+  "gives": "Equity-free 3-month accelerator; Cloud credits up to $200k (AI up to $350k)",
+  "portfolio": "",
+  "duration": "3 months",
+  "founder_elig": "AI tier: seed to Series A, company <10 years old",
+  "funding": "Cloud credits, no cash",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-019",
+  "invests_in": "Software products",
+  "gives": "Up to $150k Azure credits (Level 1 $1k), tools, advisers",
+  "portfolio": "",
+  "stage": "Idea to growth",
+  "founder_elig": "Privately held, for-profit, building a software product",
+  "duration": "Credits valid up to 2 years",
+  "funding": "Cloud credits, no cash",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-020",
+  "invests_in": "Any startup building on AWS",
+  "gives": "Founders: $1k (up to $5k) credits; Portfolio: up to $100k via provider Org ID",
+  "portfolio": "",
+  "stage": "Pre-Series B",
+  "founder_elig": "Startups <10 years old; Portfolio tier needs VC/accelerator Org ID",
+  "funding": "Cloud credits, no cash",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-021",
+  "invests_in": "AI, data science, HPC",
+  "gives": "Free, no equity: cloud credits, DLI courses, VC connect",
+  "portfolio": "",
+  "stage": "Any",
+  "founder_elig": "≥1 developer, website, incorporated, <10 years old; excludes consultancies and crypto",
+  "funding": "Perks/credits, no cash",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-022",
+  "invests_in": "Industry tracks: health, food/agri, energy/climate, sports, deeptech",
+  "gives": "~€15k for 8% (reported) or €25k (health) + 3-month programme",
+  "portfolio": "",
+  "duration": "3 months",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-023",
+  "invests_in": "Seed-stage science/technology ventures",
+  "gives": "Non-profit, no fee, no equity: objectives-based mentoring by founders/investors",
+  "portfolio": "1,700+ graduates; CAD $60B equity value (CDL)",
+  "duration": "9 months",
+  "funding": "No direct funding; investor access",
+  "equity": "None",
+  "deadline": "2026/27 round closed 24 July 2026",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-024",
+  "invests_in": "Climate, fintech, agri, health, education (impact)",
+  "gives": "Peer-selected investment $50k–150k or $25k grants (reported)",
+  "portfolio": "",
+  "stage": "MVP, <$1.5M equity raised",
+  "founder_elig": "Peer selection by cohort founders",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-025",
+  "invests_in": "University science/technology inventions",
+  "gives": "E-Team Stage 1 $5k; Stage 2 $20k + workshops",
+  "portfolio": "",
+  "stage": "Idea / early",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-026",
+  "invests_in": "NSF-funded research with commercial potential",
+  "gives": "$50k (minus $10k fee) via VentureWell sub-award + 7-week customer discovery",
+  "portfolio": "",
+  "duration": "7 weeks",
+  "stage": "Research / pre-company",
+  "founder_elig": "NSF award within 5 years or regional I-Corps completion; team = technical lead + entrepreneurial lead + mentor",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-027",
+  "invests_in": "Graduate student-led startups, any sector",
+  "gives": "$1M+ prizes across 42 teams (2025 first prize $150k)",
+  "portfolio": "",
+  "founder_elig": "≥2 current graduate students, any country",
+  "deadline": "2026 round closed 31 Jan 2026 (event 9–11 Apr)",
+  "app_url": "https://rbpc.rice.edu",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-028",
+  "invests_in": "Emerging-market startups; fintech, impact; Africa Ventures: seed & Series A",
+  "gives": "Programmes (e.g. SHIFT, SANAD Elevate Her 2025) + fund investments",
+  "portfolio": "Seedstars International Ventures II ~ $30M seed fund (2022)",
+  "stage": "Pre-seed / seed (follow-on to Series A)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-029",
+  "invests_in": "Any sector",
+  "gives": "Hero Training residential programme (pays tuition)",
+  "portfolio": "~100 startups per cohort (2025 listing)",
+  "fees": "~$12,000 (2020 listing)",
+  "duration": "5 weeks (2025 listing; earlier 2 months)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-030",
+  "invests_in": "Any sector; DPIIT-recognised startups via incubators",
+  "gives": "Grant up to ₹20 lakh (PoC/prototype) + up to ₹50 lakh debt/convertible via incubators",
+  "portfolio": "Target ~3,600 startups via 300 incubators (planned)",
+  "stage": "Early",
+  "founder_elig": "DPIIT-recognised, incorporated ≤2 years at application",
+  "app_url": "https://seedfund.startupindia.gov.in/",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-031",
+  "invests_in": "Institutions (AIC grants) and school labs (ATL)",
+  "gives": "AIC grants to host institutions (up to ₹10 crore, reported); ATL grants to schools",
+  "portfolio": "102 AICs selected; 8,800+ schools for ATL (AIM guidelines)",
+  "founder_elig": "Institutions apply; startups apply to individual AICs",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-032",
+  "invests_in": "Hardware/physical tech prototypes (PRAYAS)",
+  "gives": "PRAYAS grant up to ₹10 lakh (idea → prototype)",
+  "portfolio": "",
+  "founder_elig": "Indian individuals 18+; no pure software/app; once only, one centre",
+  "stage": "Idea to prototype",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-033",
+  "invests_in": "Tech startups; strong in hardware/IoT, EV, agritech, health, aerospace",
+  "gives": "Pro-Fund Gateway ₹2L–₹30L; incubation up to 2 years (takes equity)",
+  "portfolio": "",
+  "stage": "Idea to PoC (Pro-Fund); MVP/growth (incubation)",
+  "duration": "Incubation up to 2 years",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-034",
+  "invests_in": "IP-based, product-focused tech (ICT, health, cleantech, industrials)",
+  "gives": "Incubation up to 3 years, seed funds (IITB-IoE up to ₹1 crore)",
+  "portfolio": "245+ startups incubated in 20 years (2024)",
+  "duration": "Up to 3 years",
+  "founder_elig": "Founders, academic spin-offs, recent graduates, professionals",
+  "stage": "Idea, pre-seed, seed",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-035",
+  "invests_in": "Deep tech, inclusive tech, climate; aerospace & defence fund",
+  "gives": "Cheques $25k–200k (pre-seed/seed; up to $500k planned 2025); early growth $1–3M",
+  "portfolio": "350+ equity investments; 1,700+ incubated/accelerated (reported)",
+  "stage": "Pre-seed to early growth",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-036",
+  "invests_in": "Any sector; women founders (WSP), social ventures",
+  "gives": "Equity-free grants (WSP ₹10 lakh, reported); pre-incubation and incubation",
+  "portfolio": "600+ women entrepreneurs supported (reported)",
+  "founder_elig": "WSP: women 18+; incubation needs equal/majority ownership and MVP",
+  "duration": "WSP up to 2 years across stages",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-037",
+  "invests_in": "Deep tech: manufacturing, robotics, battery, defence, aerospace, health, space, quantum",
+  "gives": "Incubation, grants (TechPioneer up to ₹5L), investor access",
+  "portfolio": "511 startups incubated; combined valuation > ₹53,000 crore (Dec 2025); alumni Ather, Uniphore, MediBuddy",
+  "stage": "Pre-incubation to growth",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-038",
+  "invests_in": "Tech startups, any sector",
+  "gives": "Lab32 incubation (equity/fee terms not public)",
+  "portfolio": "300+ startups in Lab32; $410M+ raised (T-Hub)",
+  "founder_elig": "Market-ready, ≥1 customer",
+  "duration": "3–6 months (varies by cohort)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-039",
+  "invests_in": "Kerala startups and student innovators, any sector",
+  "gives": "Idea ₹3L, productisation ₹7L (women ₹12L), market ₹10L, scale-up ₹15L, R&D ₹30L (portal)",
+  "portfolio": "",
+  "founder_elig": "Kerala; incorporation + KSUM ID for disbursement",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-040",
+  "invests_in": "Cleantech, health, deep tech, social ventures",
+  "gives": "Seed funding for 2–5% equity; ₹50 crore cleantech fund (2025)",
+  "portfolio": "2,000+ mentored; 124–130+ seed-funded (sources differ)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-041",
+  "invests_in": "Student innovations, any discipline (Gujarat)",
+  "gives": "Up to ₹2.5 lakh PoC via institution",
+  "portfolio": "",
+  "founder_elig": "Students/alumni from Gujarat institutions (up to age 35, reported); apply through institution SSIP cell",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-042",
+  "invests_in": "Gujarat student and early startups, any domain",
+  "gives": "Startup Srujan grants ₹2.5L–10L; Startup Grow incubation 18 months",
+  "portfolio": "",
+  "founder_elig": "Manak: students or alumni ≤5 years of Gujarat institutions; S4: up to age 35",
+  "duration": "Startup Grow 18 months (+6)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-043",
+  "invests_in": "ICT with IoT, AI, blockchain, robotics in health, agri, fintech, environment",
+  "gives": "EIR up to ₹4L; grant up to ₹7L via 51 incubators",
+  "portfolio": "~2,000 startups target over 5 years",
+  "founder_elig": "DPIIT-recognised, <7 years old, founders ≥51% (reported)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-044",
+  "invests_in": "Problem statements from ministries and industry",
+  "gives": "Prizes per problem (₹1.5 lakh at Grand Finale)",
+  "portfolio": "",
+  "founder_elig": "Teams of 6 students from one institution, nominated by the college SPOC after an internal hackathon",
+  "duration": "36-hour Grand Finale",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-045",
+  "invests_in": "Not an investor",
+  "gives": "Free online course + co-founder matching",
+  "portfolio": "100,000+ co-founder matches (site)",
+  "stage": "Idea / pre-founder",
+  "founder_elig": "Anyone; free",
+  "equity": "None",
+  "funding": "None",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-046",
+  "invests_in": "Individuals, not companies",
+  "gives": "Grant over two years + Thiel network (amount: sources differ, $100k–200k)",
+  "portfolio": "~20–30 fellows a year (reported)",
+  "founder_elig": "Age 22 or under, no university degree; must leave school to accept",
+  "duration": "2 years",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-047",
+  "invests_in": "Individuals and teams, any idea",
+  "gives": "One week programme; optional $10k at $1B cap",
+  "portfolio": "",
+  "founder_elig": "Anyone, any age, anywhere; no company needed",
+  "duration": "One week",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-048",
+  "invests_in": "High-reward ideas benefiting India",
+  "gives": "Grants and micro-grants (size not published)",
+  "portfolio": "20 cohorts announced by Oct 2026",
+  "founder_elig": "Age 13+; individuals, teams, organisations",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-049",
+  "invests_in": "Social-impact ventures aligned to UN SDGs",
+  "gives": "$1M seed to global winner + accelerator",
+  "portfolio": "",
+  "founder_elig": "Teams of 2–4 degree students, 18+, with ≥1 from host campus",
+  "duration": "Campus (Feb) → Nationals → Finals (Sep)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-050",
+  "invests_in": "Student-owned businesses, any sector",
+  "gives": "Prizes (global finals pool US$100k, 2026) + EO network",
+  "portfolio": "",
+  "founder_elig": "Student owning a business ≥6 months with ≥$500 revenue or ≥$1,000 investment",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-051",
+  "invests_in": "UAE student and graduate tech ideas",
+  "gives": "Grants to top 3 + entry to Dojo+ (8 weeks)",
+  "portfolio": "",
+  "founder_elig": "UAE university students and recent graduates",
+  "duration": "6–8 weeks",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-052",
+  "invests_in": "Tech, media, design, science",
+  "gives": "Workspace, memberships, investor access",
+  "portfolio": "1,000+ startups; >AED 9 billion raised (govt release)",
+  "founder_elig": "Startups; membership for students/freelancers",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-053",
+  "invests_in": "Sector-agnostic; tracks in life sciences, digital assets, climate, AI",
+  "gives": "AED 250k in-kind + AED 250k cash via SAFE; top-up up to AED 250k",
+  "portfolio": "525 companies after Cohort 18 (2,453 applications, 112 countries)",
+  "stage": "Pre-seed to Series A",
+  "founder_elig": "≥1 founder relocates to Abu Dhabi",
+  "equity": "SAFE for the cash portion",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-054",
+  "invests_in": "Solutions to Dubai government challenges",
+  "gives": "9-week programme, access to decision makers, travel/housing",
+  "portfolio": "4th cohort: 12 entities, 37 companies",
+  "duration": "9 weeks",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-055",
+  "invests_in": "Fintech, insurtech, regtech, Islamic finance",
+  "gives": "No equity (reported): access to banks and investors",
+  "portfolio": "150+ graduates (2023)",
+  "duration": "12–14 weeks",
+  "founder_elig": "Working product, ready to scale",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-056",
+  "invests_in": "UAE student ventures; AI for Good",
+  "gives": "NextGen incubator; grants (e.g. AI for Good US$10k)",
+  "portfolio": "",
+  "founder_elig": "UAE university students (NextGen)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-057",
+  "invests_in": "MENA/Africa: edtech, health, agritech, logistics, fintech, climate, SaaS",
+  "gives": "$65k–120k for minor equity (office-dependent); Riyadh up to SAR 750k for ≤10%",
+  "portfolio": "172 investments total (CB Insights); Riyadh 60+ startups since 2023",
+  "stage": "Seed",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-058",
+  "invests_in": "Saudi tech startups",
+  "gives": "Equity-free funding (~$40k, site) + follow-on for top teams",
+  "portfolio": "126+ graduates (~2021)",
+  "founder_elig": "≥2 founders incl. full-time co-founder (reported)",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-059",
+  "invests_in": "Tech startups in or scaling to Saudi Arabia",
+  "gives": "3-month programme; equity investment from partner (current page; older cohorts zero-equity)",
+  "portfolio": "173 startups across 9 cohorts (Misk)",
+  "stage": "Post-MVP, early traction",
+  "founder_elig": "≥2 team members; any nationality",
+  "duration": "3 months",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-060",
+  "invests_in": "Tech ideas in Qatar",
+  "gives": "Training, space, grants to winning teams",
+  "portfolio": "",
+  "founder_elig": "Teams up to 5, Qatar residents",
+  "app_url": "https://qstp.org.qa/xlr8",
+  "research_date": "2027-01-01"
+ },
+ {
+  "id": "PRG-061",
+  "invests_in": "Bahraini startups",
+  "gives": "Tamkeen: Riyada accelerator costs 100%, prototype grants, Mashroo3i",
+  "portfolio": "",
+  "founder_elig": "Bahraini nationals 18+ (most Tamkeen schemes)",
+  "research_date": "2027-01-01"
+ }
+]

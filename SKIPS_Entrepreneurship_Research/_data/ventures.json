@@ -1,0 +1,223 @@
+{
+ "_note": "Phase 4 – RECOMMENDATION.",
+ "models": [
+  {
+   "model": "SaaS for MSMEs",
+   "disciplines": "MBA + B.Tech",
+   "problem": "Small Gujarat manufacturers track orders and inventory on paper/WhatsApp, causing delays and errors",
+   "customers": "Owners of 10–100 employee MSMEs (textiles, engineering, chemicals)",
+   "opportunity": "Large MSME base in Gujarat with low software adoption",
+   "roles": "MBA: customer discovery, pricing, sales | B.Tech: build (no-code → code), integrations | PGDM (optional): operations workflows",
+   "mvp": "WhatsApp-integrated order & stock tracker for one MSME vertical",
+   "revenue": "Monthly subscription per site",
+   "validation": "20 owner interviews; 3 free pilots; convert 1 to paid",
+   "programme": "SSIP 2.0 PoC grant → iCreate / i-Hub → Microsoft for Startups",
+   "outcome": "Paid pilot + SSIP application",
+   "evidence": "Recommendation (illustrative team model; problems to be validated by students)"
+  },
+  {
+   "model": "AI business tool",
+   "disciplines": "PGDM + B.Tech",
+   "problem": "Sales teams in SMEs lose leads because follow-ups are manual",
+   "customers": "SME sales managers",
+   "opportunity": "AI assistants lower the cost of automation",
+   "roles": "PGDM: sales process, marketing, finance | B.Tech: AI workflow build, data privacy",
+   "mvp": "AI follow-up assistant on top of a CRM sheet",
+   "revenue": "Per-seat SaaS",
+   "validation": "Shadow 5 sales teams; measure follow-up rate before/after",
+   "programme": "NVIDIA Inception / Google for Startups (later) → TIDE 2.0",
+   "outcome": "Measured lift in follow-ups in 2 pilots",
+   "evidence": "Recommendation (illustrative team model; problems to be validated by students)"
+  },
+  {
+   "model": "FinTech",
+   "disciplines": "Finance (MBA/PGDM) + Tech",
+   "problem": "Students and gig workers struggle to track expenses and build credit history",
+   "customers": "Students, first-jobbers, gig workers",
+   "opportunity": "UPI adoption creates transaction data",
+   "roles": "Finance: product rules, compliance awareness, unit economics | Tech: app/no-code build, data security | Marketing: campus growth",
+   "mvp": "Budgeting app with UPI statement import (no lending)",
+   "revenue": "Freemium + partner referrals",
+   "validation": "50-user beta; weekly retention",
+   "programme": "DIFC FinTech Accelerator (later); NSRCEL Campus Founders",
+   "outcome": "Retained beta users; regulatory map",
+   "evidence": "Recommendation (illustrative team model; problems to be validated by students)"
+  },
+  {
+   "model": "E-commerce / D2C",
+   "disciplines": "Marketing + Tech",
+   "problem": "Local artisans (e.g., Gujarati handicrafts) lack online reach and branding",
+   "customers": "Artisans and urban buyers",
+   "opportunity": "D2C and social commerce growth",
+   "roles": "Marketing: brand, content, performance ads | Tech: storefront, analytics | Operations: fulfilment",
+   "mvp": "Instagram/Shopify-style storefront for 5 artisans",
+   "revenue": "Margin on sales",
+   "validation": "₹2,000 test campaign; 30 orders",
+   "programme": "i-Hub; EO GSEA if revenue",
+   "outcome": "First 30 orders; CAC measured",
+   "evidence": "Recommendation (illustrative team model; problems to be validated by students)"
+  },
+  {
+   "model": "HealthTech",
+   "disciplines": "Management + Healthcare (pharmacy/allied health)",
+   "problem": "Elderly patients miss medication doses after hospital discharge",
+   "customers": "Families of elderly patients; clinics",
+   "opportunity": "Ageing population; smartphone adoption",
+   "roles": "Management: model, partnerships | Healthcare: clinical workflow, safety | Tech: reminder app",
+   "mvp": "Medication reminder + caregiver alert (non-diagnostic)",
+   "revenue": "Subscription via clinics",
+   "validation": "2 clinic pilots; adherence tracking",
+   "programme": "BIRAC-linked incubators (check); IIT Madras-style deep-tech routes later",
+   "outcome": "Clinic pilot with adherence data",
+   "evidence": "Recommendation (illustrative team model; problems to be validated by students)"
+  },
+  {
+   "model": "Hardware product",
+   "disciplines": "Engineering + Business",
+   "problem": "Small workshops lack affordable machine-monitoring to prevent downtime",
+   "customers": "Small manufacturing workshops",
+   "opportunity": "Low-cost IoT sensors",
+   "roles": "Engineering: sensor prototype | Business: pricing, channel, service model | Finance: BOM costing",
+   "mvp": "Clip-on vibration/temperature sensor with alert",
+   "revenue": "Device + monthly monitoring fee",
+   "validation": "5 workshop installs; downtime logs",
+   "programme": "NIDHI-PRAYAS (hardware, ≤ ₹10 lakh) via PRAYAS centre; HAX (long-term)",
+   "outcome": "Working prototype in 5 sites",
+   "evidence": "Recommendation (illustrative team model; problems to be validated by students)"
+  },
+  {
+   "model": "AgriTech",
+   "disciplines": "Agriculture/Science + Tech",
+   "problem": "Farmers get poor prices due to limited market information",
+   "customers": "Smallholder farmers, FPOs in Gujarat",
+   "opportunity": "Digital public infrastructure and FPO growth",
+   "roles": "Domain: farmer research, FPO access | Tech: SMS/WhatsApp price tool | Business: revenue model with FPOs",
+   "mvp": "WhatsApp price alert for 3 crops via FPO",
+   "revenue": "FPO subscription / buyer commission",
+   "validation": "2 FPO pilots; price realised vs baseline",
+   "programme": "SSIP; Village Capital-style impact programmes",
+   "outcome": "FPO pilot results",
+   "evidence": "Recommendation (illustrative team model; problems to be validated by students)"
+  },
+  {
+   "model": "Consumer product (design-led)",
+   "disciplines": "Design + Business",
+   "problem": "Students want affordable, sustainable everyday products",
+   "customers": "College students",
+   "opportunity": "Sustainability and D2C trends",
+   "roles": "Design: product and packaging | Business: sourcing, pricing, sales | Marketing: community launch",
+   "mvp": "Small batch of 100 units sold on campus and online",
+   "revenue": "Product sales",
+   "validation": "Pre-orders before production",
+   "programme": "Sheraa-style student bootcamps; GSEA",
+   "outcome": "100 units sold profitably",
+   "evidence": "Recommendation (illustrative team model; problems to be validated by students)"
+  },
+  {
+   "model": "Financial automation",
+   "disciplines": "Commerce + Tech",
+   "problem": "Small businesses struggle with GST reconciliation and invoicing",
+   "customers": "Small traders and accountants",
+   "opportunity": "GST digitisation",
+   "roles": "Commerce: accounting rules and customer access | Tech: automation build | Marketing: accountant channel",
+   "mvp": "Invoice-to-GST reconciliation helper for accountants",
+   "revenue": "Per-client subscription",
+   "validation": "10 accountant interviews; 3 pilots",
+   "programme": "TIDE 2.0; Microsoft for Startups",
+   "outcome": "Paid accountant pilots",
+   "evidence": "Recommendation (illustrative team model; problems to be validated by students)"
+  },
+  {
+   "model": "Social impact",
+   "disciplines": "Social sciences + Tech",
+   "problem": "Informal workers cannot easily find verified training and jobs nearby",
+   "customers": "Informal workers; NGOs; employers",
+   "opportunity": "Skilling demand and mobile access",
+   "roles": "Social sciences: field research, impact measurement | Tech: matching app | Management: NGO/employer partnerships",
+   "mvp": "Voice-first job/training finder piloted with one NGO",
+   "revenue": "Employer fees / CSR grants",
+   "validation": "NGO pilot with 100 users; placement outcomes",
+   "programme": "Hult Prize campus round; Emergent Ventures India",
+   "outcome": "Pilot with measured placements",
+   "evidence": "Recommendation (illustrative team model; problems to be validated by students)"
+  },
+  {
+   "model": "EdTech for skills",
+   "disciplines": "Education/Humanities + Tech",
+   "problem": "Vernacular-medium students struggle with English interview skills",
+   "customers": "Tier-2/3 college students in Gujarat",
+   "opportunity": "AI speech tools",
+   "roles": "Domain: pedagogy | Tech: AI practice tool | Business: college partnerships",
+   "mvp": "AI mock-interview practice in Gujarati/English",
+   "revenue": "B2B2C licences to colleges",
+   "validation": "2 college pilots; score improvement",
+   "programme": "SSIP; Smart India Hackathon themes",
+   "outcome": "College pilots",
+   "evidence": "Recommendation (illustrative team model; problems to be validated by students)"
+  },
+  {
+   "model": "Climate & sustainability",
+   "disciplines": "Engineering + Management",
+   "problem": "Small textile units waste water and energy",
+   "customers": "Textile MSMEs in Ahmedabad/Surat",
+   "opportunity": "Regulatory and cost pressure",
+   "roles": "Engineering: audit tool | Management: savings model, financing | Finance: ROI",
+   "mvp": "Energy/water audit + savings tracker",
+   "revenue": "Audit fee + share of savings",
+   "validation": "3 unit audits; verified savings",
+   "programme": "IIM Calcutta Innovation Park cleantech fund (later); CDL",
+   "outcome": "Verified savings case studies",
+   "evidence": "Recommendation (illustrative team model; problems to be validated by students)"
+  }
+ ],
+ "team_formation": [
+  [
+   1,
+   "Registration & skills inventory",
+   "Week 0",
+   "Every student completes a skills/role inventory (strategy, operations, finance, marketing, build, domain) and lists 3 problem interests."
+  ],
+  [
+   2,
+   "Problem marketplace",
+   "Week 1 S1",
+   "Students and partner organisations (MSMEs, NGOs, hospitals, FPOs) post problems; 60-second problem pitches."
+  ],
+  [
+   3,
+   "Matching round",
+   "Week 1 S2",
+   "Students rank problems; algorithm/faculty balance teams of 4–5 with ≥3 disciplines and ≥1 builder; no more than 2 from one programme."
+  ],
+  [
+   4,
+   "Team charter",
+   "Week 1–2",
+   "Roles, decision rules, meeting rhythm, conflict process, exit clause; signed and filed."
+  ],
+  [
+   5,
+   "Role cards",
+   "Continuous",
+   "Each member owns a discipline role (see Learning Pathways) plus shared customer work."
+  ],
+  [
+   6,
+   "Fortnightly health check",
+   "Every 2 weeks",
+   "Anonymous peer ratings (workbook 09) flag problems early; faculty mediation if needed."
+  ],
+  [
+   7,
+   "Re-formation window",
+   "After validation gate",
+   "Teams may pivot, merge or release members after the validation decision (U26)."
+  ],
+  [
+   8,
+   "Equity & IP clarity",
+   "Before incubation",
+   "Founder agreement with vesting; student-friendly SKIPS IP policy (Phase 7)."
+  ]
+ ]
+}
