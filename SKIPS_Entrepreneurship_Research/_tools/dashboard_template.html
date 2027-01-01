@@ -94,6 +94,7 @@ function home(m) {
       ${tile("globe", D.partners.length, "candidates, no partnership claimed", "International partners", "partners")}
       ${tile("pin", D.ecosystem.length, "schemes, incubators, investors", "India & Gujarat support", "ecosystem")}
       ${tile("book", 3, "12 weeks · 24 weeks · 3 trimesters", "Courses we propose", "courses")}
+      <a class="tile click" href="16_Course_Plan_5_Credit_45_Sessions.html" style="text-decoration:none;color:inherit"><div class="tico">${ic("list", 19)}</div><b>45</b><span class="t">5-credit course: session plans</span><span>lesson flow, labs, assignments, 160+ videos</span></a>
       ${tile("link", D.sources.length, "dated source links", "Sources", "sources")}</div>
     ${sec("star", "Best opportunities for SKIPS right now")}
     <div class="grid">${(D.top || []).slice(0, 6).map((t, i) => `<div class="card"><div class="tags"><span class="tag acc">${ic("star", 12)} Priority ${i + 1}</span><span class="tag">Class ${esc(t[1])}</span></div><h3>${esc(t[0])}</h3><div style="font-size:14px">${esc(t[2])}</div>
@@ -177,6 +178,7 @@ function courses(m) {
   const P = {A: ["Programme A · Foundation", "12 weeks", "Problem → validated idea → first prototype", "target"], B: ["Programme B · Venture Building", "24 weeks", "Tested MVP → first customers → investor-ready", "layers"], C: ["Programme C · Venture Creation", "3 trimesters", "Validate → build & launch → grow & fundraise → Demo Day", "rocket"]};
   const sel = S.f && P[S.f] ? S.f : "A";
   m.innerHTML = head("book", "Courses we propose", "Three connected programmes for MBA, PGDM, B.Tech and other students, built on one common foundation (recommendation).") +
+    `<a class="hero" href="16_Course_Plan_5_Credit_45_Sessions.html" style="text-decoration:none"><div class="mark">${ic("list", 26)}</div><div><h1>New: 5-credit subject, 45 session plans</h1><p>Every session with what to teach, a 100-minute lesson flow, a hands-on practical, assignments, rubrics and verified videos from YC Startup School, Stanford, Harvard and NPTEL. Open the course plan →</p></div></a>` +
     `<div class="tiles">${Object.entries(P).map(([k, p]) => `<button class="tile click" data-p="${k}" style="${k === sel ? "border:2px solid var(--brand);box-shadow:0 0 0 4px #1f4a8a14" : ""}"><div class="tico">${ic(p[3], 19)}</div><b style="font-size:17px">${p[0]}</b><span class="t">${p[1]}</span><span>${p[2]}</span></button>`).join("")}</div>
     ${sec("calendar", `Week by week · Programme ${sel}`)}${(D.weeks || []).filter(w => w.prog === sel).map(w => `<div class="week"><div class="w">${esc(w.week)}</div><div><div class="m">${esc(w.module)}</div><b>${esc(w.title)}</b><div style="font-size:13.5px;color:var(--mute)">Output: ${esc(w.output)}</div></div></div>`).join("")}
     ${note("Full detail is in workbooks 05–07 (weekly plans), 08 (144 session plans) and 09 (assessment &amp; rubrics), and in the Master Book.")}

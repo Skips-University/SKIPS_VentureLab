@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entrepreneurship & Venture Creation – 5-Credit Course Plan (45 Sessions)</title>
+<style>
+/*__CSS__*/
+.hero{background:linear-gradient(120deg,var(--navy),#24467f);color:#fff;border-radius:16px;padding:24px 26px;margin-bottom:18px;display:flex;gap:20px;align-items:center;box-shadow:var(--shadow)}
+.hero h1{margin:0;font-size:23px;letter-spacing:-.01em}.hero p{margin:6px 0 0;color:#c9d5ec;max-width:860px}.hero .mark{width:54px;height:54px;border-radius:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;box-shadow:var(--shadow)}
+.box h3{margin:0 0 10px;font-size:15.5px;display:flex;gap:8px;align-items:center}.box ul,.box ol{margin:0;padding-left:20px}.box li{margin:5px 0}
+.checks{list-style:none;padding:0!important}.checks li{display:flex;gap:9px;align-items:flex-start}.checks .ic{color:var(--ok);margin-top:3px}
+.units{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.unit{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 16px;box-shadow:var(--shadow);text-align:left;border-top:4px solid var(--uc)}
+.unit:hover{border-color:#9fb2d3;border-top-color:var(--uc)}.unit small{color:var(--mute);display:block}.unit b{display:block;margin:4px 0;font-size:15px;line-height:1.35}
+.stack{display:flex;height:30px;border-radius:9px;overflow:hidden;margin:6px 0 12px}.stack i{display:grid;place-items:center;color:#fff;font-size:12px;font-style:normal;font-weight:600;white-space:nowrap;overflow:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:var(--mute)}.legend span{display:flex;gap:6px;align-items:center}.legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+/* session workspace */
+.sx{display:grid;grid-template-columns:290px minmax(0,1fr);gap:18px;align-items:start}
+.rail{position:sticky;top:78px;max-height:calc(100vh - 96px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:8px}
+.rail .uh{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--mute);padding:10px 10px 4px;display:flex;gap:7px;align-items:center}
+.rail .uh i{width:9px;height:9px;border-radius:3px;background:var(--uc)}
+.rail button{display:flex;gap:10px;align-items:center;width:100%;text-align:left;border:0;background:none;padding:7px 9px;border-radius:9px;font-size:13.5px;line-height:1.3}
+.rail button:hover{background:var(--soft)}.rail button.on{background:var(--brand);color:#fff}.rail button.on .sn{background:#ffffff26;color:#fff}
+.sn{flex:none;width:28px;height:28px;border-radius:8px;background:var(--soft);color:var(--brand);display:grid;place-items:center;font-weight:700;font-size:12.5px}
+.rail .dot{margin-left:auto;flex:none;color:var(--acc)}.rail button.on .dot{color:#fff}
+.rail input{width:100%;border:1px solid var(--line);border-radius:9px;padding:8px 10px;font:inherit;font-size:13.5px;margin-bottom:4px;background:var(--bg)}
+.msel{display:none}
+.shead{background:linear-gradient(120deg,var(--navy),#24467f);color:#fff;border-radius:16px;padding:20px 24px;box-shadow:var(--shadow);margin-bottom:14px}
+.shead .top{display:flex;justify-content:space-between;gap:12px;align-items:center;color:#aebfdf;font-size:13px;font-weight:600;letter-spacing:.03em}
+.shead h1{margin:6px 0 12px;font-size:24px;line-height:1.25;letter-spacing:-.01em}
+.chips{display:flex;flex-wrap:wrap;gap:7px}.chips span{display:inline-flex;gap:6px;align-items:center;background:#ffffff1a;border:1px solid #ffffff26;border-radius:999px;padding:3px 11px;font-size:12.5px;color:#e4ebf7}
+.navb{display:flex;gap:6px}.navb button{display:inline-flex;align-items:center;gap:4px;background:#ffffff1a;border:1px solid #ffffff33;color:#fff;border-radius:9px;padding:5px 10px;font-size:13px}
+.navb button:hover{background:#ffffff33}.navb button:disabled{opacity:.35;cursor:default}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;align-items:start}.sgrid>div{display:flex;flex-direction:column;gap:14px}
+.flowbar{display:flex;height:12px;border-radius:6px;overflow:hidden;margin:2px 0 12px}.flowbar i{display:block}
+.flow{display:grid;grid-template-columns:76px 1fr;gap:8px 12px;font-size:14px}.flow .t{font-weight:700;color:var(--brand);font-variant-numeric:tabular-nums;display:flex;gap:7px;align-items:center}
+.flow .t i{width:9px;height:9px;border-radius:3px;flex:none}
+.steps{counter-reset:s;list-style:none;padding:0!important}.steps li{counter-increment:s;display:flex;gap:11px;align-items:flex-start;margin:8px 0}
+.steps li::before{content:counter(s);flex:none;width:24px;height:24px;border-radius:50%;background:var(--soft);color:var(--brand);font-weight:700;font-size:12.5px;display:grid;place-items:center}
+.outbox{background:var(--okbg);border-radius:10px;padding:10px 13px;font-size:14px;margin-top:10px;display:flex;gap:9px}.outbox .ic{color:var(--ok);margin-top:2px}
+.asg{border-left:4px solid var(--acc)}.asg .aid{display:inline-block;background:var(--warnbg);color:var(--warn);font-weight:700;border-radius:7px;padding:1px 8px;font-size:12.5px;margin-right:6px}
+.side-note{font-size:14px}.side-note h3{font-size:14px!important}.side-note p{margin:0}
+.tipc{background:#fff8ee;border-color:#f3dcb8}.indc{background:#eef5ff;border-color:#cfe0f7}.exitc{background:var(--okbg);border-color:#c5e6d2}
+.vg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.vc{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);text-align:left;padding:0}
+.vc:hover{border-color:#9fb2d3;transform:translateY(-1px)}.vc .th{position:relative;aspect-ratio:16/9;background:#0b1424 center/cover no-repeat}
+.vc .th .pl{position:absolute;inset:0;display:grid;place-items:center;color:#fff;background:linear-gradient(0deg,#0008,transparent 55%)}
+.vc .th .pl .ic{filter:drop-shadow(0 2px 6px #0009)}.vc .th .len{position:absolute;right:7px;bottom:7px;background:#000c;color:#fff;font-size:11.5px;font-weight:600;padding:1px 6px;border-radius:5px}
+.vc .th .role{position:absolute;left:7px;top:7px;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;color:#fff}
+.role.pre{background:#d9822b}.role.cls{background:#1f4a8a}.role.deep{background:#4b5b76}
+.vc .vb{padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px}.vc .vb b{font-size:13.5px;line-height:1.35}.vc .vb small{color:var(--mute);font-size:12.5px}
+.vc .vb .sl{font-size:12px;color:var(--brand);font-weight:600}
+.rlist{list-style:none;padding:0!important;margin:0}.rlist li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line)}.rlist li:last-child{border:0}
+.rlist .ic{color:var(--brand);margin-top:3px}.rlist small{color:var(--mute);display:block}
+.cal td{vertical-align:top}.cal button{border:0;background:var(--soft);border-radius:9px;padding:7px 10px;text-align:left;width:100%;font-size:13.5px;line-height:1.35}
+.cal button:hover{background:#dfe8f6}.cal button b{color:var(--brand);margin-right:5px}.cal .rv{background:#fdf2d8}.cal .rv:hover{background:#fae7bb}
+.rub th:first-child,.rub td:first-child{font-weight:600;width:170px}.lv{font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+#modal{position:fixed;inset:0;background:#0b1424e6;display:none;place-items:center;z-index:60;padding:20px}#modal.open{display:grid}
+#modal .mb{width:min(1000px,100%);background:#000;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px #000a}
+#modal iframe{width:100%;aspect-ratio:16/9;border:0;display:block}#modal .mf{background:#fff;display:flex;gap:10px;align-items:center;padding:10px 14px}
+#modal .mf b{font-size:14px;flex:1}#modal .x{border:0;background:var(--soft);border-radius:9px;padding:6px 12px;font-weight:600}
+.pl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.plc{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 15px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}
+.plc:hover{border-color:#9fb2d3}.plc .pi{width:40px;height:40px;border-radius:10px;background:#c4302b;color:#fff;display:grid;place-items:center;flex:none}.plc small{color:var(--mute);display:block}
+.vg.cmp{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.vg.cmp .vc{flex-direction:row;align-items:stretch}
+.vg.cmp .vc .th{width:150px;flex:none;aspect-ratio:auto;min-height:96px}.vg.cmp .vc .th .pl .ic{width:30px;height:30px}.vg.cmp .vc .th .role{font-size:10px;padding:1px 6px;left:5px;top:5px}
+@media(max-width:1180px){.sgrid{grid-template-columns:1fr}}
+@media(max-width:940px){.sx{grid-template-columns:1fr}.rail{display:none}.msel{display:block;width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);font:inherit;margin-bottom:12px}.two{grid-template-columns:1fr}}
+@media print{aside.side,.topbar,.rail,.msel,.navb,#modal,.noprint{display:none!important}.sx,.sgrid{display:block}.shead{background:#fff;color:#000;border:1px solid #999}.shead .top,.chips span{color:#000}.box{break-inside:avoid;margin-bottom:10px}.vc .th{display:none}.vg{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<div class="app">
+<aside class="side" id="side">
+  <div class="brand" onclick="go('overview')"><div class="mark" id="mk"></div><div><b>Entrepreneurship &amp; Venture Creation</b><small>5 credits · 45 sessions</small></div></div>
+  <nav id="nav"></nav><div class="foot" id="foot"></div>
+</aside><div class="scrim" id="scrim"></div>
+<div class="main">
+  <div class="topbar"><button id="menu" aria-label="Menu"></button>
+    <div class="search"><span id="sic"></span><input id="q" placeholder="Search sessions, topics, videos, assignments… e.g. pricing, MVP, SSIP" autocomplete="off"><div id="results"></div></div>
+    <a class="tbtn" id="dashbtn" href="index.html"></a><button class="tbtn" id="printbtn"></button><button class="tbtn" id="lockbtn" title="Lock this site"></button></div>
+  <div class="content" id="main"></div>
+</div></div>
+<div id="modal"><div class="mb"><div id="frame"></div><div class="mf"><b id="mt"></b><a class="btn o" id="myt" target="_blank" rel="noopener">YouTube</a><button class="x" id="mx">Close</button></div></div></div>
+<script>
+/*__ICONS__*/
+const C=/*__DATA__*/null;
+const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SS=C.sessions,M=C.meta,UC={U1:"#1f4a8a",U2:"#2f8a5b",U3:"#d9822b",U4:"#7a4bb0",U5:"#b6473f"};
+const uname=u=>(C.units.find(x=>x[0]===u)||[])[1]||u;
+const VIDS=[];const seen={};SS.forEach(s=>s.videos.forEach(v=>{if(!seen[v.id]){seen[v.id]={...v,sessions:[]};VIDS.push(seen[v.id])}seen[v.id].sessions.push(s.no)}));
+const ASG=SS.filter(s=>s.asg).map(s=>({id:s.asg[0],title:s.asg[1],task:s.asg[2],deliv:s.asg[3],due:s.asg[4],no:s.no}));
+const ROLE={pre:"Watch before class",cls:"Show in class",deep:"Go deeper"};
+const SEC=[["Course"],["overview","home","Course overview"],["session","list","Session plans",45],["calendar","calendar","15-week calendar"],
+ ["Practice"],["labs","flask","Practicals & labs",45],["assign","clipboard","Assignments",ASG.length],["assess","award","Assessment & rubrics"],
+ ["Resources"],["videos","video","Video library",VIDS.length],["reading","book","Readings & books",C.books.length+C.resources.length]];
+const S={v:"overview",n:1,f:{}};
+function nav(){$("#nav").innerHTML=SEC.map(x=>x.length===1?`<div class="navlabel">${x[0]}</div>`:`<button data-v="${x[0]}" class="${S.v===x[0]?"on":""}">${ic(x[1],18)}<span>${x[2]}</span>${x[3]!==undefined?`<span class="cnt">${x[3]}</span>`:""}</button>`).join("");
+ document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>{go(b.dataset.v);closeNav()});}
+const closeNav=()=>{$("#side").classList.remove("open");$("#scrim").classList.remove("open")};
+function go(v,n){S.v=v;if(n)S.n=n;nav();({overview,session,calendar,labs,assign,assess,videos,reading})[v]($("#main"));
+ const h=v==="session"?"#session-"+S.n:"#"+v;if(location.hash!==h)history.replaceState(null,"",h);window.scrollTo(0,0);}
+function fromHash(){const h=location.hash.slice(1),m=h.match(/^session-(\d+)$/);if(m)return go("session",Math.min(45,Math.max(1,+m[1])));go(SEC.some(x=>x[0]===h)?h:"overview");}
+window.addEventListener("hashchange",fromHash);
+const head=(icon,t,lead)=>`<div class="phead"><div class="chip">${ic(icon,22)}</div><div><h1>${esc(t)}</h1>${lead?`<p>${lead}</p>`:""}</div></div>`;
+const sec=(icon,t)=>`<h2 class="sec">${ic(icon,19)} ${t}</h2>`;
+const note=t=>`<div class="note">${ic("info",17)}<div>${t}</div></div>`;
+const vcard=(v,showS)=>`<button class="vc" data-vid="${v.id}" data-t="${esc(v.title)}"><div class="th" style="background-image:url('https://i.ytimg.com/vi/${v.id}/mqdefault.jpg')"><div class="pl">${ic("play",42)}</div>${v.role?`<span class="role ${v.role}">${ROLE[v.role]}</span>`:""}${v.len?`<span class="len">${esc(v.len)}</span>`:""}</div>
+ <div class="vb"><b>${esc(v.title)}</b><small>${esc(v.channel)}</small>${showS?`<span class="sl">Session ${v.sessions.join(", ")}</span>`:""}</div></button>`;
+function bindVideos(root){root.querySelectorAll("[data-vid]").forEach(b=>b.onclick=()=>play(b.dataset.vid,b.dataset.t));root.querySelectorAll("[data-go]").forEach(b=>b.onclick=e=>{e.preventDefault();const [v,n]=b.dataset.go.split(":");go(v,n?+n:undefined)});}
+function play(id,t){$("#frame").innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="${esc(t)}"></iframe>`;
+ $("#mt").textContent=t;$("#myt").href="https://www.youtube.com/watch?v="+id;$("#myt").innerHTML="Open on YouTube "+ic("ext",14);$("#modal").classList.add("open");}
+const closeModal=()=>{$("#modal").classList.remove("open");$("#frame").innerHTML=""};
+
+function overview(m){
+ const tile=(icon,n,t,s,v)=>`<button class="tile ${v?"click":""}" ${v?`data-go="${v}"`:""}><div class="tico">${ic(icon,19)}</div><b>${n}</b><span class="t">${t}</span><span>${s}</span></button>`;
+ const AC=["#1f4a8a","#3f6fb5","#6b93cf","#2f8a5b","#5cae7f","#d9822b","#e6a35c","#b6473f"];
+ const coCount=(co,u)=>SS.filter(s=>s.unit===u&&(s.co.includes(co)||/CO1–CO6/.test(s.co))).length;
+ m.innerHTML=`<div class="hero"><div class="mark">${ic("book",28)}</div><div><h1>${esc(M.title)}: 5-credit course plan</h1><p>${esc(M.outcome)}</p></div></div>
+ <div class="tiles">${tile("award",M.credits,"Credits",esc(M.weeks))}${tile("list",M.sessions,"Sessions","100 min each · open any session","session:1")}${tile("clock","75 h","Contact hours","+ about 90 h self-study & fieldwork")}
+ ${tile("layers",C.units.length,"Units","9 sessions per unit")}${tile("flask",45,"Practicals","one hands-on lab in every session","labs")}${tile("clipboard",ASG.length,"Assignments","A1–A12, with rubric","assign")}
+ ${tile("video",VIDS.length,"Videos",C.playlists.length+" full playlists · YC, Stanford, Harvard, NPTEL","videos")}${tile("book",C.books.length+C.resources.length,"Readings & resources","books, PG essays, official portals","reading")}</div>
+ ${sec("layers","Five units")}<div class="units">${C.units.map(u=>`<button class="unit" style="--uc:${UC[u[0]]}" data-go="session:${+u[2].split("–")[0]}"><small>${u[0]} · Sessions ${u[2]} · ${u[3]}</small><b>${esc(u[1])}</b><small>${u[4]}</small></button>`).join("")}</div>
+ <div class="two" style="margin-top:14px"><div class="box"><h3>${ic("info",17)} Course details</h3><dl class="kv"><dt>Code</dt><dd>${esc(M.code)}</dd><dt>Credits / hours</dt><dd>${esc(M.hours)}</dd><dt>Session format</dt><dd>${esc(M.ltp)}</dd><dt>For</dt><dd>${esc(M.audience)}</dd><dt>Status</dt><dd><span class="tag acc">${esc(M.status)}</span></dd></dl></div>
+ <div class="box"><h3>${ic("target",17)} Course objectives</h3><ul class="checks">${C.objectives.map(o=>`<li>${ic("check",16)}<span>${esc(o)}</span></li>`).join("")}</ul></div></div>
+ ${sec("target","Course outcomes (COs) and where they are taught")}<div class="tw"><table><thead><tr><th>CO</th><th>Students will be able to…</th><th>Bloom level</th>${C.units.map(u=>`<th class="num">${u[0]}</th>`).join("")}</tr></thead><tbody>
+ ${C.cos.map(c=>`<tr><td><b>${c[0]}</b></td><td>${esc(c[1])}</td><td>${esc(c[2])}</td>${C.units.map(u=>{const k=coCount(c[0],u[0]);return `<td class="num">${k?`<span class="tag ${k>4?"ok":""}">${k}</span>`:"·"}</td>`}).join("")}</tr>`).join("")}</tbody></table></div>
+ <p style="font-size:13px;color:var(--mute)">Numbers = sessions in that unit that teach the CO. PO mapping is to be completed by the SKIPS IQAC for each programme.</p>
+ ${sec("award","How students are graded (100 marks)")}<div class="box"><div class="stack">${C.assessment.map((a,i)=>`<i style="width:${a[2]}%;background:${AC[i]}" title="${esc(a[1])}">${a[2]}</i>`).join("")}</div>
+ <div class="legend">${C.assessment.map((a,i)=>`<span><i style="background:${AC[i]}"></i>${esc(a[1])}: ${a[2]}</span>`).join("")}</div><p style="margin:10px 0 0"><a href="#" data-go="assess">Full assessment scheme and rubrics ${ic("arrow",14)}</a></p></div>
+ ${note("This course plan is a <b>recommendation</b> by the research team. Every video was confirmed on YouTube (title and channel) and every reading link was checked on "+esc(C.verified)+". Government rules (DPIIT, SISFS, GST, SSIP) change, so always check the official page linked in each session.")}`;
+ bindVideos(m);m.querySelectorAll("[data-go]").forEach(b=>b.onclick=e=>{e.preventDefault();const [v,n]=b.dataset.go.split(":");go(v,n?+n:undefined)});}
+
+function session(m){const s=SS[S.n-1];const u=C.units.find(x=>x[0]===s.unit);
+ const FC=["#d9822b","#1f4a8a","#2f8a5b","#7a4bb0","#4b5b76","#b6473f"];
+ const mins=f=>{const [a,b]=f[0].split("–").map(Number);return (b-a)||10};
+ const rail=`<div class="rail"><input id="rf" placeholder="Find a session…" value="${esc(S.f.rail||"")}"><div id="rl"></div></div>`;
+ m.innerHTML=`<select class="msel" id="ms">${SS.map(x=>`<option value="${x.no}" ${x.no===s.no?"selected":""}>${x.no}. ${esc(x.title)}</option>`).join("")}</select>
+ <div class="sx">${rail}<div>
+  <div class="shead"><div class="top"><span>SESSION ${s.no} OF 45 · WEEK ${s.week}</span><div class="navb"><button id="pv" ${s.no===1?"disabled":""}>${ic("chevl",15)} Prev</button><button id="nx" ${s.no===45?"disabled":""}>Next ${ic("chevr",15)}</button></div></div>
+   <h1>${esc(s.title)}</h1><div class="chips"><span>${ic("layers",14)} ${s.unit} · ${esc(u[1])}</span><span>${ic("clock",14)} ${M.session_min} min</span><span>${ic("flask",14)} ${esc(s.type)}</span><span>${ic("target",14)} ${esc(s.co)} · Bloom ${esc(s.bloom)}</span>${s.asg?`<span>${ic("clipboard",14)} Assignment ${s.asg[0]}</span>`:""}</div></div>
+  <div class="sgrid"><div>
+   <div class="box"><h3>${ic("target",17)} Learning objectives: by the end, students can…</h3><ul class="checks">${s.goals.map(g=>`<li>${ic("check",16)}<span>${esc(g)}</span></li>`).join("")}</ul></div>
+   <div class="box"><h3>${ic("book",17)} What to teach</h3><ul>${s.teach.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>
+   <div class="box"><h3>${ic("clock",17)} Lesson flow (${M.session_min} minutes)</h3><div class="flowbar">${s.flow.map((f,i)=>`<i style="width:${mins(f)}%;background:${FC[i%FC.length]}"></i>`).join("")}</div>
+    <div class="flow">${s.flow.map((f,i)=>`<div class="t"><i style="background:${FC[i%FC.length]}"></i>${esc(f[0])}</div><div>${esc(f[1])}</div>`).join("")}</div>
+    <p style="margin:12px 0 0;font-size:14px"><b>Opening hook:</b> ${esc(s.hook)}</p></div>
+   <div class="box"><h3>${ic("flask",17)} Practical / lab: ${esc(s.lab)}</h3><ol class="steps">${s.steps.map(x=>`<li><span>${esc(x)}</span></li>`).join("")}</ol>
+    <div class="outbox">${ic("check",16)}<div><b>Lab output (goes into the lab record):</b> ${esc(s.output)}</div></div><p style="margin:10px 0 0;font-size:13.5px;color:var(--mute)">${ic("pen",14)} Tools &amp; templates: ${esc(s.tools)}</p></div>
+   ${s.asg?`<div class="box asg"><h3>${ic("clipboard",17)} Assignment</h3><div><span class="aid">${s.asg[0]}</span><b>${esc(s.asg[1])}</b></div><p style="margin:8px 0">${esc(s.asg[2])}</p><dl class="kv"><dt>Submit</dt><dd>${esc(s.asg[3])}</dd><dt>Due</dt><dd>${esc(s.asg[4])}</dd><dt>Graded with</dt><dd>Assignment rubric (completeness, evidence, insight)</dd></dl></div>`:""}
+   <div class="box"><h3>${ic("video",17)} Video resources (${s.videos.length})</h3><div class="vg cmp">${s.videos.map(v=>vcard(v)).join("")}</div>
+    <div class="legend" style="margin-top:10px"><span><i style="background:#d9822b"></i>Watch before class</span><span><i style="background:#1f4a8a"></i>Show in class</span><span><i style="background:#4b5b76"></i>Go deeper (optional)</span></div></div>
+  </div><div>
+   <div class="box side-note exitc"><h3>${ic("msg",16)} Exit ticket</h3><p>${esc(s.exit)}</p></div>
+   <div class="box side-note"><h3>${ic("book",16)} Readings &amp; resources</h3><ul class="rlist">${s.read.map(r=>`<li>${ic("link",15)}<div><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a><small>${esc(r.by)}</small></div></li>`).join("")}</ul></div>
+   <div class="box side-note tipc"><h3>${ic("bulb",16)} Faculty notes</h3><p>${esc(s.tips)}</p></div>
+   <div class="box side-note indc"><h3>${ic("pin",16)} India &amp; Gujarat context</h3><p>${esc(s.india)}</p></div>
+   <div class="box side-note"><h3>${ic("award",16)} How this session is assessed</h3><p>Lab output → lab record (15 marks overall).${s.asg?` Assignment ${s.asg[0]} → assignments (15 marks overall).`:""}${/Review|Pitch/.test(s.type)?" This is a graded review session: see Assessment &amp; rubrics.":""}</p></div>
+   <button class="btn o noprint" id="pr2">${ic("print",15)} Print this session</button>
+  </div></div></div></div>`;
+ const drawRail=()=>{const f=($("#rf").value||"").toLowerCase();S.f.rail=$("#rf").value;let h="",cu="";
+  SS.filter(x=>!f||(x.no+" "+x.title+" "+x.teach.join(" ")).toLowerCase().includes(f)).forEach(x=>{if(x.unit!==cu){cu=x.unit;h+=`<div class="uh" style="--uc:${UC[cu]}"><i></i>${cu} · ${esc(uname(cu))}</div>`}
+   h+=`<button data-n="${x.no}" class="${x.no===s.no?"on":""}"><span class="sn">${x.no}</span><span>${esc(x.title)}</span>${x.asg?`<span class="dot" title="Assignment ${x.asg[0]}">${ic("clipboard",14)}</span>`:/Review|Pitch/.test(x.type)?`<span class="dot" title="Graded review">${ic("award",14)}</span>`:""}</button>`});
+  $("#rl").innerHTML=h||`<div class="empty">No match</div>`;$("#rl").querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>go("session",+b.dataset.n));
+  const on=$("#rl .on");if(on&&!f)on.scrollIntoView({block:"nearest"});};
+ $("#rf").oninput=drawRail;drawRail();
+ $("#ms").onchange=e=>go("session",+e.target.value);$("#pv").onclick=()=>go("session",s.no-1);$("#nx").onclick=()=>go("session",s.no+1);$("#pr2").onclick=()=>window.print();
+ bindVideos(m);}
+
+function calendar(m){const due={};ASG.forEach(a=>{const n=+(a.due.match(/\d+/)||[0])[0];(due[Math.ceil(n/3)]=due[Math.ceil(n/3)]||[]).push(a.id+" due (S"+n+")")});
+ m.innerHTML=head("calendar","15-week calendar","Three 100-minute sessions a week. Yellow cells are graded reviews or pitch events.")+
+ `<div class="tw"><table class="cal"><thead><tr><th>Week</th><th>Unit</th><th>Session A</th><th>Session B</th><th>Session C</th><th>Assignments</th></tr></thead><tbody>${Array.from({length:15},(_,w)=>{const xs=SS.filter(s=>s.week===w+1);
+ return `<tr><td><b>${w+1}</b></td><td><span class="tag" style="background:${UC[xs[0].unit]};color:#fff">${xs[0].unit}</span></td>${xs.map(s=>`<td><button class="${/Review|Pitch/.test(s.type)?"rv":""}" data-go="session:${s.no}"><b>${s.no}</b>${esc(s.title)}</button></td>`).join("")}
+ <td style="font-size:13px">${[...xs.filter(s=>s.asg).map(s=>`<span class="tag acc">${s.asg[0]} set</span>`),...(due[w+1]||[]).map(d=>`<span class="tag">${esc(d)}</span>`)].join(" ")}</td></tr>`}).join("")}</tbody></table></div>
+ ${note("Quizzes: Quiz 1 in Session 9, Quiz 2 in Session 18, Quiz 3 in Session 27, Quiz 4 in Session 36. Graded events: Validation Report (S18), MVP Demo (S27), Demo Day (S44), Venture Dossier (S45) and the individual viva (the week after S45).")}`;bindVideos(m);}
+
+function labs(m){m.innerHTML=head("flask","Practicals & labs","Every session has a hands-on practical. Its output goes into the team's lab record (15 marks).")+
+ `<div class="tools"><div class="fbox">${ic("filter",16)}<input type="text" id="f" placeholder="Filter practicals…"></div><select id="u"><option value="">All units</option>${C.units.map(u=>`<option value="${u[0]}">${u[0]} · ${esc(u[1])}</option>`).join("")}</select><span class="count" id="n"></span></div><div class="tw"><table><thead><tr><th>#</th><th>Practical</th><th>What students do</th><th>Output</th><th>Tools</th></tr></thead><tbody id="b"></tbody></table></div>`;
+ const draw=()=>{const f=$("#f").value.toLowerCase(),u=$("#u").value;const L=SS.filter(s=>(!u||s.unit===u)&&(!f||(s.lab+s.steps.join(" ")+s.output+s.tools).toLowerCase().includes(f)));$("#n").textContent=`${L.length} of 45`;
+  $("#b").innerHTML=L.map(s=>`<tr><td><a href="#" data-go="session:${s.no}"><b>S${s.no}</b></a></td><td><b>${esc(s.lab)}</b><br><small style="color:var(--mute)">${esc(s.title)}</small></td><td><ol style="margin:0;padding-left:18px">${s.steps.map(x=>`<li>${esc(x)}</li>`).join("")}</ol></td><td>${esc(s.output)}</td><td>${esc(s.tools)}</td></tr>`).join("");bindVideos($("#b"));};
+ $("#f").oninput=draw;$("#u").onchange=draw;draw();}
+
+function assign(m){m.innerHTML=head("clipboard","Assignments","Twelve assignments that build the venture step by step. The best 10 count (15 marks), graded with the assignment rubric.")+
+ `<div class="grid">${ASG.map(a=>`<div class="card asg"><div class="tags"><span class="tag acc">${a.id}</span><span class="tag">Set in Session ${a.no}</span><span class="tag">Due ${esc(a.due)}</span></div><h3>${esc(a.title)}</h3><div style="font-size:14px">${esc(a.task)}</div><dl class="kv"><dt>Submit</dt><dd>${esc(a.deliv)}</dd></dl><div class="btns"><a class="btn o" href="#" data-go="session:${a.no}">Open Session ${a.no} ${ic("arrow",14)}</a></div></div>`).join("")}</div>`;bindVideos(m);}
+
+function assess(m){const lv=["Beginning (1)","Developing (2)","Proficient (3)","Exemplary (4)"];
+ m.innerHTML=head("award","Assessment & rubrics","60 marks continuous assessment + 40 marks end-term, all based on real venture work (recommendation).")+
+ `<div class="tw"><table><thead><tr><th>Type</th><th>Component</th><th class="num">Marks</th><th>What is assessed</th></tr></thead><tbody>${C.assessment.map(a=>`<tr><td><span class="tag ${a[0]==="End-term"?"acc":""}">${a[0]}</span></td><td><b>${esc(a[1])}</b></td><td class="num"><b>${a[2]}</b></td><td>${esc(a[3])}</td></tr>`).join("")}
+ <tr><td></td><td><b>Total</b></td><td class="num"><b>${C.assessment.reduce((t,a)=>t+a[2],0)}</b></td><td></td></tr></tbody></table></div>
+ ${Object.entries(C.rubrics).map(([k,rows])=>sec("award","Rubric: "+esc(k))+`<div class="tw"><table class="rub"><thead><tr><th>Criterion</th>${lv.map(l=>`<th class="lv">${l}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`).join("")}
+ ${note("Convert rubric scores to marks in proportion (e.g. 4 criteria × 4 levels = 16 points → scaled to the component's marks). Use an external jury member for the Demo Day.")}`;}
+
+function videos(m){const chans=[...new Set(VIDS.map(v=>v.channel))].sort((a,b)=>VIDS.filter(v=>v.channel===b).length-VIDS.filter(v=>v.channel===a).length);
+ m.innerHTML=head("video","Video library",`${VIDS.length} videos linked to the 45 sessions, plus ${C.playlists.length} complete playlists and courses. Each one was confirmed on YouTube (title and channel) on ${esc(C.verified)}. Click any video to play it here.`)+
+ sec("layers","Full courses & playlists")+`<div class="pl-grid">${C.playlists.map(p=>`<a class="plc" href="${esc(p.url)}" target="_blank" rel="noopener"><span class="pi">${ic("play",20)}</span><span><b>${esc(p.title)}</b><small>${esc(p.channel)}</small><small>${esc(p.note)}</small></span></a>`).join("")}</div>`+
+ sec("video","All session videos")+`<div class="tools"><div class="fbox">${ic("filter",16)}<input type="text" id="f" placeholder="Filter videos… e.g. pitch, pricing, Steve Blank" value="${esc(S.f.v||"")}"></div>
+ <select id="u"><option value="">All units</option>${C.units.map(u=>`<option value="${u[0]}">${u[0]} · ${esc(u[1])}</option>`).join("")}</select>
+ <select id="c"><option value="">All channels</option>${chans.map(c=>`<option>${esc(c)}</option>`).join("")}</select>
+ <select id="r"><option value="">Any use</option>${Object.entries(ROLE).map(([k,l])=>`<option value="${k}">${l}</option>`).join("")}</select><span class="count" id="n"></span></div><div class="vg" id="g"></div>`;
+ const draw=()=>{const f=$("#f").value.toLowerCase(),u=$("#u").value,c=$("#c").value,r=$("#r").value;S.f.v=$("#f").value;
+  const L=VIDS.filter(v=>(!f||(v.title+" "+v.channel).toLowerCase().includes(f))&&(!c||v.channel===c)&&(!u||v.sessions.some(n=>SS[n-1].unit===u))&&(!r||SS.some(s=>s.videos.some(x=>x.id===v.id&&x.role===r))));
+  $("#n").textContent=`${L.length} of ${VIDS.length}`;$("#g").innerHTML=L.map(v=>vcard({...v,role:""},true)).join("")||`<div class="empty">No video matches.</div>`;bindVideos($("#g"));};
+ ["f","u","c","r"].forEach(i=>$("#"+i).oninput=draw);draw();}
+
+function reading(m){const grp=[["Y Combinator & Paul Graham",r=>/Y Combinator|Paul Graham/.test(r.by)],["Tools, templates & courses",r=>/Strategyzer|LEAN|d\.school|Steve Blank|Stanford|Fitzpatrick|Ellis|Andreessen|MIT|NPTEL/.test(r.by)],["India & Gujarat: official portals",r=>/Government|India|DPIIT|NITI|Ministry|GSTN|IP India/.test(r.by)]];
+ const used=k=>SS.filter(s=>s.read.some(x=>x.key===k)).map(s=>s.no);
+ m.innerHTML=head("book","Readings & books","Core books, free essays and the official portals used across the course.")+sec("book","Recommended books")+
+ `<div class="tw"><table><thead><tr><th>Book</th><th>Author</th><th>Used for</th></tr></thead><tbody>${C.books.map(b=>`<tr><td><b>${b[3]?`<a href="${esc(b[3])}" target="_blank" rel="noopener">${esc(b[0])}</a>`:esc(b[0])}</b></td><td>${esc(b[1])}</td><td>${esc(b[2])}</td></tr>`).join("")}</tbody></table></div>`+
+ grp.map(([t,fn])=>sec("link",t)+`<div class="grid">${C.resources.filter(fn).map(r=>`<div class="card"><h3><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)} ${ic("ext",13)}</a></h3><div class="sub">${esc(r.by)}</div><div class="tags">${used(r.key).map(n=>`<a class="tag" href="#" data-go="session:${n}">S${n}</a>`).join("")}</div></div>`).join("")}</div>`).join("")+
+ note("Links checked on "+esc(C.verified)+". startupindia.gov.in and mca.gov.in block automated checks; they are the official government sites.");bindVideos(m);}
+
+// search
+const IDX=[];SS.forEach(s=>IDX.push({t:(s.no+" "+s.title+" "+s.teach.join(" ")+" "+s.lab+" "+s.goals.join(" ")).toLowerCase(),l:`${s.no}. ${s.title}`,w:`Session · Week ${s.week} · ${s.unit}`,go:()=>go("session",s.no)}));
+ASG.forEach(a=>IDX.push({t:(a.id+" "+a.title+" "+a.task).toLowerCase(),l:`${a.id}: ${a.title}`,w:`Assignment · Session ${a.no}`,go:()=>go("session",a.no)}));
+VIDS.forEach(v=>IDX.push({t:(v.title+" "+v.channel).toLowerCase(),l:v.title,w:`Video · ${v.channel} · Session ${v.sessions.join(", ")}`,go:()=>play(v.id,v.title)}));
+$("#q").oninput=()=>{const q=$("#q").value.toLowerCase().trim(),box=$("#results");if(q.length<2){box.style.display="none";return}
+ const hits=IDX.filter(x=>x.t.includes(q)).slice(0,40);box.innerHTML=hits.length?hits.map((h,i)=>`<div data-i="${i}">${esc(h.l)}<small>${esc(h.w)}</small></div>`).join(""):`<div>No results</div>`;box.style.display="block";
+ box.querySelectorAll("[data-i]").forEach(d=>d.onclick=()=>{box.style.display="none";$("#q").value="";hits[+d.dataset.i].go()});};
+document.addEventListener("click",e=>{if(!e.target.closest(".search"))$("#results").style.display="none"});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal();if(S.v==="session"&&!/INPUT|SELECT/.test(document.activeElement.tagName)&&!$("#modal").classList.contains("open")){if(e.key==="ArrowRight"&&S.n<45)go("session",S.n+1);if(e.key==="ArrowLeft"&&S.n>1)go("session",S.n-1);}});
+$("#mx").onclick=closeModal;$("#modal").onclick=e=>{if(e.target.id==="modal")closeModal()};
+$("#mk").innerHTML=ic("book",22);$("#sic").outerHTML=ic("search",17);$("#menu").innerHTML=ic("menu",20);
+$("#dashbtn").innerHTML=ic("chart",16)+"<span>Dashboard</span>";$("#printbtn").innerHTML=ic("print",16)+"<span>Print</span>";$("#lockbtn").innerHTML=ic("lock",16)+"<span>Lock</span>";
+$("#printbtn").onclick=()=>window.print();$("#lockbtn").onclick=()=>{try{sessionStorage.removeItem("skips_key")}catch(e){}location.reload()};
+$("#foot").innerHTML=`Recommendation · built ${esc(C.built)}<br>SKIPS University, Ahmedabad`;
+$("#menu").onclick=()=>{$("#side").classList.add("open");$("#scrim").classList.add("open")};$("#scrim").onclick=closeNav;
+fromHash();
+</script></body></html>

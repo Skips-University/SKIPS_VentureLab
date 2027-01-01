@@ -1,0 +1,5212 @@
+{
+ "_note": "5-credit course plan (recommendation). Videos confirmed via YouTube oEmbed; readings checked by HTTP on 2027-01-01.",
+ "verified": "2027-01-01",
+ "meta": {
+  "title": "Entrepreneurship & Venture Creation",
+  "code": "To be assigned by SKIPS",
+  "credits": 5,
+  "sessions": 45,
+  "session_min": 100,
+  "hours": "75 contact hours (45 sessions × 100 min) = 5 credits × 15 h. Plus about 90 h of self-study and fieldwork (about 2 h per session).",
+  "ltp": "Each session is about 40 min concept teaching + 50 min practical/lab + 10 min debrief. Roughly 2 credits of theory and 3 of practical work.",
+  "weeks": "15 weeks × 3 sessions",
+  "audience": "MBA / PGDM, BBA, B.Tech, B.Com and other disciplines (mixed teams of 3–5 students). No prerequisites.",
+  "outcome": "Each team leaves with a validated problem, a working MVP with real users, a 3-year financial model, a legal/IP checklist and an investor-ready pitch. They are ready to apply to SKIPS pre-incubation, SSIP 2.0 or a national programme.",
+  "status": "Recommendation. SKIPS must approve the code, the credit split and the PO mapping through its Board of Studies / IQAC."
+ },
+ "objectives": [
+  "Build an entrepreneurial mindset: act under uncertainty, learn from customers and treat failure as data.",
+  "Give a repeatable process from problem discovery to a validated, launched minimum viable product (MVP).",
+  "Teach the business basics a founder needs: market sizing, business models, pricing, unit economics, finance, funding and Indian legal/IP compliance.",
+  "Connect students to real support: Startup India, SSIP 2.0, i-Hub Gujarat, incubators and accelerators such as Y Combinator.",
+  "Develop teamwork, ethics and communication through a semester-long venture project and a public Demo Day."
+ ],
+ "cos": [
+  [
+   "CO1",
+   "Explain entrepreneurship, the entrepreneurial mindset and the Indian / Gujarat startup support system.",
+   "L2 Understand"
+  ],
+  [
+   "CO2",
+   "Identify and evaluate opportunities using design thinking and customer-discovery interviews.",
+   "L4 Analyse"
+  ],
+  [
+   "CO3",
+   "Design, test and refine a value proposition and business model using evidence from experiments.",
+   "L5 Evaluate"
+  ],
+  [
+   "CO4",
+   "Build, launch and measure a minimum viable product with real users.",
+   "L6 Create"
+  ],
+  [
+   "CO5",
+   "Prepare a financial model, choose a funding route and set up the legal, IP and compliance basics of an Indian startup.",
+   "L3 Apply / L5 Evaluate"
+  ],
+  [
+   "CO6",
+   "Pitch a venture convincingly and work ethically and effectively in a founding team.",
+   "L6 Create"
+  ]
+ ],
+ "units": [
+  [
+   "U1",
+   "Entrepreneurial Mindset & Opportunity Discovery",
+   "1–9",
+   "Weeks 1–3",
+   "CO1, CO2"
+  ],
+  [
+   "U2",
+   "Customer, Market & Business Model",
+   "10–18",
+   "Weeks 4–6",
+   "CO2, CO3"
+  ],
+  [
+   "U3",
+   "Building & Launching the MVP",
+   "19–27",
+   "Weeks 7–9",
+   "CO3, CO4"
+  ],
+  [
+   "U4",
+   "Money, Funding & Legal Foundations",
+   "28–36",
+   "Weeks 10–12",
+   "CO5"
+  ],
+  [
+   "U5",
+   "Team, Growth & Investor Readiness",
+   "37–45",
+   "Weeks 13–15",
+   "CO6"
+  ]
+ ],
+ "assessment": [
+  [
+   "Continuous",
+   "Assignments A1–A12 (best 10, scaled)",
+   15,
+   "Individual / team tasks after sessions, graded with the assignment rubric"
+  ],
+  [
+   "Continuous",
+   "Practical / lab record (all 45 sessions)",
+   15,
+   "The team's lab output each session, checked at the end of the session (complete / partial / missing)"
+  ],
+  [
+   "Continuous",
+   "Mid-course Validation Report (Session 18)",
+   10,
+   "Evidence from interviews and experiments: problem, customer, value proposition"
+  ],
+  [
+   "Continuous",
+   "MVP Demo (Session 27)",
+   10,
+   "Working MVP, launch data and learning"
+  ],
+  [
+   "Continuous",
+   "Founder journal, quizzes and participation",
+   10,
+   "Weekly 150-word reflections, 4 short quizzes (after Units 1–4), attendance in field work"
+  ],
+  [
+   "End-term",
+   "Demo Day pitch (Session 44)",
+   20,
+   "5-minute pitch + 5-minute Q&A before an external jury (incubator, investor, alumni founder)"
+  ],
+  [
+   "End-term",
+   "Venture Dossier (submitted Session 45)",
+   10,
+   "Lean canvas, evidence log, MVP link, metrics, financial model, legal/IP checklist, application draft"
+  ],
+  [
+   "End-term",
+   "Individual viva",
+   10,
+   "Each student explains their own contribution and one concept from every unit"
+  ]
+ ],
+ "rubrics": {
+  "Validation Report (S18)": [
+   [
+    "Customer evidence",
+    "Fewer than 5 interviews; opinions only",
+    "5–9 interviews; some patterns",
+    "10–14 interviews; clear patterns and quotes",
+    "15+ interviews; patterns, quotes and contradicting evidence addressed"
+   ],
+   [
+    "Problem clarity",
+    "Vague or solution-first",
+    "Problem stated but not measured",
+    "Specific problem with frequency / cost",
+    "Specific, frequent, costly problem with a named early-adopter segment"
+   ],
+   [
+    "Experiment quality",
+    "No experiment",
+    "Experiment run but no success criteria",
+    "Clear hypothesis, metric and result",
+    "Several experiments, pre-set criteria, honest pivot / persevere decision"
+   ],
+   [
+    "Business model logic",
+    "Canvas incomplete",
+    "Canvas complete but untested",
+    "Key assumptions tested",
+    "Riskiest assumptions tested and canvas updated from evidence"
+   ]
+  ],
+  "MVP Demo (S27)": [
+   [
+    "Working product",
+    "Slides or idea only",
+    "Clickable mock-up",
+    "Usable MVP for the core job",
+    "Usable MVP with real users completing the core job"
+   ],
+   [
+    "Traction / usage",
+    "No users",
+    "Friends and family only",
+    "10–20 target users",
+    "20+ target users, repeat use or payment signals"
+   ],
+   [
+    "Metrics",
+    "None",
+    "Vanity metrics",
+    "One key metric tracked weekly",
+    "Key metric with baseline, target and trend"
+   ],
+   [
+    "Learning",
+    "No changes",
+    "Changes without reasons",
+    "Changes based on feedback",
+    "Clear build–measure–learn loop with a documented decision"
+   ]
+  ],
+  "Demo Day Pitch (S44)": [
+   [
+    "Problem & customer",
+    "Unclear",
+    "Stated",
+    "Clear with evidence",
+    "Compelling, evidence-backed, specific early adopter"
+   ],
+   [
+    "Solution & demo",
+    "No demo",
+    "Demo with gaps",
+    "Smooth demo of the core job",
+    "Memorable demo that proves the value"
+   ],
+   [
+    "Market, model & money",
+    "Missing",
+    "Partial and unrealistic",
+    "Sized market, pricing and unit economics",
+    "Bottom-up market size, tested pricing, credible 3-year plan"
+   ],
+   [
+    "Traction & ask",
+    "None",
+    "Plans only",
+    "Early traction and a clear ask",
+    "Measurable traction, milestones and a specific, justified ask"
+   ],
+   [
+    "Delivery & Q&A",
+    "Reads slides; weak answers",
+    "Understandable; some answers",
+    "Confident; good answers",
+    "Crisp storytelling; handles tough questions with data"
+   ]
+  ],
+  "Assignments (all)": [
+   [
+    "Completeness",
+    "Major parts missing",
+    "Most parts done",
+    "All parts done",
+    "All parts done plus extra evidence"
+   ],
+   [
+    "Evidence & sources",
+    "None",
+    "Some, undated",
+    "Dated sources / real data",
+    "Primary data + dated sources, well organised"
+   ],
+   [
+    "Insight",
+    "Descriptive only",
+    "Some analysis",
+    "Clear analysis and implications",
+    "Sharp insight that changes the venture's next step"
+   ]
+  ]
+ },
+ "books": [
+  [
+   "The Mom Test",
+   "Rob Fitzpatrick (2013)",
+   "Customer interviews: Sessions 7–8",
+   "https://momtestbook.com/"
+  ],
+  [
+   "The Lean Startup",
+   "Eric Ries (2011)",
+   "Build–measure–learn, MVP, pivots: Sessions 16–21",
+   ""
+  ],
+  [
+   "Business Model Generation",
+   "A. Osterwalder & Y. Pigneur (2010)",
+   "Business Model Canvas: Session 14",
+   ""
+  ],
+  [
+   "Value Proposition Design",
+   "A. Osterwalder et al. (2014)",
+   "Value Proposition Canvas: Session 11",
+   ""
+  ],
+  [
+   "Running Lean",
+   "Ash Maurya",
+   "Lean Canvas, riskiest assumptions: Session 15",
+   ""
+  ],
+  [
+   "Disciplined Entrepreneurship",
+   "Bill Aulet (2013)",
+   "Market segmentation, beachhead, TAM: Sessions 10–12",
+   ""
+  ],
+  [
+   "The Startup Owner's Manual",
+   "Steve Blank & Bob Dorf (2012)",
+   "Customer development: Sessions 7–18",
+   ""
+  ],
+  [
+   "Zero to One",
+   "Peter Thiel with Blake Masters (2014)",
+   "Competition, monopoly, secrets: Session 13",
+   ""
+  ],
+  [
+   "Traction",
+   "Gabriel Weinberg & Justin Mares (2015)",
+   "19 traction channels: Session 25",
+   ""
+  ],
+  [
+   "Venture Deals",
+   "Brad Feld & Jason Mendelson",
+   "Term sheets, valuation: Session 32",
+   ""
+  ],
+  [
+   "Entrepreneurial Development",
+   "S. S. Khanka (S. Chand)",
+   "Indian syllabus context, MSME and government support",
+   ""
+  ],
+  [
+   "Entrepreneurship",
+   "Rajeev Roy (Oxford University Press)",
+   "Indian cases, business plan, institutional support",
+   ""
+  ]
+ ],
+ "resources": [
+  {
+   "key": "ss",
+   "title": "YC Startup School (free online course)",
+   "by": "Y Combinator",
+   "url": "https://www.startupschool.org/"
+  },
+  {
+   "key": "yclib",
+   "title": "YC Startup Library",
+   "by": "Y Combinator",
+   "url": "https://www.ycombinator.com/library"
+  },
+  {
+   "key": "safe",
+   "title": "The SAFE: standard seed documents",
+   "by": "Y Combinator",
+   "url": "https://www.ycombinator.com/documents"
+  },
+  {
+   "key": "ycapply",
+   "title": "Apply to YC",
+   "by": "Y Combinator",
+   "url": "https://www.ycombinator.com/apply/"
+  },
+  {
+   "key": "pg_ideas",
+   "title": "How to Get Startup Ideas",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/startupideas.html"
+  },
+  {
+   "key": "pg_organic",
+   "title": "Organic Startup Ideas",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/organic.html"
+  },
+  {
+   "key": "pg_schlep",
+   "title": "Schlep Blindness",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/schlep.html"
+  },
+  {
+   "key": "pg_ds",
+   "title": "Do Things that Don't Scale",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/ds.html"
+  },
+  {
+   "key": "pg_growth",
+   "title": "Startup = Growth",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/growth.html"
+  },
+  {
+   "key": "pg_before",
+   "title": "Before the Startup",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/before.html"
+  },
+  {
+   "key": "pg_notnot",
+   "title": "Why to Not Not Start a Startup",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/notnot.html"
+  },
+  {
+   "key": "pg_mistakes",
+   "title": "The 18 Mistakes That Kill Startups",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/startupmistakes.html"
+  },
+  {
+   "key": "pg_aord",
+   "title": "Default Alive or Default Dead?",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/aord.html"
+  },
+  {
+   "key": "pg_fund",
+   "title": "A Fundraising Survival Guide",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/fundraising.html"
+  },
+  {
+   "key": "pg_funding",
+   "title": "How to Fund a Startup",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/startupfunding.html"
+  },
+  {
+   "key": "pg_convince",
+   "title": "How to Convince Investors",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/convince.html"
+  },
+  {
+   "key": "pg_equity",
+   "title": "The Equity Equation",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/equity.html"
+  },
+  {
+   "key": "pg_determ",
+   "title": "The Anatomy of Determination",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/determination.html"
+  },
+  {
+   "key": "pg_relres",
+   "title": "Relentlessly Resourceful",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/relres.html"
+  },
+  {
+   "key": "pg_die",
+   "title": "How Not to Die",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/die.html"
+  },
+  {
+   "key": "pg_lessons",
+   "title": "The Hardest Lessons for Startups to Learn",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/startuplessons.html"
+  },
+  {
+   "key": "pg_mean",
+   "title": "Mean People Fail",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/mean.html"
+  },
+  {
+   "key": "pg_good",
+   "title": "Be Good",
+   "by": "Paul Graham",
+   "url": "https://paulgraham.com/good.html"
+  },
+  {
+   "key": "blank",
+   "title": "Startup Tools (curated list)",
+   "by": "Steve Blank",
+   "url": "https://steveblank.com/tools-and-blogs-for-entrepreneurs/"
+  },
+  {
+   "key": "bmc",
+   "title": "Business Model Canvas: official template",
+   "by": "Strategyzer",
+   "url": "https://www.strategyzer.com/library/the-business-model-canvas"
+  },
+  {
+   "key": "vpc",
+   "title": "Value Proposition Canvas: official template",
+   "by": "Strategyzer",
+   "url": "https://www.strategyzer.com/library/the-value-proposition-canvas"
+  },
+  {
+   "key": "lean",
+   "title": "Lean Canvas builder",
+   "by": "Ash Maurya / LEANFoundry",
+   "url": "https://www.leanfoundry.com/tools/lean-canvas"
+  },
+  {
+   "key": "dschool",
+   "title": "Design tools and method cards",
+   "by": "Stanford d.school",
+   "url": "https://dschool.stanford.edu/resources"
+  },
+  {
+   "key": "ecorner",
+   "title": "Stanford eCorner (talks library)",
+   "by": "Stanford Technology Ventures Program",
+   "url": "https://ecorner.stanford.edu/"
+  },
+  {
+   "key": "momtest",
+   "title": "The Mom Test (book site)",
+   "by": "Rob Fitzpatrick",
+   "url": "https://momtestbook.com/"
+  },
+  {
+   "key": "pmf",
+   "title": "Product/Market Fit survey (40% test)",
+   "by": "Sean Ellis & GoPractice",
+   "url": "https://pmfsurvey.com/"
+  },
+  {
+   "key": "a16z",
+   "title": "16 Startup Metrics",
+   "by": "Andreessen Horowitz",
+   "url": "https://a16z.com/16-startup-metrics/"
+  },
+  {
+   "key": "udacity",
+   "title": "How to Build a Startup (free course)",
+   "by": "Steve Blank / Udacity",
+   "url": "https://www.udacity.com/course/how-to-build-a-startup--ep245"
+  },
+  {
+   "key": "mitocw",
+   "title": "15.390 New Enterprises (course materials)",
+   "by": "MIT OpenCourseWare",
+   "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/"
+  },
+  {
+   "key": "nptel1",
+   "title": "Foundations of Entrepreneurship (IIT Bombay)",
+   "by": "NPTEL",
+   "url": "https://nptel.ac.in/courses/110101011"
+  },
+  {
+   "key": "nptel2",
+   "title": "Understanding Incubation and Entrepreneurship",
+   "by": "NPTEL",
+   "url": "https://nptel.ac.in/courses/107101092"
+  },
+  {
+   "key": "si",
+   "title": "Startup India portal",
+   "by": "DPIIT, Government of India",
+   "url": "https://www.startupindia.gov.in/"
+  },
+  {
+   "key": "recog",
+   "title": "DPIIT startup recognition",
+   "by": "Startup India",
+   "url": "https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html"
+  },
+  {
+   "key": "f80iac",
+   "title": "Section 80-IAC tax exemption (form)",
+   "by": "Startup India",
+   "url": "https://www.startupindia.gov.in/content/sih/en/form80iac.html"
+  },
+  {
+   "key": "sisfs",
+   "title": "Startup India Seed Fund Scheme",
+   "by": "Startup India",
+   "url": "https://seedfund.startupindia.gov.in/"
+  },
+  {
+   "key": "ssip",
+   "title": "Student Startup & Innovation Policy (SSIP 2.0)",
+   "by": "Government of Gujarat",
+   "url": "https://ssipgujarat.in/index"
+  },
+  {
+   "key": "ihub",
+   "title": "i-Hub Gujarat",
+   "by": "Government of Gujarat",
+   "url": "https://ihubgujarat.in/about"
+  },
+  {
+   "key": "aim",
+   "title": "Atal Innovation Mission",
+   "by": "NITI Aayog",
+   "url": "https://aim.gov.in"
+  },
+  {
+   "key": "gujpol",
+   "title": "Gujarat state startup policy",
+   "by": "Startup India",
+   "url": "https://www.startupindia.gov.in/content/sih/en/startup-scheme/state-startup-policies/Gujarat-state-policy.html"
+  },
+  {
+   "key": "mca",
+   "title": "Company incorporation (SPICe+)",
+   "by": "Ministry of Corporate Affairs",
+   "url": "https://www.mca.gov.in/"
+  },
+  {
+   "key": "ipindia",
+   "title": "Patents, trademarks, designs",
+   "by": "IP India",
+   "url": "https://ipindia.gov.in/"
+  },
+  {
+   "key": "gst",
+   "title": "GST portal",
+   "by": "GSTN, Government of India",
+   "url": "https://www.gst.gov.in/"
+  },
+  {
+   "key": "udyam",
+   "title": "Udyam (MSME) registration",
+   "by": "Ministry of MSME",
+   "url": "https://www.udyamregistration.gov.in/"
+  }
+ ],
+ "sessions": [
+  {
+   "no": 1,
+   "title": "Course launch: what entrepreneurship really is",
+   "type": "Concept + Practical",
+   "co": "CO1",
+   "bloom": "L2",
+   "goals": [
+    "Tell a startup apart from a small business and a side project",
+    "Describe the course journey, from problem to Demo Day",
+    "Start forming mixed-discipline teams"
+   ],
+   "teach": [
+    "Entrepreneurship as a process of creating value under uncertainty",
+    "Startup vs small business vs lifestyle business; growth as the defining trait (Paul Graham, 'Startup = Growth')",
+    "Why startups fail: no market need, running out of cash, the wrong team",
+    "Course map: 5 units, 12 assignments, lab record, MVP demo, Demo Day; the grading scheme",
+    "Founder journal: a weekly 150-word reflection"
+   ],
+   "hook": "Show 3 logos of Indian startups that started in colleges. Ask: 'What problem did each solve first?'",
+   "lab": "Problem hunt warm-up",
+   "steps": [
+    "Each student writes 5 annoying problems they faced this week (sticky notes)",
+    "Cluster the notes on the wall by theme (campus, health, money, commute, farming, SMEs)",
+    "Dot-vote the 5 most painful clusters",
+    "Students sign up to the cluster they care about: the first step towards teams"
+   ],
+   "output": "A wall of clustered problems and a provisional sign-up sheet for teams",
+   "tools": "Sticky notes, markers, Google Form for sign-up",
+   "exit": "One sentence: 'A startup is different from a small business because…'",
+   "tips": "Keep theory short; the energy of the first session comes from the problem hunt. Photograph the wall and share it on the LMS.",
+   "india": "Many Indian ventures started on campus. Ask students to name one startup from Gujarat and what problem it solved.",
+   "read": [
+    {
+     "key": "pg_growth",
+     "title": "Startup = Growth",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/growth.html"
+    },
+    {
+     "key": "pg_notnot",
+     "title": "Why to Not Not Start a Startup",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/notnot.html"
+    },
+    {
+     "key": "ss",
+     "title": "YC Startup School (free online course)",
+     "by": "Y Combinator",
+     "url": "https://www.startupschool.org/"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Show 3 logos of Indian startups that started in colleges. Ask: 'What problem did each solve first?'"
+    ],
+    [
+     "10–40",
+     "Teach: Entrepreneurship as a process of creating value under uncertainty; Startup vs small business vs lifestyle business; growth as the defining trait; Why startups fail; Course map"
+    ],
+    [
+     "40–90",
+     "Practical: Problem hunt warm-up"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U1",
+   "week": 1,
+   "videos": [
+    {
+     "id": "BUE-icVYRFU",
+     "role": "pre",
+     "title": "Should You Start A Startup? | Startup School",
+     "channel": "Y Combinator",
+     "len": "17:14",
+     "url": "https://www.youtube.com/watch?v=BUE-icVYRFU"
+    },
+    {
+     "id": "A2xXf45HY0c",
+     "role": "cls",
+     "title": "Three Rules of Entrepreneurship",
+     "channel": "Stanford eCorner",
+     "len": "3:40",
+     "url": "https://www.youtube.com/watch?v=A2xXf45HY0c"
+    },
+    {
+     "id": "ZoqgAy3h4OM",
+     "role": "deep",
+     "title": "How and Why to Start A Startup - Sam Altman & Dustin Moskovitz - Stanford CS183F: Startup School",
+     "channel": "Stanford Online",
+     "len": "44:43",
+     "url": "https://www.youtube.com/watch?v=ZoqgAy3h4OM"
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "title": "The entrepreneurial mindset & effectuation",
+   "type": "Concept + Practical",
+   "co": "CO1",
+   "bloom": "L2",
+   "goals": [
+    "Explain the five effectuation principles",
+    "Compare causal (plan-first) and effectual (means-first) thinking",
+    "Reflect on your own means: who you are, what you know, whom you know"
+   ],
+   "teach": [
+    "Saras Sarasvathy's effectuation: bird-in-hand, affordable loss, crazy quilt, lemonade, pilot-in-the-plane",
+    "Growth mindset, bias to action, comfort with ambiguity",
+    "Myths: founders are born, need big money, need a perfect idea",
+    "Relentless resourcefulness (Paul Graham)"
+   ],
+   "hook": "Give each team ₹100 (pretend) and 5 minutes: 'How would you create the most value by next week?' Compare the plans.",
+   "lab": "My means inventory",
+   "steps": [
+    "Each student lists: Who I am (traits, values), What I know (skills, knowledge), Whom I know (network)",
+    "In pairs, interview each other for 5 minutes to surface hidden means",
+    "Teams combine their inventories and find 3 ventures only this team could start",
+    "Each team states its affordable loss: the time and money it can risk this semester"
+   ],
+   "output": "Team means inventory and 3 'only we can do this' venture directions",
+   "tools": "Means inventory template (A4), Google Docs",
+   "exit": "Which effectuation principle surprised you most, and why?",
+   "tips": "Play the Big Think clip in class (8 min). Keep the debate on 'plan vs act' lively; there is no single right answer.",
+   "india": "Use a local example: a Gujarati family business that started from what the founders already had (skills, community, trade networks) and not from a business plan.",
+   "read": [
+    {
+     "key": "pg_relres",
+     "title": "Relentlessly Resourceful",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/relres.html"
+    },
+    {
+     "key": "pg_before",
+     "title": "Before the Startup",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/before.html"
+    },
+    {
+     "key": "ecorner",
+     "title": "Stanford eCorner (talks library)",
+     "by": "Stanford Technology Ventures Program",
+     "url": "https://ecorner.stanford.edu/"
+    }
+   ],
+   "asg": [
+    "A1",
+    "Founder profile & mindset reflection",
+    "Study one Indian founder (interview, talk or biography). Map their journey to the 5 effectuation principles. Write a 600-word reflection on your own means and affordable loss.",
+    "2-page PDF + 1 slide",
+    "Session 4"
+   ],
+   "flow": [
+    [
+     "0–10",
+     "Hook: Give each team ₹100 (pretend) and 5 minutes: 'How would you create the most value by next week?' Compare the plans."
+    ],
+    [
+     "10–40",
+     "Teach: Saras Sarasvathy's effectuation; Growth mindset, bias to action, comfort with ambiguity; Myths; Relentless resourcefulness"
+    ],
+    [
+     "40–90",
+     "Practical: My means inventory"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U1",
+   "week": 1,
+   "videos": [
+    {
+     "id": "Ruvb_kGAMYw",
+     "role": "cls",
+     "title": "Saras Sarasvathy Explains the Entrepreneurial Method  | Big Think",
+     "channel": "Big Think",
+     "len": "8:04",
+     "url": "https://www.youtube.com/watch?v=Ruvb_kGAMYw"
+    },
+    {
+     "id": "O5KCB2p6SB8",
+     "role": "pre",
+     "title": "The Student's Guide To Becoming A Successful Startup Founder",
+     "channel": "Y Combinator",
+     "len": "24:22",
+     "url": "https://www.youtube.com/watch?v=O5KCB2p6SB8"
+    },
+    {
+     "id": "f4_14pZlJBs",
+     "role": "deep",
+     "title": "Before the Startup with Paul Graham (How to Start a Startup 2014: Lecture 3)",
+     "channel": "Y Combinator",
+     "len": "48:21",
+     "url": "https://www.youtube.com/watch?v=f4_14pZlJBs"
+    },
+    {
+     "id": "Ttb6pt_u3KA",
+     "role": "deep",
+     "title": "ENTREPRENEURSHIP: Effectuation Research",
+     "channel": "Darden Publishing",
+     "len": "7:38",
+     "url": "https://www.youtube.com/watch?v=Ttb6pt_u3KA"
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "title": "India & Gujarat startup ecosystem",
+   "type": "Concept + Practical",
+   "co": "CO1",
+   "bloom": "L2",
+   "goals": [
+    "Map the support available to student founders in India and Gujarat",
+    "Explain DPIIT recognition, SISFS and SSIP 2.0 at a high level",
+    "Identify which support fits your stage"
+   ],
+   "teach": [
+    "Startup India and DPIIT recognition: what it gives, who qualifies (check official pages for the current rules)",
+    "Startup India Seed Fund Scheme (SISFS): grants and loans through incubators",
+    "Gujarat: SSIP 2.0 (student startup policy), i-Hub Gujarat, state startup policy, university incubators",
+    "Atal Innovation Mission: AICs and Atal Tinkering Labs",
+    "Stages: pre-incubation → incubation → acceleration → investment"
+   ],
+   "hook": "Ask: 'If your team needed ₹2 lakh next month for a prototype, where would you go?' Collect answers and revisit them at the end of the session.",
+   "lab": "Ecosystem treasure hunt",
+   "steps": [
+    "Teams get a list of 10 support bodies (SSIP, i-Hub, SISFS, AIM, DPIIT, state policy, iCreate, CIIE.CO, GUSEC, GTU Ventures)",
+    "Using the official websites, fill in: what they give, eligibility, how to apply, link",
+    "Place each on a stage map (idea → prototype → revenue → scale)",
+    "Share findings in a 2-minute lightning round per team"
+   ],
+   "output": "An ecosystem map with verified links (pinned on the LMS)",
+   "tools": "Laptops, official portals, the research dashboard's 'India & Gujarat support' section",
+   "exit": "Name one scheme your team could apply to in the next 60 days.",
+   "tips": "Policies change; always send students to the official page and ask them to note the date they checked it. Use the project's India & Gujarat data (28 verified records).",
+   "india": "SSIP 2.0 explicitly supports student startups in Gujarat institutions. Check whether SKIPS is registered and who its nodal officer is.",
+   "read": [
+    {
+     "key": "ssip",
+     "title": "Student Startup & Innovation Policy (SSIP 2.0)",
+     "by": "Government of Gujarat",
+     "url": "https://ssipgujarat.in/index"
+    },
+    {
+     "key": "ihub",
+     "title": "i-Hub Gujarat",
+     "by": "Government of Gujarat",
+     "url": "https://ihubgujarat.in/about"
+    },
+    {
+     "key": "si",
+     "title": "Startup India portal",
+     "by": "DPIIT, Government of India",
+     "url": "https://www.startupindia.gov.in/"
+    },
+    {
+     "key": "recog",
+     "title": "DPIIT startup recognition",
+     "by": "Startup India",
+     "url": "https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html"
+    },
+    {
+     "key": "sisfs",
+     "title": "Startup India Seed Fund Scheme",
+     "by": "Startup India",
+     "url": "https://seedfund.startupindia.gov.in/"
+    },
+    {
+     "key": "aim",
+     "title": "Atal Innovation Mission",
+     "by": "NITI Aayog",
+     "url": "https://aim.gov.in"
+    },
+    {
+     "key": "gujpol",
+     "title": "Gujarat state startup policy",
+     "by": "Startup India",
+     "url": "https://www.startupindia.gov.in/content/sih/en/startup-scheme/state-startup-policies/Gujarat-state-policy.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Ask: 'If your team needed ₹2 lakh next month for a prototype, where would you go?' Collect answers and revisit them at the end of the session."
+    ],
+    [
+     "10–40",
+     "Teach: Startup India and DPIIT recognition; Startup India Seed Fund Scheme; Gujarat; Atal Innovation Mission"
+    ],
+    [
+     "40–90",
+     "Practical: Ecosystem treasure hunt"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U1",
+   "week": 1,
+   "videos": [
+    {
+     "id": "Q55Ovue3XX8",
+     "role": "pre",
+     "title": "Student Start-up and Innovation Policy – SSIP 2.0 (2022-27) | 29-01-2025",
+     "channel": "Gujarat e-Class",
+     "len": "43:19",
+     "url": "https://www.youtube.com/watch?v=Q55Ovue3XX8"
+    },
+    {
+     "id": "pV8DHndvg_I",
+     "role": "cls",
+     "title": "Student Startup and Innovation Policy | સ્ટુડન્ટ સ્ટાર્ટ અપ એન્ડ ઇનોવેશન પોલિસી 2.0",
+     "channel": "Gujarat Information",
+     "len": "4:29",
+     "url": "https://www.youtube.com/watch?v=pV8DHndvg_I"
+    },
+    {
+     "id": "ckGJDSUoEZ8",
+     "role": "cls",
+     "title": "Student Startup Innovation Policy (SSIP)",
+     "channel": "i-HUB Gujarat",
+     "len": "1:09",
+     "url": "https://www.youtube.com/watch?v=ckGJDSUoEZ8"
+    },
+    {
+     "id": "1icn0OcalkA",
+     "role": "deep",
+     "title": "Startup India Scheme Explained | Startup Buzz | Hindustan Times",
+     "channel": "Hindustan Times",
+     "len": "4:36",
+     "url": "https://www.youtube.com/watch?v=1icn0OcalkA"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "title": "Where startup ideas come from",
+   "type": "Concept + Practical",
+   "co": "CO2",
+   "bloom": "L3",
+   "goals": [
+    "Use proven ways to find startup ideas",
+    "Tell organic, problem-first ideas apart from 'sitting-around' ideas",
+    "Generate a large idea bank"
+   ],
+   "teach": [
+    "Live in the future and build what's missing; notice problems in your own life (PG, 'How to Get Startup Ideas')",
+    "Idea sources: personal pain, work/industry experience, new technology (AI), regulation change, underserved markets (Bharat, SMEs, agriculture)",
+    "Schlep blindness: valuable problems people avoid",
+    "The difference between a problem, a solution and a feature"
+   ],
+   "hook": "Show a 'bad' idea and a 'good' idea side by side. Let the class guess which one got funded and why.",
+   "lab": "100-ideas sprint",
+   "steps": [
+    "Individually generate 20 problems in 15 minutes using idea prompts (my day, my family business, my hometown, my field of study, new tech)",
+    "Rewrite each as 'Who has which problem, how often, and what does it cost them?'",
+    "Teams pool the ideas (60–100) and remove duplicates",
+    "Tag each idea: personal pain? expert insight? tech shift?"
+   ],
+   "output": "A team idea bank of 60–100 problem statements in a shared sheet",
+   "tools": "Google Sheets idea bank template",
+   "exit": "Write down the single problem you would happily work on for 2 years.",
+   "tips": "Insist that ideas are written as problems, not apps. Ban the words 'platform' and 'app' in this session.",
+   "india": "Bharat problems: tier-2/3 logistics, MSME payments, farm-to-market, vernacular content, health access in villages.",
+   "read": [
+    {
+     "key": "pg_ideas",
+     "title": "How to Get Startup Ideas",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/startupideas.html"
+    },
+    {
+     "key": "pg_organic",
+     "title": "Organic Startup Ideas",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/organic.html"
+    },
+    {
+     "key": "pg_schlep",
+     "title": "Schlep Blindness",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/schlep.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Show a 'bad' idea and a 'good' idea side by side. Let the class guess which one got funded and why."
+    ],
+    [
+     "10–40",
+     "Teach: Live in the future and build what's missing; notice problems in your own life; Idea sources; Schlep blindness; The difference between a problem, a solution and a feature"
+    ],
+    [
+     "40–90",
+     "Practical: 100-ideas sprint"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U1",
+   "week": 2,
+   "videos": [
+    {
+     "id": "Th8JoIan4dg",
+     "role": "pre",
+     "title": "How to Get and Evaluate Startup Ideas | Startup School",
+     "channel": "Y Combinator",
+     "len": "32:22",
+     "url": "https://www.youtube.com/watch?v=Th8JoIan4dg"
+    },
+    {
+     "id": "vDXkpJw16os",
+     "role": "cls",
+     "title": "How to Get and Test Startup Ideas - Michael Seibel",
+     "channel": "Y Combinator",
+     "len": "6:21",
+     "url": "https://www.youtube.com/watch?v=vDXkpJw16os"
+    },
+    {
+     "id": "TANaRNMbYgk",
+     "role": "deep",
+     "title": "How To Get AI Startup Ideas",
+     "channel": "Y Combinator",
+     "len": "43:49",
+     "url": "https://www.youtube.com/watch?v=TANaRNMbYgk"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "title": "Evaluating and choosing an idea",
+   "type": "Concept + Practical",
+   "co": "CO2",
+   "bloom": "L4",
+   "goals": [
+    "Score ideas with an explicit framework",
+    "Avoid 'tarpit' ideas",
+    "Choose one problem space as a team"
+   ],
+   "teach": [
+    "Evaluation criteria: founder–market fit, market size, urgency of the problem, competition, ease of getting started, recent change, proxy (similar success), scalable model (YC framework)",
+    "Timing matters more than anything else (Bill Gross research)",
+    "Tarpit ideas: look easy, many have tried, a hidden reason they fail",
+    "Pick one idea and go deep; avoid 'idea hopping'"
+   ],
+   "hook": "Play Bill Gross's TED talk (6 min). Ask which of the 5 factors students would have ranked first.",
+   "lab": "Idea scoring matrix",
+   "steps": [
+    "Shortlist 10 ideas from the idea bank",
+    "Score each 1–5 on 8 criteria (weighted) in the scoring sheet",
+    "Run a 'pre-mortem': it is 2 years later and the idea failed. Why?",
+    "Choose 1 main idea + 1 backup, with a written justification"
+   ],
+   "output": "A scored shortlist and the chosen problem space with its rationale",
+   "tools": "Idea scoring matrix (Sheets)",
+   "exit": "What would have to be true for your chosen idea to be a big business?",
+   "tips": "Teams often fall in love with the first idea. Make them defend it against the backup with data, not passion.",
+   "india": "Check whether a similar startup exists in India; what did it learn? (Use Tracxn/Inc42 news only as '(reported)'.)",
+   "read": [
+    {
+     "key": "pg_ideas",
+     "title": "How to Get Startup Ideas",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/startupideas.html"
+    },
+    {
+     "key": "pg_mistakes",
+     "title": "The 18 Mistakes That Kill Startups",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/startupmistakes.html"
+    },
+    {
+     "key": "yclib",
+     "title": "YC Startup Library",
+     "by": "Y Combinator",
+     "url": "https://www.ycombinator.com/library"
+    }
+   ],
+   "asg": [
+    "A2",
+    "Idea bank & scored shortlist",
+    "Submit the team's 60+ problem idea bank, the scoring matrix for the top 10, the pre-mortem and a 1-page justification of the chosen problem.",
+    "Sheet + 1-page PDF",
+    "Session 7"
+   ],
+   "flow": [
+    [
+     "0–10",
+     "Hook: Play Bill Gross's TED talk (6 min). Ask which of the 5 factors students would have ranked first."
+    ],
+    [
+     "10–40",
+     "Teach: Evaluation criteria; Timing matters more than anything else; Tarpit ideas; Pick one idea and go deep; avoid 'idea hopping'"
+    ],
+    [
+     "40–90",
+     "Practical: Idea scoring matrix"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U1",
+   "week": 2,
+   "videos": [
+    {
+     "id": "bNpx7gpSqbY",
+     "role": "cls",
+     "title": "The single biggest reason why start-ups succeed | Bill Gross | TED",
+     "channel": "TED",
+     "len": "6:41",
+     "url": "https://www.youtube.com/watch?v=bNpx7gpSqbY"
+    },
+    {
+     "id": "DOtCl5PU8F0",
+     "role": "pre",
+     "title": "Kevin Hale - How to Evaluate Startup Ideas",
+     "channel": "Y Combinator",
+     "len": "26:38",
+     "url": "https://www.youtube.com/watch?v=DOtCl5PU8F0"
+    },
+    {
+     "id": "GU9iT7MW0rs",
+     "role": "deep",
+     "title": "Tarpit Ideas: The Sequel",
+     "channel": "Y Combinator",
+     "len": "13:50",
+     "url": "https://www.youtube.com/watch?v=GU9iT7MW0rs"
+    },
+    {
+     "id": "R56RJFZBasQ",
+     "role": "deep",
+     "title": "Pick One Idea and Go Deep",
+     "channel": "Y Combinator",
+     "len": "11:31",
+     "url": "https://www.youtube.com/watch?v=R56RJFZBasQ"
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "title": "Design thinking: empathy & problem framing",
+   "type": "Concept + Practical",
+   "co": "CO2",
+   "bloom": "L3",
+   "goals": [
+    "Use the design thinking stages (empathise, define, ideate, prototype, test)",
+    "Write a point-of-view statement and 'How might we' questions",
+    "Plan observation and empathy activities"
+   ],
+   "teach": [
+    "Design thinking as a human-centred problem-solving process (IDEO / Stanford d.school)",
+    "Empathy: observe, engage, immerse",
+    "Empathy map: says, thinks, does, feels",
+    "Point of view: user + need + insight; 'How might we…' questions"
+   ],
+   "hook": "Play IDEO U's 'What is Design Thinking?' (2 min). Then run a 5-minute 'redesign the morning commute for your partner' warm-up.",
+   "lab": "Empathy field walk",
+   "steps": [
+    "Teams go to a real setting linked to their problem (canteen, parking, hostel, nearby shops) for 30 minutes",
+    "Observe and note behaviours, workarounds and frustrations (no selling, no pitching)",
+    "Return and fill an empathy map",
+    "Write 1 point-of-view statement and 5 'How might we' questions"
+   ],
+   "output": "Empathy map + point-of-view statement + 5 HMW questions",
+   "tools": "Empathy map template, phone camera (with permission)",
+   "exit": "One thing you observed that surprised you.",
+   "tips": "Get consent before photos. Observations must be specific ('the guard writes visitor names on paper twice'), not general ('people are unhappy').",
+   "india": "Many customers in India are not digital-first; observe offline workarounds (registers, WhatsApp groups, cash).",
+   "read": [
+    {
+     "key": "dschool",
+     "title": "Design tools and method cards",
+     "by": "Stanford d.school",
+     "url": "https://dschool.stanford.edu/resources"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Play IDEO U's 'What is Design Thinking?' (2 min). Then run a 5-minute 'redesign the morning commute for your partner' warm-up."
+    ],
+    [
+     "10–40",
+     "Teach: Design thinking as a human-centred problem-solving process; Empathy; Empathy map; Point of view"
+    ],
+    [
+     "40–90",
+     "Practical: Empathy field walk"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U1",
+   "week": 2,
+   "videos": [
+    {
+     "id": "ldYzbV0NDp8",
+     "role": "cls",
+     "title": "What is Design Thinking? | IDEO U",
+     "channel": "IDEO U",
+     "len": "1:55",
+     "url": "https://www.youtube.com/watch?v=ldYzbV0NDp8"
+    },
+    {
+     "id": "McTh-xzxfRE",
+     "role": "pre",
+     "title": "The Design Thinking Process Broken Down Step-by-Step",
+     "channel": "IDEO U",
+     "len": "14:20",
+     "url": "https://www.youtube.com/watch?v=McTh-xzxfRE"
+    },
+    {
+     "id": "l0iJ7P2OtkU",
+     "role": "cls",
+     "title": "Empathy",
+     "channel": "IDEO.org",
+     "len": "1:26",
+     "url": "https://www.youtube.com/watch?v=l0iJ7P2OtkU"
+    },
+    {
+     "id": "GeUXQ_L-35M",
+     "role": "deep",
+     "title": "Stanford Webinar - Design Thinking: What is it and why should I care?",
+     "channel": "Stanford Online",
+     "len": "57:57",
+     "url": "https://www.youtube.com/watch?v=GeUXQ_L-35M"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "title": "Customer discovery: how to talk to users",
+   "type": "Concept + Practical",
+   "co": "CO2",
+   "bloom": "L3",
+   "goals": [
+    "Plan and run unbiased customer interviews",
+    "Apply Mom Test rules",
+    "Write an interview script"
+   ],
+   "teach": [
+    "Customer development: get out of the building (Steve Blank)",
+    "Mom Test rules: talk about their life, not your idea; ask about specifics in the past, not opinions about the future; talk less, listen more",
+    "Good vs bad questions: 'When did this last happen?' vs 'Would you use…?'",
+    "Recruiting interviewees: who, where, how many (aim for 10+)",
+    "Recording, consent and note-taking"
+   ],
+   "hook": "Role-play a terrible interview ('Wouldn't it be great if…?'). Students spot every mistake.",
+   "lab": "Interview script lab",
+   "steps": [
+    "Each team drafts a 10-question script (warm-up, problem, current solution, cost, closing)",
+    "Teams swap scripts and red-flag leading or hypothetical questions",
+    "Practise with a classmate in the role of the customer (2 rounds)",
+    "Build the list of 15 people to interview this week"
+   ],
+   "output": "Reviewed interview script + interviewee list + consent line",
+   "tools": "Script template, Mom Test checklist, Google Sheet for the interview log",
+   "exit": "Rewrite one bad question from today into a Mom Test question.",
+   "tips": "Model the behaviour: run one live 5-minute interview with a volunteer in front of the class.",
+   "india": "Interview in the customer's language (Gujarati/Hindi) when that is more natural; translate your notes afterwards.",
+   "read": [
+    {
+     "key": "momtest",
+     "title": "The Mom Test (book site)",
+     "by": "Rob Fitzpatrick",
+     "url": "https://momtestbook.com/"
+    },
+    {
+     "key": "blank",
+     "title": "Startup Tools (curated list)",
+     "by": "Steve Blank",
+     "url": "https://steveblank.com/tools-and-blogs-for-entrepreneurs/"
+    },
+    {
+     "key": "udacity",
+     "title": "How to Build a Startup (free course)",
+     "by": "Steve Blank / Udacity",
+     "url": "https://www.udacity.com/course/how-to-build-a-startup--ep245"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Role-play a terrible interview ('Wouldn't it be great if…?'). Students spot every mistake."
+    ],
+    [
+     "10–40",
+     "Teach: Customer development; Mom Test rules; Good vs bad questions; Recruiting interviewees"
+    ],
+    [
+     "40–90",
+     "Practical: Interview script lab"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U1",
+   "week": 3,
+   "videos": [
+    {
+     "id": "z1iF1c8w5Lg",
+     "role": "pre",
+     "title": "How To Talk To Users | Startup School",
+     "channel": "Y Combinator",
+     "len": "17:31",
+     "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg"
+    },
+    {
+     "id": "TbMgWr1YVfs",
+     "role": "cls",
+     "title": "Getting Out of the Building. 2 Minutes to See Why",
+     "channel": "steve blank",
+     "len": "6:06",
+     "url": "https://www.youtube.com/watch?v=TbMgWr1YVfs"
+    },
+    {
+     "id": "MT4Ig2uqjTc",
+     "role": "deep",
+     "title": "Eric Migicovsky - How to Talk to Users",
+     "channel": "Y Combinator",
+     "len": "31:37",
+     "url": "https://www.youtube.com/watch?v=MT4Ig2uqjTc"
+    },
+    {
+     "id": "IdwYMfM2QMs",
+     "role": "deep",
+     "title": "Secrets You Can Learn From Your Customers",
+     "channel": "Y Combinator",
+     "len": "14:50",
+     "url": "https://www.youtube.com/watch?v=IdwYMfM2QMs"
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "title": "Interview fieldwork & insight synthesis",
+   "type": "Field + Synthesis",
+   "co": "CO2",
+   "bloom": "L4",
+   "goals": [
+    "Conduct real interviews",
+    "Synthesise patterns with affinity mapping",
+    "Decide whether the problem is real, frequent and costly"
+   ],
+   "teach": [
+    "Synthesis: from raw notes to patterns to insights",
+    "Affinity mapping and tagging quotes",
+    "Evidence strength: what they did and paid > what they said",
+    "Updating the problem hypothesis"
+   ],
+   "hook": "Share one quote from an interview done since the last session that changed your mind.",
+   "lab": "Interview sprint + affinity map",
+   "steps": [
+    "Teams conduct 4–6 interviews during the session (campus, nearby businesses, phone calls)",
+    "Write each insight on a note: quote + who + behaviour",
+    "Cluster the notes into patterns; name each cluster",
+    "Rate the problem: frequency, intensity, current spend, willingness to change"
+   ],
+   "output": "Interview log (10 by the due date), affinity map photo, updated problem statement",
+   "tools": "Interview log sheet, sticky notes, phone recorder (with consent)",
+   "exit": "Is your problem a 'hair on fire' problem? Yes / no / not yet: why?",
+   "tips": "Walk around during the sprint and listen in. Coach students who pitch instead of asking.",
+   "india": "For B2B ideas, visit GIDC estates or local SMEs. Owners often speak openly about cash-flow and labour pains.",
+   "read": [
+    {
+     "key": "momtest",
+     "title": "The Mom Test (book site)",
+     "by": "Rob Fitzpatrick",
+     "url": "https://momtestbook.com/"
+    },
+    {
+     "key": "blank",
+     "title": "Startup Tools (curated list)",
+     "by": "Steve Blank",
+     "url": "https://steveblank.com/tools-and-blogs-for-entrepreneurs/"
+    }
+   ],
+   "asg": [
+    "A3",
+    "10 customer interviews + synthesis",
+    "Complete 10 interviews with target customers (log with date, role, key quotes). Submit the affinity map, top 3 insights and a revised problem statement.",
+    "Interview log + 2-page synthesis",
+    "Session 10"
+   ],
+   "flow": [
+    [
+     "0–10",
+     "Brief: interview targets, safety and consent"
+    ],
+    [
+     "10–65",
+     "Interview sprint in the field (teams split into pairs)"
+    ],
+    [
+     "65–90",
+     "Affinity mapping of all notes"
+    ],
+    [
+     "90–100",
+     "Each team states its top insight; exit ticket"
+    ]
+   ],
+   "unit": "U1",
+   "week": 3,
+   "videos": [
+    {
+     "id": "lHs9hQBSoJU",
+     "role": "pre",
+     "title": "How to Run a User Interview with Emmett Shear (How to Start a Startup 2014: Lecture 16)",
+     "channel": "Y Combinator",
+     "len": "46:38",
+     "url": "https://www.youtube.com/watch?v=lHs9hQBSoJU"
+    },
+    {
+     "id": "PTAGwfWpbjg",
+     "role": "cls",
+     "title": "Steve Blank: Acting on Customer Discovery",
+     "channel": "Stanford eCorner",
+     "len": "5:59",
+     "url": "https://www.youtube.com/watch?v=PTAGwfWpbjg"
+    },
+    {
+     "id": "hriiulBbWck",
+     "role": "deep",
+     "title": "Doing Customer Discovery is like searching for the Holy Grail. 2 Minutes to See Why",
+     "channel": "steve blank",
+     "len": "2:25",
+     "url": "https://www.youtube.com/watch?v=hriiulBbWck"
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "title": "Founding team & problem statement pitch",
+   "type": "Review + Practical",
+   "co": "CO6",
+   "bloom": "L3",
+   "goals": [
+    "Form balanced founding teams and agree on roles",
+    "Pitch the validated problem in 90 seconds",
+    "Draft a team charter"
+   ],
+   "teach": [
+    "What makes a strong founding team: complementary skills, shared values, commitment",
+    "Co-founder conflict and how to avoid it (early honest talks on roles, equity, time)",
+    "Team charter: roles, decision rules, meeting rhythm, conflict resolution",
+    "Problem pitch structure: customer, problem, evidence, why now"
+   ],
+   "hook": "Play YC's 'Co-Founder Mistakes That Kill Companies' (9 min) and discuss the top 3 mistakes.",
+   "lab": "Team charter + 90-second problem pitch",
+   "steps": [
+    "Teams finalise membership (3–5, mixed disciplines)",
+    "Draft a team charter (roles, time commitment, decision making, exit)",
+    "Prepare a 90-second problem pitch using interview evidence",
+    "Pitch round with peer feedback cards (clarity, evidence, urgency)"
+   ],
+   "output": "Signed team charter + Pitch #0 (problem pitch) + feedback cards",
+   "tools": "Team charter template, timer, feedback cards",
+   "exit": "What role will you own in your team, and why are you the best person for it?",
+   "tips": "Unit 1 ends here: run Quiz 1 (10 min, CO1–CO2) at the start or end of the session.",
+   "india": "Mixed teams (engineering + management + design/commerce) mirror what Indian incubators look for.",
+   "read": [
+    {
+     "key": "pg_mean",
+     "title": "Mean People Fail",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/mean.html"
+    },
+    {
+     "key": "pg_determ",
+     "title": "The Anatomy of Determination",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/determination.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Quiz 1 (Unit 1)"
+    ],
+    [
+     "10–30",
+     "Teach: founding teams, co-founder conflict, team charter"
+    ],
+    [
+     "30–55",
+     "Team charter drafting"
+    ],
+    [
+     "55–95",
+     "Problem pitch round (90 s + 2 min feedback per team)"
+    ],
+    [
+     "95–100",
+     "Exit ticket"
+    ]
+   ],
+   "unit": "U1",
+   "week": 3,
+   "videos": [
+    {
+     "id": "Fk9BCr5pLTU",
+     "role": "pre",
+     "title": "How To Find A Co-Founder | Startup School",
+     "channel": "Y Combinator",
+     "len": "20:38",
+     "url": "https://www.youtube.com/watch?v=Fk9BCr5pLTU"
+    },
+    {
+     "id": "dlfjs_eEEzs",
+     "role": "cls",
+     "title": "Co-Founder Mistakes That Kill Companies & How To Avoid Them",
+     "channel": "Y Combinator",
+     "len": "8:45",
+     "url": "https://www.youtube.com/watch?v=dlfjs_eEEzs"
+    },
+    {
+     "id": "prKi3-rUPHc",
+     "role": "deep",
+     "title": "How to Find the Right Co-founder",
+     "channel": "Y Combinator",
+     "len": "28:33",
+     "url": "https://www.youtube.com/watch?v=prKi3-rUPHc"
+    },
+    {
+     "id": "VosJ8JiLRGE",
+     "role": "deep",
+     "title": "Find the Right Co-founder",
+     "channel": "Stanford eCorner",
+     "len": "2:08",
+     "url": "https://www.youtube.com/watch?v=VosJ8JiLRGE"
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "title": "Customer segments & early adopters",
+   "type": "Concept + Practical",
+   "co": "CO2",
+   "bloom": "L4",
+   "goals": [
+    "Segment a market and choose a beachhead",
+    "Define the early adopter precisely",
+    "Build an evidence-based customer persona"
+   ],
+   "teach": [
+    "Market segmentation (Disciplined Entrepreneurship: segment, beachhead, end-user profile)",
+    "Early adopters: have the problem, know it, are looking for a solution, have hacked a workaround, have a budget",
+    "Persona from interview evidence, not imagination",
+    "Users vs customers vs payers vs decision makers (especially B2B)"
+   ],
+   "hook": "Ask: 'Who is your customer?' Most teams say 'everyone'. Show why 'everyone' means no one.",
+   "lab": "Beachhead selection",
+   "steps": [
+    "List 5–8 possible segments from the interviews",
+    "Score each: urgency, ability to pay, reachability, competition, word-of-mouth",
+    "Pick a beachhead segment",
+    "Write the early-adopter profile and persona card (with real quotes)"
+   ],
+   "output": "Segment scoring table, chosen beachhead, persona card",
+   "tools": "Segmentation worksheet, persona template",
+   "exit": "Describe your early adopter so precisely that a classmate could find one tomorrow.",
+   "tips": "Push for narrow beachheads (e.g. 'Ahmedabad dental clinics with 1–3 chairs', not 'healthcare').",
+   "india": "Reachability differs in India: WhatsApp communities, local associations and trade bodies are often the best channels.",
+   "read": [
+    {
+     "key": "blank",
+     "title": "Startup Tools (curated list)",
+     "by": "Steve Blank",
+     "url": "https://steveblank.com/tools-and-blogs-for-entrepreneurs/"
+    },
+    {
+     "key": "mitocw",
+     "title": "15.390 New Enterprises (course materials)",
+     "by": "MIT OpenCourseWare",
+     "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Ask: 'Who is your customer?' Most teams say 'everyone'. Show why 'everyone' means no one."
+    ],
+    [
+     "10–40",
+     "Teach: Market segmentation; Early adopters; Persona from interview evidence, not imagination; Users vs customers vs payers vs decision makers"
+    ],
+    [
+     "40–90",
+     "Practical: Beachhead selection"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U2",
+   "week": 4,
+   "videos": [
+    {
+     "id": "0kARDVL2nZg",
+     "role": "cls",
+     "title": "How To Get Your First Users",
+     "channel": "Y Combinator",
+     "len": "5:42",
+     "url": "https://www.youtube.com/watch?v=0kARDVL2nZg"
+    },
+    {
+     "id": "GtWexnfPhKk",
+     "role": "pre",
+     "title": "Disciplined Entrepreneurship with Bill Aulet",
+     "channel": "MIT Sloan Executive Education",
+     "len": "57:24",
+     "url": "https://www.youtube.com/watch?v=GtWexnfPhKk"
+    },
+    {
+     "id": "aRIeVM5K1_E",
+     "role": "deep",
+     "title": "MIT Bootcamps: \"Disciplined Entrepreneurship in Action\" by Bill Aulet",
+     "channel": "MIT Bootcamps",
+     "len": "36:24",
+     "url": "https://www.youtube.com/watch?v=aRIeVM5K1_E"
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "title": "Value proposition & jobs-to-be-done",
+   "type": "Concept + Practical",
+   "co": "CO3",
+   "bloom": "L5",
+   "goals": [
+    "Use the Value Proposition Canvas",
+    "Describe customer jobs, pains and gains",
+    "Design pain relievers and gain creators that fit"
+   ],
+   "teach": [
+    "Jobs-to-be-done: customers 'hire' products to get a job done (Christensen)",
+    "Value Proposition Canvas: customer profile (jobs, pains, gains) and value map (products, pain relievers, gain creators)",
+    "Problem–solution fit",
+    "Writing a value proposition statement"
+   ],
+   "hook": "Play Strategyzer's Value Proposition Canvas explainer (3 min).",
+   "lab": "Value Proposition Canvas workshop",
+   "steps": [
+    "Fill in the customer profile only from interview evidence (mark each note 'heard' or 'assumed')",
+    "Rank the top 3 jobs, pains and gains",
+    "Design the value map for your idea",
+    "Test the fit: which top pains are relieved? Write the value proposition statement"
+   ],
+   "output": "Completed VPC with evidence tags + a one-line value proposition",
+   "tools": "VPC official template (Strategyzer), sticky notes",
+   "exit": "Which of your pains is 'assumed' rather than 'heard'? How will you test it?",
+   "tips": "Watch for teams filling the value map first; the customer profile always comes first.",
+   "india": "Price sensitivity and trust (COD, UPI, referrals) are often top 'pains' for Indian customers.",
+   "read": [
+    {
+     "key": "vpc",
+     "title": "Value Proposition Canvas: official template",
+     "by": "Strategyzer",
+     "url": "https://www.strategyzer.com/library/the-value-proposition-canvas"
+    },
+    {
+     "key": "blank",
+     "title": "Startup Tools (curated list)",
+     "by": "Steve Blank",
+     "url": "https://steveblank.com/tools-and-blogs-for-entrepreneurs/"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Play Strategyzer's Value Proposition Canvas explainer (3 min)."
+    ],
+    [
+     "10–40",
+     "Teach: Jobs-to-be-done; Value Proposition Canvas; Problem–solution fit; Writing a value proposition statement"
+    ],
+    [
+     "40–90",
+     "Practical: Value Proposition Canvas workshop"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U2",
+   "week": 4,
+   "videos": [
+    {
+     "id": "ReM1uqmVfP0",
+     "role": "cls",
+     "title": "Strategyzer's Value Proposition Canvas Explained",
+     "channel": "Strategyzer",
+     "len": "3:13",
+     "url": "https://www.youtube.com/watch?v=ReM1uqmVfP0"
+    },
+    {
+     "id": "xTtvwAmjais",
+     "role": "pre",
+     "title": "Alexander Osterwalder: Mapping Customer Pains to Value Proposition",
+     "channel": "Stanford eCorner",
+     "len": "4:29",
+     "url": "https://www.youtube.com/watch?v=xTtvwAmjais"
+    },
+    {
+     "id": "q8d9uuO1Cf4",
+     "role": "deep",
+     "title": "Value Props: Create a Product People Will Actually Buy",
+     "channel": "Harvard Innovation Labs",
+     "len": "1:27:29",
+     "url": "https://www.youtube.com/watch?v=q8d9uuO1Cf4"
+    },
+    {
+     "id": "BYZmyF8RyhY",
+     "role": "deep",
+     "title": "Revisiting \"Jobs to Be Done\" Clay Christensen | HBR IdeaCast",
+     "channel": "Harvard Business Review",
+     "len": "25:45",
+     "url": "https://www.youtube.com/watch?v=BYZmyF8RyhY"
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "title": "Market sizing: TAM, SAM, SOM",
+   "type": "Concept + Practical",
+   "co": "CO3",
+   "bloom": "L4",
+   "goals": [
+    "Estimate the market size top-down and bottom-up",
+    "Tell TAM, SAM and SOM apart",
+    "Use credible, dated data sources"
+   ],
+   "teach": [
+    "TAM, SAM, SOM definitions and common mistakes (quoting huge top-down numbers)",
+    "Bottom-up sizing: number of customers × price × frequency",
+    "Indian data sources: MoSPI, RBI, industry associations, annual reports, government dashboards (cite with dates)",
+    "Why investors prefer bottom-up sizing"
+   ],
+   "hook": "Show a pitch slide that says 'India is a $4 trillion market'. Ask: what's wrong?",
+   "lab": "Bottom-up sizing lab",
+   "steps": [
+    "Define the unit of the market (clinic, student, shop, farmer)",
+    "Find a count from a credible source (with link and date)",
+    "Estimate price and frequency from the interviews",
+    "Build TAM / SAM / SOM in a sheet and a sanity check against one top-down number"
+   ],
+   "output": "Market sizing sheet with sources and assumptions",
+   "tools": "Google Sheets / Excel, official statistics portals",
+   "exit": "What is the one assumption in your sizing you are least sure about?",
+   "tips": "Grade the logic, not the size. A small, well-argued SOM is better than a huge unsupported TAM.",
+   "india": "Use government data (e.g. Udyam MSME counts, census tables) and cite the date you accessed it.",
+   "read": [
+    {
+     "key": "udyam",
+     "title": "Udyam (MSME) registration",
+     "by": "Ministry of MSME",
+     "url": "https://www.udyamregistration.gov.in/"
+    },
+    {
+     "key": "a16z",
+     "title": "16 Startup Metrics",
+     "by": "Andreessen Horowitz",
+     "url": "https://a16z.com/16-startup-metrics/"
+    }
+   ],
+   "asg": [
+    "A4",
+    "Market sizing & competitor map",
+    "Submit bottom-up TAM/SAM/SOM with sources and dates, plus a competitor map (direct, indirect, substitutes) with a positioning chart.",
+    "Sheet + 2 slides",
+    "Session 14"
+   ],
+   "flow": [
+    [
+     "0–10",
+     "Hook: Show a pitch slide that says 'India is a $4 trillion market'. Ask: what's wrong?"
+    ],
+    [
+     "10–40",
+     "Teach: TAM, SAM, SOM definitions and common mistakes; Bottom-up sizing; Indian data sources; Why investors prefer bottom-up sizing"
+    ],
+    [
+     "40–90",
+     "Practical: Bottom-up sizing lab"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U2",
+   "week": 4,
+   "videos": [
+    {
+     "id": "PceiY0sl0Ks",
+     "role": "pre",
+     "title": "The size of your market matters — so, how do you calculate it?",
+     "channel": "Carta",
+     "len": "10:54",
+     "url": "https://www.youtube.com/watch?v=PceiY0sl0Ks"
+    },
+    {
+     "id": "PI67lSsQJ3I",
+     "role": "cls",
+     "title": "Founders School LIVE in Silicon Valley: \"Getting Your Market Size Right\"",
+     "channel": "Kauffman FoundersSchool",
+     "len": "1:41",
+     "url": "https://www.youtube.com/watch?v=PI67lSsQJ3I"
+    },
+    {
+     "id": "AaoIuwepucM",
+     "role": "deep",
+     "title": "Harvard i-lab | Startup Secrets: Go to Market Part I - Strategy",
+     "channel": "Harvard Innovation Labs",
+     "len": "1:35:33",
+     "url": "https://www.youtube.com/watch?v=AaoIuwepucM"
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "title": "Competition, positioning & moats",
+   "type": "Concept + Practical",
+   "co": "CO3",
+   "bloom": "L4",
+   "goals": [
+    "Map direct, indirect and substitute competitors",
+    "Position the venture on the dimensions customers value",
+    "Identify possible long-term advantages"
+   ],
+   "teach": [
+    "'Competition is for losers': aim for a niche you can dominate, then expand (Thiel)",
+    "Competitor types: direct, indirect, substitutes, 'do nothing'",
+    "Positioning maps and a feature / benefit comparison",
+    "Moats: network effects, proprietary tech, brand, economies of scale, switching costs; most early 'advantages' are not real (Ash Maurya)"
+   ],
+   "hook": "Ask teams: 'Who is your competitor?' If they say 'none', the competitor is the customer's current workaround.",
+   "lab": "Competitor map + positioning",
+   "steps": [
+    "List 8–10 alternatives customers use today (including Excel, WhatsApp, doing nothing)",
+    "Compare them on the 5 things customers care about most (from the interviews)",
+    "Draw a 2×2 positioning map",
+    "Write down your 'unfair advantage' and stress-test it in pairs"
+   ],
+   "output": "Competitor table, positioning map, honest unfair-advantage statement",
+   "tools": "Competitor template, 2×2 grid",
+   "exit": "Why can't a bigger company simply copy you?",
+   "tips": "Show the Ash Maurya clip on 'fake' competitive advantages before the stress test.",
+   "india": "Include unorganised / offline competitors; in India they are often the real competition.",
+   "read": [
+    {
+     "key": "pg_schlep",
+     "title": "Schlep Blindness",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/schlep.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Ask teams: 'Who is your competitor?' If they say 'none', the competitor is the customer's current workaround."
+    ],
+    [
+     "10–40",
+     "Teach: 'Competition is for losers'; Competitor types; Positioning maps and a feature / benefit comparison; Moats"
+    ],
+    [
+     "40–90",
+     "Practical: Competitor map + positioning"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U2",
+   "week": 5,
+   "videos": [
+    {
+     "id": "3Fx5Q8xGU8k",
+     "role": "pre",
+     "title": "Competition is for Losers with Peter Thiel (How to Start a Startup 2014: 5)",
+     "channel": "Y Combinator",
+     "len": "50:28",
+     "url": "https://www.youtube.com/watch?v=3Fx5Q8xGU8k"
+    },
+    {
+     "id": "tzsmJtKZ2No",
+     "role": "deep",
+     "title": "How To Compete With Amazon and Google",
+     "channel": "Y Combinator",
+     "len": "16:05",
+     "url": "https://www.youtube.com/watch?v=tzsmJtKZ2No"
+    },
+    {
+     "id": "AFQkATFCmps",
+     "role": "cls",
+     "title": "Your Competitive Advantage Is Probably Fake",
+     "channel": "Ash Maurya",
+     "len": "12:49",
+     "url": "https://www.youtube.com/watch?v=AFQkATFCmps"
+    },
+    {
+     "id": "6kGND-uZolY",
+     "role": "deep",
+     "title": "Peter Thiel Returns to Stanford to Share Business Tips from \"Zero to One\"",
+     "channel": "Stanford Law School",
+     "len": "55:02",
+     "url": "https://www.youtube.com/watch?v=6kGND-uZolY"
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "title": "Business Model Canvas",
+   "type": "Concept + Practical",
+   "co": "CO3",
+   "bloom": "L5",
+   "goals": [
+    "Describe a business model with the 9 building blocks",
+    "Link the value proposition to channels, relationships and revenue",
+    "Analyse the business models of known companies"
+   ],
+   "teach": [
+    "The 9 blocks: customer segments, value propositions, channels, customer relationships, revenue streams, key resources, key activities, key partners, cost structure",
+    "Business model patterns: freemium, marketplace, subscription, razor-blade, long tail",
+    "The canvas as a hypothesis board, not a plan"
+   ],
+   "hook": "Play Strategyzer's 'Business Model Canvas Explained' (2 min), then the Mr Beast Burger example (3 min).",
+   "lab": "Canvas two ways",
+   "steps": [
+    "Warm-up: teams map the business model of a well-known Indian company",
+    "Teams build their own canvas on a large print (sticky notes per block)",
+    "Colour-code: green = validated by evidence, yellow = partly, red = assumption",
+    "Gallery walk: other teams add questions to each canvas"
+   ],
+   "output": "Team BMC with evidence colour-codes + peer questions",
+   "tools": "BMC official template (Strategyzer), A1 print, sticky notes",
+   "exit": "Which block in your canvas is the riskiest, and why?",
+   "tips": "Limit each sticky note to one idea. Canvases with paragraphs are a sign of fuzzy thinking.",
+   "india": "Marketplace and aggregator models are common in India; discuss the chicken-and-egg problem.",
+   "read": [
+    {
+     "key": "bmc",
+     "title": "Business Model Canvas: official template",
+     "by": "Strategyzer",
+     "url": "https://www.strategyzer.com/library/the-business-model-canvas"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Play Strategyzer's 'Business Model Canvas Explained' (2 min), then the Mr Beast Burger example (3 min)."
+    ],
+    [
+     "10–40",
+     "Teach: The 9 blocks; Business model patterns; The canvas as a hypothesis board, not a plan"
+    ],
+    [
+     "40–90",
+     "Practical: Canvas two ways"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U2",
+   "week": 5,
+   "videos": [
+    {
+     "id": "QoAOzMTLP5s",
+     "role": "cls",
+     "title": "Business Model Canvas Explained",
+     "channel": "Strategyzer",
+     "len": "2:20",
+     "url": "https://www.youtube.com/watch?v=QoAOzMTLP5s"
+    },
+    {
+     "id": "8GIbCg8NpBw",
+     "role": "pre",
+     "title": "Alexander Osterwalder: Tools for Business Model Generation [Entire Talk]",
+     "channel": "Stanford eCorner",
+     "len": "53:21",
+     "url": "https://www.youtube.com/watch?v=8GIbCg8NpBw"
+    },
+    {
+     "id": "bLsqQDoln5c",
+     "role": "cls",
+     "title": "Business Model Canvas Example - Mr Beast Burger",
+     "channel": "Strategyzer",
+     "len": "3:15",
+     "url": "https://www.youtube.com/watch?v=bLsqQDoln5c"
+    },
+    {
+     "id": "ynQasjpBTCk",
+     "role": "deep",
+     "title": "Business Model Generation | Alex Osterwalder | Talks at Google",
+     "channel": "Talks at Google",
+     "len": "49:48",
+     "url": "https://www.youtube.com/watch?v=ynQasjpBTCk"
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "title": "Lean Canvas & riskiest assumptions",
+   "type": "Concept + Practical",
+   "co": "CO3",
+   "bloom": "L5",
+   "goals": [
+    "Build a Lean Canvas",
+    "List and rank assumptions by risk",
+    "Choose the assumption to test first"
+   ],
+   "teach": [
+    "Lean Canvas (Ash Maurya): problem, customer segments, UVP, solution, channels, revenue, costs, key metrics, unfair advantage",
+    "Assumption types: desirability, viability, feasibility",
+    "Assumption mapping: importance × evidence",
+    "Riskiest assumption test (RAT) vs building an MVP too early"
+   ],
+   "hook": "Ask: 'If your startup fails in a year, which single belief will have been wrong?'",
+   "lab": "Assumption mapping",
+   "steps": [
+    "Complete the Lean Canvas in 20 minutes",
+    "List 15+ assumptions behind it (one per note)",
+    "Map them on importance × evidence",
+    "Pick the top 3 riskiest and write a testable hypothesis for each ('We believe… We will know we are right if…')"
+   ],
+   "output": "Lean Canvas + assumption map + 3 testable hypotheses",
+   "tools": "Lean Canvas builder (LEANFoundry), assumption map grid",
+   "exit": "Write your riskiest assumption as a falsifiable hypothesis.",
+   "tips": "A good hypothesis has a number and a deadline: '≥ 30% of 50 clinic owners will book a demo within 7 days.'",
+   "india": "Add assumptions about payment behaviour (UPI vs cash vs credit) and trust.",
+   "read": [
+    {
+     "key": "lean",
+     "title": "Lean Canvas builder",
+     "by": "Ash Maurya / LEANFoundry",
+     "url": "https://www.leanfoundry.com/tools/lean-canvas"
+    }
+   ],
+   "asg": [
+    "A5",
+    "BMC, Lean Canvas & assumptions",
+    "Submit the BMC and Lean Canvas with evidence colour-codes, the full assumption map and 3 testable hypotheses.",
+    "2 canvases + 1-page hypotheses",
+    "Session 17"
+   ],
+   "flow": [
+    [
+     "0–10",
+     "Hook: Ask: 'If your startup fails in a year, which single belief will have been wrong?'"
+    ],
+    [
+     "10–40",
+     "Teach: Lean Canvas; Assumption types; Assumption mapping; Riskiest assumption test"
+    ],
+    [
+     "40–90",
+     "Practical: Assumption mapping"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U2",
+   "week": 5,
+   "videos": [
+    {
+     "id": "7o8uYdUaFR4",
+     "role": "pre",
+     "title": "Capture Your Business Model in 20 Minutes - Lean Canvas",
+     "channel": "Ash Maurya",
+     "len": "23:00",
+     "url": "https://www.youtube.com/watch?v=7o8uYdUaFR4"
+    },
+    {
+     "id": "zrPY9r2WKEU",
+     "role": "cls",
+     "title": "Assumptions Kill Startups - How To Quickly De-Risk Them | Dose 001",
+     "channel": "Dreamit",
+     "len": "4:09",
+     "url": "https://www.youtube.com/watch?v=zrPY9r2WKEU"
+    },
+    {
+     "id": "iUrrwxOG9uU",
+     "role": "cls",
+     "title": "Hypothesis Testing - How to Build a Startup",
+     "channel": "Udacity",
+     "len": "2:04",
+     "url": "https://www.youtube.com/watch?v=iUrrwxOG9uU"
+    },
+    {
+     "id": "VBr0TI67qwk",
+     "role": "deep",
+     "title": "Don't Start With an MVP (Minimum Viable Product)",
+     "channel": "Ash Maurya",
+     "len": "7:51",
+     "url": "https://www.youtube.com/watch?v=VBr0TI67qwk"
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "title": "Lean startup: build–measure–learn",
+   "type": "Concept + Practical",
+   "co": "CO3",
+   "bloom": "L5",
+   "goals": [
+    "Explain the build–measure–learn loop and validated learning",
+    "Design experiments with clear success criteria",
+    "Decide when to pivot or persevere"
+   ],
+   "teach": [
+    "Lean Startup principles (Eric Ries): MVP, validated learning, innovation accounting, pivot or persevere",
+    "Steve Blank: a startup is a search for a repeatable, scalable business model",
+    "Experiment card: hypothesis, test, metric, criteria",
+    "Types of pivot: customer segment, problem, solution, channel, revenue model"
+   ],
+   "hook": "Play Steve Blank's 'Principles of Lean' (7 min). Discuss: 'No business plan survives first contact with customers.'",
+   "lab": "Experiment design",
+   "steps": [
+    "Turn the top 3 hypotheses into experiment cards",
+    "For each choose the cheapest, fastest test (interview, smoke test, concierge, pre-sale, Wizard-of-Oz)",
+    "Set success and failure criteria before running the test",
+    "Plan the week: who does what, by when"
+   ],
+   "output": "3 experiment cards with pre-set criteria and a one-week test plan",
+   "tools": "Experiment card template (Sheets)",
+   "exit": "Which experiment will give you the most learning for the least effort?",
+   "tips": "Don't let teams move on without pre-set criteria; post-hoc criteria always 'pass'.",
+   "india": "Concierge MVPs (doing it manually over WhatsApp) work well and cost little in India.",
+   "read": [
+    {
+     "key": "udacity",
+     "title": "How to Build a Startup (free course)",
+     "by": "Steve Blank / Udacity",
+     "url": "https://www.udacity.com/course/how-to-build-a-startup--ep245"
+    },
+    {
+     "key": "blank",
+     "title": "Startup Tools (curated list)",
+     "by": "Steve Blank",
+     "url": "https://steveblank.com/tools-and-blogs-for-entrepreneurs/"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Play Steve Blank's 'Principles of Lean' (7 min). Discuss: 'No business plan survives first contact with customers.'"
+    ],
+    [
+     "10–40",
+     "Teach: Lean Startup principles; Steve Blank; Experiment card; Types of pivot"
+    ],
+    [
+     "40–90",
+     "Practical: Experiment design"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U2",
+   "week": 6,
+   "videos": [
+    {
+     "id": "fEvKo90qBns",
+     "role": "pre",
+     "title": "The Lean Startup | Eric Ries | Talks at Google",
+     "channel": "Talks at Google",
+     "len": "58:09",
+     "url": "https://www.youtube.com/watch?v=fEvKo90qBns"
+    },
+    {
+     "id": "S4nCY0H4598",
+     "role": "cls",
+     "title": "Steve Blank: The Principles of Lean",
+     "channel": "Stanford eCorner",
+     "len": "6:43",
+     "url": "https://www.youtube.com/watch?v=S4nCY0H4598"
+    },
+    {
+     "id": "_w-NUOjwMto",
+     "role": "cls",
+     "title": "Steve Blank: Why You Must Test Your Hypotheses",
+     "channel": "Stanford Graduate School of Business",
+     "len": "1:41",
+     "url": "https://www.youtube.com/watch?v=_w-NUOjwMto"
+    },
+    {
+     "id": "iWHNt1_aIec",
+     "role": "deep",
+     "title": "Why Talking to Users is Bad for Startups",
+     "channel": "Ash Maurya",
+     "len": "12:38",
+     "url": "https://www.youtube.com/watch?v=iWHNt1_aIec"
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "title": "Validation experiments: landing pages, smoke tests & pre-sales",
+   "type": "Lab",
+   "co": "CO3",
+   "bloom": "L6",
+   "goals": [
+    "Build and launch a low-cost validation experiment",
+    "Measure real behaviour (sign-ups, deposits, pre-orders)",
+    "Interpret results honestly"
+   ],
+   "teach": [
+    "Smoke tests and landing pages: measuring intent before building",
+    "Pre-sales, letters of intent and deposits as the strongest signals",
+    "Concierge and Wizard-of-Oz MVPs",
+    "Ethics: be transparent, don't take money you can't refund or deliver on"
+   ],
+   "hook": "Show 2 one-page product pages and ask: which would you pay for, and why?",
+   "lab": "Launch one experiment",
+   "steps": [
+    "Build a one-page offer (Google Sites / Carrd / a Google Form) with a clear value proposition and call to action",
+    "Set up measurement (form responses, UTM links, a simple sheet)",
+    "Share it with 50+ target customers through the channels from Session 10",
+    "Log the results in the experiment card as they come in"
+   ],
+   "output": "A live experiment with its link, the channel list and initial numbers",
+   "tools": "Google Sites / Carrd / Google Forms, WhatsApp / LinkedIn, Sheets",
+   "exit": "What number would make you stop or change the idea?",
+   "tips": "Keep it cheap and fast: no custom coding today. Check pages for honesty (no fake claims or logos).",
+   "india": "UPI payment links for small refundable deposits are a strong test; make the refund policy clear.",
+   "read": [
+    {
+     "key": "pg_ds",
+     "title": "Do Things that Don't Scale",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/ds.html"
+    },
+    {
+     "key": "pmf",
+     "title": "Product/Market Fit survey (40% test)",
+     "by": "Sean Ellis & GoPractice",
+     "url": "https://pmfsurvey.com/"
+    }
+   ],
+   "asg": [
+    "A6",
+    "Run and report one validation experiment",
+    "Run the experiment for 7 days. Report: hypothesis, test, reach, conversions, criteria met or not, decision (pivot / persevere / next test).",
+    "Experiment report (1–2 pages) + screenshots",
+    "Session 18"
+   ],
+   "flow": [
+    [
+     "0–10",
+     "Brief: experiment types and ethics"
+    ],
+    [
+     "10–25",
+     "Demo: building a one-page offer in 10 minutes"
+    ],
+    [
+     "25–85",
+     "Teams build, instrument and launch their experiment"
+    ],
+    [
+     "85–100",
+     "Show & tell: live links and the first numbers"
+    ]
+   ],
+   "unit": "U2",
+   "week": 6,
+   "videos": [
+    {
+     "id": "dRNZyDR10yo",
+     "role": "cls",
+     "title": "Validation: Be Sure Your Startup Vision Isn't a Hallucination. 2 Minutes to See Why",
+     "channel": "steve blank",
+     "len": "3:17",
+     "url": "https://www.youtube.com/watch?v=dRNZyDR10yo"
+    },
+    {
+     "id": "Nsx5RDVKZSk",
+     "role": "pre",
+     "title": "Why Startup Founders Should Launch Companies Sooner Than They Think",
+     "channel": "Y Combinator",
+     "len": "18:18",
+     "url": "https://www.youtube.com/watch?v=Nsx5RDVKZSk"
+    },
+    {
+     "id": "UbjAOCzpNWc",
+     "role": "deep",
+     "title": "Rapidly test and validate any startup idea with the 2-day Foundation Sprint",
+     "channel": "Lenny's Podcast",
+     "len": "1:41:34",
+     "url": "https://www.youtube.com/watch?v=UbjAOCzpNWc"
+    },
+    {
+     "id": "yggTd1hRP6I",
+     "role": "deep",
+     "title": "MIT Bootcamps: How to test and prototype your product idea",
+     "channel": "MIT Bootcamps",
+     "len": "1:02:38",
+     "url": "https://www.youtube.com/watch?v=yggTd1hRP6I"
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "title": "Mid-course review: Validation Report",
+   "type": "Review",
+   "co": "CO3",
+   "bloom": "L5",
+   "goals": [
+    "Present evidence for the problem, customer and value proposition",
+    "Give and receive structured feedback",
+    "Decide to pivot or persevere"
+   ],
+   "teach": [
+    "What good evidence looks like: behaviour > opinion; numbers with a denominator",
+    "Reading the signs of problem–solution fit",
+    "Pivot stories from well-known startups"
+   ],
+   "hook": "Play YC's pivot stories (clip). Remind students that changing course based on evidence is a success.",
+   "lab": "Validation Report presentations",
+   "steps": [
+    "Each team presents in 6 minutes: problem, customer, evidence, experiments, canvas changes, decision",
+    "The panel (faculty + one external mentor if possible) asks questions for 4 minutes",
+    "Teams record feedback and their action list",
+    "Each team writes a pivot / persevere memo"
+   ],
+   "output": "Validation Report (graded, 10 marks) + feedback + decision memo",
+   "tools": "Validation Report template, the rubric",
+   "exit": "What is the one thing you will do differently in the next 3 weeks?",
+   "tips": "Grade with the Validation Report rubric. Run Quiz 2 (Unit 2) at the end. Invite an incubation manager (e.g. from a nearby SSIP-supported incubator) as a guest panelist.",
+   "india": "Invite a mentor from the local ecosystem; it builds the relationship for pre-incubation later.",
+   "read": [
+    {
+     "key": "pg_lessons",
+     "title": "The Hardest Lessons for Startups to Learn",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/startuplessons.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–5",
+     "Set-up and order of teams"
+    ],
+    [
+     "5–85",
+     "Team presentations (6 min) + Q&A (4 min)"
+    ],
+    [
+     "85–95",
+     "Quiz 2 (Unit 2)"
+    ],
+    [
+     "95–100",
+     "Next steps and decision memo brief"
+    ]
+   ],
+   "unit": "U2",
+   "week": 6,
+   "videos": [
+    {
+     "id": "9v0v5TLZKzA",
+     "role": "cls",
+     "title": "Elad Gil: When do you know you have Product Market Fit?",
+     "channel": "Y Combinator",
+     "len": "1:49",
+     "url": "https://www.youtube.com/watch?v=9v0v5TLZKzA"
+    },
+    {
+     "id": "DmehFuCMtvc",
+     "role": "pre",
+     "title": "Startup Experts Reveal Their Favorite Pivot Stories",
+     "channel": "Y Combinator",
+     "len": "20:49",
+     "url": "https://www.youtube.com/watch?v=DmehFuCMtvc"
+    },
+    {
+     "id": "x_oYcUrojhg",
+     "role": "deep",
+     "title": "Harvard i-lab | You Have a Great Idea and Nobody Cares",
+     "channel": "Harvard Innovation Labs",
+     "len": "1:18:26",
+     "url": "https://www.youtube.com/watch?v=x_oYcUrojhg"
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "title": "Planning the MVP",
+   "type": "Concept + Practical",
+   "co": "CO4",
+   "bloom": "L6",
+   "goals": [
+    "Define the smallest product that delivers the core value",
+    "Scope features ruthlessly",
+    "Plan the MVP build in 2 weeks"
+   ],
+   "teach": [
+    "MVP: the fastest way to start learning from real users (Michael Seibel)",
+    "Hack something together, get it in users' hands, iterate",
+    "MVP types: concierge, Wizard-of-Oz, single-feature, no-code, piecemeal",
+    "Scope: must-have vs nice-to-have (MoSCoW); 'what can we cut?'"
+   ],
+   "hook": "Show examples of famous MVPs that were 'embarrassing': a manual service, a landing page, a WhatsApp number.",
+   "lab": "MVP scoping",
+   "steps": [
+    "Write the core job the MVP must complete, in one sentence",
+    "List all the features you want, then cut to 3 must-haves",
+    "Choose the MVP type and tools",
+    "Build a 2-week plan with owners (a simple Kanban board)"
+   ],
+   "output": "MVP one-pager: core job, 3 features, type, tools, 2-week plan",
+   "tools": "Kanban board (Trello / Google Sheets), MVP one-pager template",
+   "exit": "What will you NOT build, even though you want to?",
+   "tips": "Push for 'launch in 2 weeks'. If the plan needs more than 2 weeks, it isn't an MVP.",
+   "india": "Many successful Indian MVPs began as WhatsApp groups, Google Forms or phone-based services.",
+   "read": [
+    {
+     "key": "pg_ds",
+     "title": "Do Things that Don't Scale",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/ds.html"
+    },
+    {
+     "key": "ss",
+     "title": "YC Startup School (free online course)",
+     "by": "Y Combinator",
+     "url": "https://www.startupschool.org/"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Show examples of famous MVPs that were 'embarrassing': a manual service, a landing page, a WhatsApp number."
+    ],
+    [
+     "10–40",
+     "Teach: MVP; Hack something together, get it in users' hands, iterate; MVP types; Scope"
+    ],
+    [
+     "40–90",
+     "Practical: MVP scoping"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U3",
+   "week": 7,
+   "videos": [
+    {
+     "id": "1hHMwLxN6EM",
+     "role": "pre",
+     "title": "Michael Seibel - How to Plan an MVP",
+     "channel": "Y Combinator",
+     "len": "13:50",
+     "url": "https://www.youtube.com/watch?v=1hHMwLxN6EM"
+    },
+    {
+     "id": "C27RVio2rOs",
+     "role": "deep",
+     "title": "Michael Seibel - Building Product",
+     "channel": "Y Combinator",
+     "len": "59:06",
+     "url": "https://www.youtube.com/watch?v=C27RVio2rOs"
+    },
+    {
+     "id": "Z_ZzQmmSN5Y",
+     "role": "deep",
+     "title": "YC SUS: Michael Seibel and Eric Migicovsky discuss How to Launch an MVP",
+     "channel": "Y Combinator",
+     "len": "54:23",
+     "url": "https://www.youtube.com/watch?v=Z_ZzQmmSN5Y"
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "title": "No-code / low-code build lab",
+   "type": "Lab",
+   "co": "CO4",
+   "bloom": "L6",
+   "goals": [
+    "Build a functional MVP without heavy coding",
+    "Use AI coding assistants responsibly",
+    "Connect forms, databases and automations"
+   ],
+   "teach": [
+    "The no-code stack: website builders, form + spreadsheet back-ends, app builders, automation tools, payment links",
+    "AI-assisted building ('vibe coding'): prompts, checking output, limits, security",
+    "Data and privacy basics: collect only what you need; consent"
+   ],
+   "hook": "Play YC's 'How To Build A Tech Startup With No Technical Skills' (short segment).",
+   "lab": "MVP build sprint",
+   "steps": [
+    "Each team picks a stack from the tools list (e.g. Google Sites + Forms + Sheets, Glide, Bubble, Softr, or code with an AI assistant)",
+    "Build the core flow end to end: a user can complete the core job",
+    "Add basic measurement (sign-ups, completions)",
+    "Peer test: another team tries to complete the core job and notes where they get stuck"
+   ],
+   "output": "A working MVP v0.1 link + a list of problems found in the peer test",
+   "tools": "No-code tools (free tiers), AI assistants, Sheets",
+   "exit": "What broke in the peer test, and what will you fix first?",
+   "tips": "Lab-heavy session. Faculty and a technical TA move between teams. Engineering students can build with code; others use no-code.",
+   "india": "Use free tiers and Indian payment links for testing; avoid collecting sensitive personal data.",
+   "read": [
+    {
+     "key": "ss",
+     "title": "YC Startup School (free online course)",
+     "by": "Y Combinator",
+     "url": "https://www.startupschool.org/"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Brief: stack options and privacy rules"
+    ],
+    [
+     "10–25",
+     "Live demo: forms + sheet + automation in 15 minutes"
+    ],
+    [
+     "25–85",
+     "Build sprint"
+    ],
+    [
+     "85–100",
+     "Peer test and fix list"
+    ]
+   ],
+   "unit": "U3",
+   "week": 7,
+   "videos": [
+    {
+     "id": "ZpKu2wvquWg",
+     "role": "pre",
+     "title": "How To Build A Tech Startup With No Technical Skills",
+     "channel": "Y Combinator",
+     "len": "15:14",
+     "url": "https://www.youtube.com/watch?v=ZpKu2wvquWg"
+    },
+    {
+     "id": "BJjsfNO5JTo",
+     "role": "cls",
+     "title": "How To Get The Most Out Of Vibe Coding | Startup School",
+     "channel": "Y Combinator",
+     "len": "16:40",
+     "url": "https://www.youtube.com/watch?v=BJjsfNO5JTo"
+    },
+    {
+     "id": "yggTd1hRP6I",
+     "role": "deep",
+     "title": "MIT Bootcamps: How to test and prototype your product idea",
+     "channel": "MIT Bootcamps",
+     "len": "1:02:38",
+     "url": "https://www.youtube.com/watch?v=yggTd1hRP6I"
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "title": "Launch & iterate",
+   "type": "Concept + Practical",
+   "co": "CO4",
+   "bloom": "L6",
+   "goals": [
+    "Plan a launch to real users",
+    "Collect feedback and usage data",
+    "Iterate quickly"
+   ],
+   "teach": [
+    "Launch early and again and again (Kat Mañalac, YC)",
+    "Launch channels: communities, personal networks, social media, local partners",
+    "Feedback loops: in-product, calls, WhatsApp groups",
+    "Prioritising changes: impact × effort"
+   ],
+   "hook": "Ask: 'What's the worst that happens if you launch tomorrow?'",
+   "lab": "Launch plan + first launch",
+   "steps": [
+    "Write the launch message (problem, offer, call to action) for 3 channels",
+    "Launch the MVP to at least 20 target users during or right after the session",
+    "Set up the feedback form and WhatsApp/Telegram support group",
+    "Plan the first iteration from the early feedback"
+   ],
+   "output": "Launch messages, launch tracker and first-iteration backlog",
+   "tools": "Launch tracker sheet, feedback form",
+   "exit": "How many target users used your MVP today?",
+   "tips": "Celebrate the launch in class (a ring-the-bell moment), even if it's small.",
+   "india": "College communities, local trader associations and Gujarati / Hindi WhatsApp groups are effective launch channels.",
+   "read": [
+    {
+     "key": "pg_ds",
+     "title": "Do Things that Don't Scale",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/ds.html"
+    }
+   ],
+   "asg": [
+    "A7",
+    "Build MVP v1 & launch to 20 users",
+    "Launch the MVP to 20+ target users. Submit the link, usage data, 10 pieces of feedback, the changes made and a 2-minute demo video.",
+    "Link + 2-page report + video",
+    "Session 24"
+   ],
+   "flow": [
+    [
+     "0–10",
+     "Hook: Ask: 'What's the worst that happens if you launch tomorrow?'"
+    ],
+    [
+     "10–40",
+     "Teach: Launch early and again and again; Launch channels; Feedback loops; Prioritising changes"
+    ],
+    [
+     "40–90",
+     "Practical: Launch plan + first launch"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U3",
+   "week": 7,
+   "videos": [
+    {
+     "id": "u36A-YTxiOw",
+     "role": "pre",
+     "title": "The Best Way To Launch Your Startup | Startup School",
+     "channel": "Y Combinator",
+     "len": "21:08",
+     "url": "https://www.youtube.com/watch?v=u36A-YTxiOw"
+    },
+    {
+     "id": "3xU050kMbHM",
+     "role": "deep",
+     "title": "Kat Mañalac - How to Launch (Again and Again)",
+     "channel": "Y Combinator",
+     "len": "19:50",
+     "url": "https://www.youtube.com/watch?v=3xU050kMbHM"
+    },
+    {
+     "id": "v12aSIZIXUs",
+     "role": "deep",
+     "title": "This Is How You Should Actually Make Launch Videos",
+     "channel": "Y Combinator",
+     "len": "47:09",
+     "url": "https://www.youtube.com/watch?v=v12aSIZIXUs"
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "title": "Product–market fit",
+   "type": "Concept + Practical",
+   "co": "CO4",
+   "bloom": "L5",
+   "goals": [
+    "Explain product–market fit and its signals",
+    "Measure PMF with the Sean Ellis 40% test and retention",
+    "Identify the next step towards PMF"
+   ],
+   "teach": [
+    "PMF: being in a good market with a product that satisfies it (Andreessen)",
+    "Signals: retention curves that flatten, organic growth, customers pulling the product",
+    "Sean Ellis test: '% very disappointed if they could no longer use it' ≥ 40%",
+    "Finding PMF is iterative (David Rusenko, YC)"
+   ],
+   "hook": "Play Elad Gil's 1-minute clip on knowing when you have PMF.",
+   "lab": "PMF survey & retention lab",
+   "steps": [
+    "Set up the PMF survey (Sean Ellis question + why + who benefits most)",
+    "Send it to every MVP user",
+    "Build a simple weekly cohort retention table in Sheets",
+    "Identify the 'very disappointed' segment and what it values"
+   ],
+   "output": "PMF survey live + retention table + a 'high-expectation customer' description",
+   "tools": "PMF survey template, Sheets cohort template",
+   "exit": "Which segment loves your product most?",
+   "tips": "With small numbers the 40% test is only indicative; teach students to say so.",
+   "india": "Repeat usage and word of mouth within communities are strong PMF signals in Indian markets.",
+   "read": [
+    {
+     "key": "pmf",
+     "title": "Product/Market Fit survey (40% test)",
+     "by": "Sean Ellis & GoPractice",
+     "url": "https://pmfsurvey.com/"
+    },
+    {
+     "key": "pg_growth",
+     "title": "Startup = Growth",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/growth.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Play Elad Gil's 1-minute clip on knowing when you have PMF."
+    ],
+    [
+     "10–40",
+     "Teach: PMF; Signals; Sean Ellis test; Finding PMF is iterative"
+    ],
+    [
+     "40–90",
+     "Practical: PMF survey & retention lab"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U3",
+   "week": 8,
+   "videos": [
+    {
+     "id": "0LNQxT9LvM0",
+     "role": "pre",
+     "title": "David Rusenko - How To Find Product Market Fit",
+     "channel": "Y Combinator",
+     "len": "58:37",
+     "url": "https://www.youtube.com/watch?v=0LNQxT9LvM0"
+    },
+    {
+     "id": "_6pl5GG8RQ4",
+     "role": "deep",
+     "title": "How to Find Product Market Fit - Stanford CS183F: Startup School",
+     "channel": "Stanford Online",
+     "len": "48:11",
+     "url": "https://www.youtube.com/watch?v=_6pl5GG8RQ4"
+    },
+    {
+     "id": "l-vfn97QTr0",
+     "role": "deep",
+     "title": "Peter Reinhardt on Finding Product Market Fit at Segment",
+     "channel": "Y Combinator",
+     "len": "48:48",
+     "url": "https://www.youtube.com/watch?v=l-vfn97QTr0"
+    },
+    {
+     "id": "19qrLchbQEc",
+     "role": "deep",
+     "title": "How to find product-market fit (but, actually) | Rob Snyder (Author, The Power of Pull)",
+     "channel": "Lenny's Podcast",
+     "len": "1:25:48",
+     "url": "https://www.youtube.com/watch?v=19qrLchbQEc"
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "title": "Metrics, KPIs & the north-star metric",
+   "type": "Concept + Practical",
+   "co": "CO4",
+   "bloom": "L4",
+   "goals": [
+    "Choose one primary metric and supporting KPIs",
+    "Avoid vanity metrics",
+    "Set weekly growth goals"
+   ],
+   "teach": [
+    "Setting KPIs and goals (Adora Cheung, YC): one primary metric, weekly growth targets",
+    "Consumer vs B2B metrics (YC Startup School)",
+    "Pirate metrics AARRR: acquisition, activation, retention, referral, revenue",
+    "Vanity vs actionable metrics; building a simple dashboard"
+   ],
+   "hook": "Play Michael Seibel's 4-minute 'How to set your KPI?'.",
+   "lab": "Metrics dashboard",
+   "steps": [
+    "Choose the primary metric and explain why it reflects customer value",
+    "Define 4 supporting AARRR metrics",
+    "Build a weekly dashboard in Sheets with a baseline and target (e.g. +7% a week)",
+    "Review the last 7 days of data"
+   ],
+   "output": "KPI definitions + weekly dashboard",
+   "tools": "Sheets dashboard template",
+   "exit": "What is your primary metric, and what's this week's target?",
+   "tips": "Make teams report the primary metric at the start of every remaining session: a 30-second 'metric stand-up'.",
+   "india": "For early Indian B2B ventures, signed pilots and paid trials can be the primary metric.",
+   "read": [
+    {
+     "key": "a16z",
+     "title": "16 Startup Metrics",
+     "by": "Andreessen Horowitz",
+     "url": "https://a16z.com/16-startup-metrics/"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Play Michael Seibel's 4-minute 'How to set your KPI?'."
+    ],
+    [
+     "10–40",
+     "Teach: Setting KPIs and goals; Consumer vs B2B metrics; Pirate metrics AARRR; Vanity vs actionable metrics; building a simple dashboard"
+    ],
+    [
+     "40–90",
+     "Practical: Metrics dashboard"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U3",
+   "week": 8,
+   "videos": [
+    {
+     "id": "lL6GdUHIBsM",
+     "role": "pre",
+     "title": "Adora Cheung - How to Set KPIs and Goals",
+     "channel": "Y Combinator",
+     "len": "23:31",
+     "url": "https://www.youtube.com/watch?v=lL6GdUHIBsM"
+    },
+    {
+     "id": "kJIBAp48Pv8",
+     "role": "cls",
+     "title": "Michael Seibel - How to set your KPI?",
+     "channel": "Y Combinator",
+     "len": "3:54",
+     "url": "https://www.youtube.com/watch?v=kJIBAp48Pv8"
+    },
+    {
+     "id": "fdD4y4Civp4",
+     "role": "deep",
+     "title": "Consumer Startup Metrics | Startup School",
+     "channel": "Y Combinator",
+     "len": "22:26",
+     "url": "https://www.youtube.com/watch?v=fdD4y4Civp4"
+    },
+    {
+     "id": "_mKeVGSqQac",
+     "role": "deep",
+     "title": "B2B Startup Metrics | Startup School",
+     "channel": "Y Combinator",
+     "len": "23:47",
+     "url": "https://www.youtube.com/watch?v=_mKeVGSqQac"
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "title": "Getting the first customers: do things that don't scale",
+   "type": "Concept + Practical",
+   "co": "CO4",
+   "bloom": "L6",
+   "goals": [
+    "Recruit users manually and personally",
+    "Run founder-led outreach",
+    "Turn early users into champions"
+   ],
+   "teach": [
+    "Do things that don't scale: recruit users by hand, delight them, learn (Paul Graham)",
+    "How YC founders got their first customers",
+    "Outreach: warm intros, cold messages, communities, events",
+    "The 'first 10 customers' playbook"
+   ],
+   "hook": "Play '50 Founders Share How They Got Their First Customers' (4 min).",
+   "lab": "Outreach sprint",
+   "steps": [
+    "Each team lists 50 target customers by name (from interviews, networks, directories)",
+    "Write 3 personalised outreach messages (WhatsApp, email, LinkedIn)",
+    "Send 20+ messages during the session",
+    "Log responses and book calls / demos"
+   ],
+   "output": "Outreach tracker with 20+ contacts reached and responses",
+   "tools": "Outreach tracker sheet, message templates",
+   "exit": "How many demos / calls did you book today?",
+   "tips": "Make outreach happen in class; students delay this when it is homework.",
+   "india": "In-person visits are often more effective than cold email in tier-2/3 markets.",
+   "read": [
+    {
+     "key": "pg_ds",
+     "title": "Do Things that Don't Scale",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/ds.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Play '50 Founders Share How They Got Their First Customers' (4 min)."
+    ],
+    [
+     "10–40",
+     "Teach: Do things that don't scale; How YC founders got their first customers; Outreach; The 'first 10 customers' playbook"
+    ],
+    [
+     "40–90",
+     "Practical: Outreach sprint"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U3",
+   "week": 8,
+   "videos": [
+    {
+     "id": "hyYCn_kAngI",
+     "role": "pre",
+     "title": "How to Get Your First Customers | Startup School",
+     "channel": "Y Combinator",
+     "len": "22:54",
+     "url": "https://www.youtube.com/watch?v=hyYCn_kAngI"
+    },
+    {
+     "id": "5-TgqZ8nado",
+     "role": "cls",
+     "title": "Paul Graham: What does it mean to do things that don't scale?",
+     "channel": "Y Combinator",
+     "len": "1:23",
+     "url": "https://www.youtube.com/watch?v=5-TgqZ8nado"
+    },
+    {
+     "id": "NZp5j5hvn9I",
+     "role": "cls",
+     "title": "50 Founders Share How They Got Their First Customers",
+     "channel": "Y Combinator",
+     "len": "4:00",
+     "url": "https://www.youtube.com/watch?v=NZp5j5hvn9I"
+    },
+    {
+     "id": "IjPDIjge81o",
+     "role": "deep",
+     "title": "Startup Experts Discuss Doing Things That Don't Scale",
+     "channel": "Y Combinator",
+     "len": "25:42",
+     "url": "https://www.youtube.com/watch?v=IjPDIjge81o"
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "title": "Go-to-market & marketing channels",
+   "type": "Concept + Practical",
+   "co": "CO4",
+   "bloom": "L4",
+   "goals": [
+    "Design a go-to-market plan for the beachhead",
+    "Test traction channels cheaply",
+    "Understand growth loops"
+   ],
+   "teach": [
+    "Go-to-market: segment, message, channel, pricing, sales motion",
+    "Traction channels (Bullseye framework): content, SEO, social, community, partnerships, events, offline, referrals",
+    "Growth for startups: retention before acquisition (Gustaf Alströmer, YC)",
+    "Modern entrepreneurial marketing (Kauffman Founders School)"
+   ],
+   "hook": "Show the Bullseye framework; ask each team to guess its best channel before any testing.",
+   "lab": "Channel test plan",
+   "steps": [
+    "Brainstorm 10 channels; shortlist 3 using the Bullseye method",
+    "Design a ₹0–500 test for each channel with a target metric",
+    "Create the content for one test (post, poster, partnership pitch)",
+    "Launch at least one test before the next session"
+   ],
+   "output": "GTM one-pager + 3 channel tests with metrics",
+   "tools": "GTM template, social media, Canva for slides",
+   "exit": "Which channel do you expect to work best, and how will you know?",
+   "tips": "Keep budgets tiny. Measure cost per sign-up even if the cost is only time.",
+   "india": "Vernacular content and regional influencers / communities can beat national channels for local ventures.",
+   "read": [
+    {
+     "key": "pg_growth",
+     "title": "Startup = Growth",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/growth.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Show the Bullseye framework; ask each team to guess its best channel before any testing."
+    ],
+    [
+     "10–40",
+     "Teach: Go-to-market; Traction channels; Growth for startups; Modern entrepreneurial marketing"
+    ],
+    [
+     "40–90",
+     "Practical: Channel test plan"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U3",
+   "week": 9,
+   "videos": [
+    {
+     "id": "6lY9CYIY4pQ",
+     "role": "pre",
+     "title": "Gustaf Alströmer - Growth for Startups",
+     "channel": "Y Combinator",
+     "len": "38:51",
+     "url": "https://www.youtube.com/watch?v=6lY9CYIY4pQ"
+    },
+    {
+     "id": "yeIM5IxvY-o",
+     "role": "cls",
+     "title": "Entrepreneurial Marketing: Modern Marketing Strategy",
+     "channel": "Kauffman FoundersSchool",
+     "len": "6:01",
+     "url": "https://www.youtube.com/watch?v=yeIM5IxvY-o"
+    },
+    {
+     "id": "_FBivfgOvuE",
+     "role": "deep",
+     "title": "How to Get Your First 10 Customers",
+     "channel": "Y Combinator",
+     "len": "13:47",
+     "url": "https://www.youtube.com/watch?v=_FBivfgOvuE"
+    },
+    {
+     "id": "rqi-n0hA4uo",
+     "role": "deep",
+     "title": "Harvard i-lab | Startup Secrets: Go to Market Strategies",
+     "channel": "Harvard Innovation Labs",
+     "len": "2:09:31",
+     "url": "https://www.youtube.com/watch?v=rqi-n0hA4uo"
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "title": "Sales for founders",
+   "type": "Concept + Practical",
+   "co": "CO4",
+   "bloom": "L6",
+   "goals": [
+    "Run a founder-led sales process",
+    "Handle objections",
+    "Understand B2B vs B2C sales motions"
+   ],
+   "teach": [
+    "Sales playbook for founders (YC): prospect, qualify, demo, close, onboard",
+    "B2B: decision makers, pilots, procurement; enterprise sales basics",
+    "Writing cold emails that get replies",
+    "Handling objections: price, trust, timing, 'we already have a solution'"
+   ],
+   "hook": "Role-play: a faculty member acts as a tough customer; a volunteer tries to sell them the team's product.",
+   "lab": "Sales role-play & pipeline",
+   "steps": [
+    "Write a sales script: opener, discovery questions, demo, ask",
+    "Role-play in triads (seller, buyer, observer): 3 rounds with objections",
+    "Build a sales pipeline in Sheets (lead → contacted → demo → pilot → paid)",
+    "Plan 10 real sales conversations for the week"
+   ],
+   "output": "Sales script, objection-handling sheet, pipeline tracker",
+   "tools": "Pipeline template, role-play cards",
+   "exit": "What was the hardest objection, and how will you answer it next time?",
+   "tips": "Insist on an 'ask' at the end of every demo: pilot, payment, referral or next meeting.",
+   "india": "Relationship-led selling and trust (references, local presence) matter greatly for Indian SMEs.",
+   "read": [
+    {
+     "key": "yclib",
+     "title": "YC Startup Library",
+     "by": "Y Combinator",
+     "url": "https://www.ycombinator.com/library"
+    }
+   ],
+   "asg": [
+    "A8",
+    "Go-to-market & sales plan",
+    "Submit the GTM plan, channel-test results and pipeline with 20+ outreach contacts and at least 5 sales conversations (outcomes logged).",
+    "GTM 2-pager + pipeline sheet",
+    "Session 28"
+   ],
+   "flow": [
+    [
+     "0–10",
+     "Hook: Role-play: a faculty member acts as a tough customer; a volunteer tries to sell them the team's product."
+    ],
+    [
+     "10–40",
+     "Teach: Sales playbook for founders; B2B; Writing cold emails that get replies; Handling objections"
+    ],
+    [
+     "40–90",
+     "Practical: Sales role-play & pipeline"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U3",
+   "week": 9,
+   "videos": [
+    {
+     "id": "DH7REvnQ1y4",
+     "role": "pre",
+     "title": "The Sales Playbook For Founders | Startup School",
+     "channel": "Y Combinator",
+     "len": "18:49",
+     "url": "https://www.youtube.com/watch?v=DH7REvnQ1y4"
+    },
+    {
+     "id": "o1HFZ8P4rA8",
+     "role": "cls",
+     "title": "Which Sales Strategy Is Best For Your Startup?",
+     "channel": "Y Combinator",
+     "len": "6:14",
+     "url": "https://www.youtube.com/watch?v=o1HFZ8P4rA8"
+    },
+    {
+     "id": "xZi4kTJG-LE",
+     "role": "deep",
+     "title": "How to Sell by Tyler Bosmeny",
+     "channel": "Y Combinator",
+     "len": "52:33",
+     "url": "https://www.youtube.com/watch?v=xZi4kTJG-LE"
+    },
+    {
+     "id": "7Kh_fpxP1yY",
+     "role": "deep",
+     "title": "How To Convert Customers With Cold Emails | Startup School",
+     "channel": "Y Combinator",
+     "len": "32:46",
+     "url": "https://www.youtube.com/watch?v=7Kh_fpxP1yY"
+    }
+   ]
+  },
+  {
+   "no": 27,
+   "title": "MVP Demo Day (Unit 3 review)",
+   "type": "Review",
+   "co": "CO4",
+   "bloom": "L6",
+   "goals": [
+    "Demonstrate a working MVP with real usage data",
+    "Explain the learning and the next iteration",
+    "Receive expert feedback"
+   ],
+   "teach": [
+    "What a good product demo looks like: show, don't tell",
+    "Presenting metrics honestly: denominators, time frames",
+    "Examples: DoorDash's YC Demo Day and application videos"
+   ],
+   "hook": "Play DoorDash's YC Demo Day pitch (3 min) as a model of brevity.",
+   "lab": "MVP demos",
+   "steps": [
+    "Each team: 4-minute live demo + 2 minutes of metrics + 4 minutes of Q&A",
+    "Peers score the 'would I use / pay for this?' card",
+    "Faculty grade with the MVP Demo rubric",
+    "Teams write the next-iteration plan"
+   ],
+   "output": "MVP Demo (graded, 10 marks) + peer scorecards + iteration plan",
+   "tools": "Projector, MVP Demo rubric, scorecards",
+   "exit": "What did the audience find most valuable in your demo?",
+   "tips": "Run Quiz 3 (Unit 3) at the end. Live demos can fail; ask teams to keep a 60-second backup screen recording.",
+   "india": "Invite SKIPS alumni founders or an i-Hub / incubator representative as guest reviewers.",
+   "read": [
+    {
+     "key": "ss",
+     "title": "YC Startup School (free online course)",
+     "by": "Y Combinator",
+     "url": "https://www.startupschool.org/"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–5",
+     "Set-up and order"
+    ],
+    [
+     "5–85",
+     "Team demos (10 min each incl. Q&A)"
+    ],
+    [
+     "85–95",
+     "Quiz 3 (Unit 3)"
+    ],
+    [
+     "95–100",
+     "Next-iteration brief"
+    ]
+   ],
+   "unit": "U3",
+   "week": 9,
+   "videos": [
+    {
+     "id": "YNAOXokK--o",
+     "role": "cls",
+     "title": "DoorDash at YC Summer 2013 Demo Day",
+     "channel": "Y Combinator",
+     "len": "2:41",
+     "url": "https://www.youtube.com/watch?v=YNAOXokK--o"
+    },
+    {
+     "id": "7u0cKqRPYhY",
+     "role": "pre",
+     "title": "Demo day pitch: make your 5 minutes memorable",
+     "channel": "Google for Developers",
+     "len": "8:45",
+     "url": "https://www.youtube.com/watch?v=7u0cKqRPYhY"
+    },
+    {
+     "id": "Rzlr2tNSl0U",
+     "role": "cls",
+     "title": "DoorDash's Application Video for YC S13",
+     "channel": "Y Combinator",
+     "len": "1:30",
+     "url": "https://www.youtube.com/watch?v=Rzlr2tNSl0U"
+    }
+   ]
+  },
+  {
+   "no": 28,
+   "title": "Revenue models & pricing",
+   "type": "Concept + Practical",
+   "co": "CO5",
+   "bloom": "L5",
+   "goals": [
+    "Choose a revenue model that fits the customer",
+    "Set prices based on value, not cost",
+    "Test willingness to pay"
+   ],
+   "teach": [
+    "Startup business models and pricing (YC Startup School)",
+    "Revenue models: transaction, subscription, freemium, commission, licensing, advertising",
+    "Pricing approaches: cost-plus, competitor, value-based; B2B pricing (YC)",
+    "Willingness-to-pay tests: Van Westendorp questions, price-point A/B tests, pre-orders"
+   ],
+   "hook": "Ask: 'Would you pay ₹99, ₹499 or ₹1,999 for this?' Show how anchoring changes the answers.",
+   "lab": "Pricing lab",
+   "steps": [
+    "List 3 possible revenue models and evaluate their fit",
+    "Estimate the customer value (time and money saved)",
+    "Design 3 price tiers or packages",
+    "Run a quick willingness-to-pay survey / A/B test with current users"
+   ],
+   "output": "Revenue model choice + pricing tiers + WTP evidence",
+   "tools": "Pricing worksheet, survey tool",
+   "exit": "What price will you test first, and why?",
+   "tips": "Students tend to under-price. Push them to test a higher price first.",
+   "india": "Price sensitivity is high in India; consider tiered or pay-per-use models, and UPI autopay for subscriptions.",
+   "read": [
+    {
+     "key": "yclib",
+     "title": "YC Startup Library",
+     "by": "Y Combinator",
+     "url": "https://www.ycombinator.com/library"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Ask: 'Would you pay ₹99, ₹499 or ₹1,999 for this?' Show how anchoring changes the answers."
+    ],
+    [
+     "10–40",
+     "Teach: Startup business models and pricing; Revenue models; Pricing approaches; Willingness-to-pay tests"
+    ],
+    [
+     "40–90",
+     "Practical: Pricing lab"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U4",
+   "week": 10,
+   "videos": [
+    {
+     "id": "oWZbWzAyHAE",
+     "role": "pre",
+     "title": "Startup Business Models and Pricing | Startup School",
+     "channel": "Y Combinator",
+     "len": "32:44",
+     "url": "https://www.youtube.com/watch?v=oWZbWzAyHAE"
+    },
+    {
+     "id": "U7BB1qNytcs",
+     "role": "cls",
+     "title": "How to Price Your Products (Pricing Strategy Guide)",
+     "channel": "Ash Maurya",
+     "len": "7:32",
+     "url": "https://www.youtube.com/watch?v=U7BB1qNytcs"
+    },
+    {
+     "id": "jwXlo9gy_k4",
+     "role": "deep",
+     "title": "Kevin Hale - Startup Pricing 101",
+     "channel": "Y Combinator",
+     "len": "19:33",
+     "url": "https://www.youtube.com/watch?v=jwXlo9gy_k4"
+    },
+    {
+     "id": "4hjiRmgmHiU",
+     "role": "deep",
+     "title": "How To Price For B2B | Startup School",
+     "channel": "Y Combinator",
+     "len": "17:46",
+     "url": "https://www.youtube.com/watch?v=4hjiRmgmHiU"
+    }
+   ]
+  },
+  {
+   "no": 29,
+   "title": "Unit economics: CAC, LTV & contribution margin",
+   "type": "Concept + Practical",
+   "co": "CO5",
+   "bloom": "L3",
+   "goals": [
+    "Calculate CAC, LTV, contribution margin and payback",
+    "Judge whether a model can be profitable at scale",
+    "Find the levers that improve the unit economics"
+   ],
+   "teach": [
+    "The economic model of a startup (Kauffman Founders School)",
+    "CAC = sales & marketing spend ÷ new customers; LTV = margin per period × expected lifetime",
+    "LTV:CAC ratio, payback period, contribution margin per order",
+    "Spending money wisely (YC)"
+   ],
+   "hook": "Show the unit economics of a food delivery order and ask: 'Who pays for the discount?'",
+   "lab": "Unit economics calculator",
+   "steps": [
+    "Build a unit economics sheet for one customer / order",
+    "Enter real data from the experiments (CAC from the channel tests, price from the pricing lab)",
+    "Run sensitivity: what if CAC doubles or churn halves?",
+    "Identify 2 levers to improve the model"
+   ],
+   "output": "Unit economics sheet with sensitivity analysis",
+   "tools": "Excel / Sheets unit-economics template",
+   "exit": "Is your LTV:CAC above 3? If not, what would change it?",
+   "tips": "Use formulas, not typed numbers. Check each team's sheet for circular logic.",
+   "india": "High-discount growth models have hurt several Indian startups; discuss sustainable growth.",
+   "read": [
+    {
+     "key": "pg_aord",
+     "title": "Default Alive or Default Dead?",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/aord.html"
+    },
+    {
+     "key": "a16z",
+     "title": "16 Startup Metrics",
+     "by": "Andreessen Horowitz",
+     "url": "https://a16z.com/16-startup-metrics/"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Show the unit economics of a food delivery order and ask: 'Who pays for the discount?'"
+    ],
+    [
+     "10–40",
+     "Teach: The economic model of a startup; CAC = sales & marketing spend ÷ new customers; LTV = margin per period × expected lifetime; LTV; Spending money wisely"
+    ],
+    [
+     "40–90",
+     "Practical: Unit economics calculator"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U4",
+   "week": 10,
+   "videos": [
+    {
+     "id": "k_vSRrCVvSI",
+     "role": "pre",
+     "title": "Scaling Your Company: Understanding Your Economic Model",
+     "channel": "Kauffman FoundersSchool",
+     "len": "5:11",
+     "url": "https://www.youtube.com/watch?v=k_vSRrCVvSI"
+    },
+    {
+     "id": "c5kY7xuxxPE",
+     "role": "cls",
+     "title": "Web Customer Acquisition Cost - How to Build a Startup",
+     "channel": "Udacity",
+     "len": "2:16",
+     "url": "https://www.youtube.com/watch?v=c5kY7xuxxPE"
+    },
+    {
+     "id": "V5QNp57xaeI",
+     "role": "deep",
+     "title": "The Art of Startup Finance: Business Processes - Your Business Model Formula",
+     "channel": "Kauffman FoundersSchool",
+     "len": "5:25",
+     "url": "https://www.youtube.com/watch?v=V5QNp57xaeI"
+    },
+    {
+     "id": "IRROi-Q1V44",
+     "role": "deep",
+     "title": "The Right (And Wrong) Way To Spend Money At Your Startup",
+     "channel": "Y Combinator",
+     "len": "29:07",
+     "url": "https://www.youtube.com/watch?v=IRROi-Q1V44"
+    }
+   ]
+  },
+  {
+   "no": 30,
+   "title": "Financial projections: the 3-year model",
+   "type": "Lab",
+   "co": "CO5",
+   "bloom": "L3",
+   "goals": [
+    "Build a 3-year revenue, cost and cash-flow projection",
+    "State the assumptions clearly",
+    "Calculate runway and break-even"
+   ],
+   "teach": [
+    "Managing startup finances (Kirsty Nathoo, YC): burn, runway, default alive",
+    "Operating budget and long-term forecasts (Kauffman)",
+    "Driver-based models: customers × conversion × price",
+    "Start-up costs, fixed vs variable costs, break-even, cash vs profit"
+   ],
+   "hook": "Ask: 'If you raised ₹10 lakh today, how many months would it last?'",
+   "lab": "3-year financial model",
+   "steps": [
+    "Set up the assumptions tab (drivers with sources)",
+    "Build monthly Year 1 and yearly Years 2–3 revenue and costs",
+    "Add cash flow, burn rate, runway and break-even",
+    "Create 3 scenarios (base, best, worst) and a summary chart"
+   ],
+   "output": "3-year financial model (Excel) with assumptions and scenarios",
+   "tools": "Excel model template (linked to workbook 10 of this project)",
+   "exit": "In which month do you break even in the base case?",
+   "tips": "Keep it simple and driver-based; a clear 3-tab model beats a complex one nobody understands.",
+   "india": "Include GST, payment gateway fees and statutory costs where they apply; label them as assumptions.",
+   "read": [
+    {
+     "key": "pg_aord",
+     "title": "Default Alive or Default Dead?",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/aord.html"
+    },
+    {
+     "key": "pg_funding",
+     "title": "How to Fund a Startup",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/startupfunding.html"
+    }
+   ],
+   "asg": [
+    "A9",
+    "3-year financial model",
+    "Submit the driver-based model with assumptions (with sources), 3 scenarios, runway, break-even and a 1-page commentary.",
+    "Excel + 1-page PDF",
+    "Session 33"
+   ],
+   "flow": [
+    [
+     "0–10",
+     "Brief: model structure"
+    ],
+    [
+     "10–30",
+     "Demo: building drivers and the revenue build-up"
+    ],
+    [
+     "30–90",
+     "Teams build their model"
+    ],
+    [
+     "90–100",
+     "Peer review: swap models and test one assumption"
+    ]
+   ],
+   "unit": "U4",
+   "week": 10,
+   "videos": [
+    {
+     "id": "LBC16jhiwak",
+     "role": "pre",
+     "title": "Kirsty Nathoo - Managing Startup Finances",
+     "channel": "Y Combinator",
+     "len": "29:00",
+     "url": "https://www.youtube.com/watch?v=LBC16jhiwak"
+    },
+    {
+     "id": "oEe4OWqy1n8",
+     "role": "cls",
+     "title": "The Art of Startup Finance: Financial Budgeting - Your Operating Budget",
+     "channel": "Kauffman FoundersSchool",
+     "len": "5:55",
+     "url": "https://www.youtube.com/watch?v=oEe4OWqy1n8"
+    },
+    {
+     "id": "npGXPUCOx3M",
+     "role": "deep",
+     "title": "The Art of Startup Finance: Financial Budgeting - Your Long-Term Forecast",
+     "channel": "Kauffman FoundersSchool",
+     "len": "5:15",
+     "url": "https://www.youtube.com/watch?v=npGXPUCOx3M"
+    },
+    {
+     "id": "Gi8qSL6I9cE",
+     "role": "deep",
+     "title": "Harvard i-lab | How Are You Going to Make Money?",
+     "channel": "Harvard Innovation Labs",
+     "len": "1:17:01",
+     "url": "https://www.youtube.com/watch?v=Gi8qSL6I9cE"
+    }
+   ]
+  },
+  {
+   "no": 31,
+   "title": "Funding landscape: bootstrapping, grants, angels, VCs",
+   "type": "Concept + Practical",
+   "co": "CO5",
+   "bloom": "L4",
+   "goals": [
+    "Compare the funding options for each stage",
+    "Understand Indian grants and seed schemes",
+    "Choose a funding strategy for the venture"
+   ],
+   "teach": [
+    "Bootstrap or raise venture capital? (YC)",
+    "Stages: friends & family, grants (SSIP, SISFS via incubators), angels, accelerators, seed VCs, Series A",
+    "How startup fundraising works (YC Startup School)",
+    "Non-dilutive funding: grants, competitions, revenue-based financing"
+   ],
+   "hook": "Ask: 'Does every startup need VC money?' Vote, then reveal examples of bootstrapped successes.",
+   "lab": "Funding route map",
+   "steps": [
+    "List the funding needs for the next 12 months (from the model)",
+    "Research 5 matching sources (with eligibility and links)",
+    "Compare dilution, control, speed and fit",
+    "Choose the primary and backup route; draft a funding timeline"
+   ],
+   "output": "Funding route map with 5 sources and the chosen strategy",
+   "tools": "The research dashboard's programme data, official scheme pages",
+   "exit": "Which funding source will you approach first, and when?",
+   "tips": "Use the project's database of 61 programmes (website, what they give, eligibility) for this lab.",
+   "india": "SSIP 2.0 support for student projects and SISFS (via incubators) are realistic first steps for student teams.",
+   "read": [
+    {
+     "key": "pg_funding",
+     "title": "How to Fund a Startup",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/startupfunding.html"
+    },
+    {
+     "key": "sisfs",
+     "title": "Startup India Seed Fund Scheme",
+     "by": "Startup India",
+     "url": "https://seedfund.startupindia.gov.in/"
+    },
+    {
+     "key": "ssip",
+     "title": "Student Startup & Innovation Policy (SSIP 2.0)",
+     "by": "Government of Gujarat",
+     "url": "https://ssipgujarat.in/index"
+    },
+    {
+     "key": "yclib",
+     "title": "YC Startup Library",
+     "by": "Y Combinator",
+     "url": "https://www.ycombinator.com/library"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Ask: 'Does every startup need VC money?' Vote, then reveal examples of bootstrapped successes."
+    ],
+    [
+     "10–40",
+     "Teach: Bootstrap or raise venture capital?; Stages; How startup fundraising works; Non-dilutive funding"
+    ],
+    [
+     "40–90",
+     "Practical: Funding route map"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U4",
+   "week": 11,
+   "videos": [
+    {
+     "id": "D81y-kh11oI",
+     "role": "pre",
+     "title": "Should Your Startup Bootstrap or Raise Venture Capital?",
+     "channel": "Y Combinator",
+     "len": "14:05",
+     "url": "https://www.youtube.com/watch?v=D81y-kh11oI"
+    },
+    {
+     "id": "zBUhQPPS9AY",
+     "role": "deep",
+     "title": "How Startup Fundraising Works | Startup School",
+     "channel": "Y Combinator",
+     "len": "28:12",
+     "url": "https://www.youtube.com/watch?v=zBUhQPPS9AY"
+    },
+    {
+     "id": "GjmWcDDm1bc",
+     "role": "cls",
+     "title": "Startup India Seed Fund Scheme (SISFS)| Start-Up | Sarthak Ahuja",
+     "channel": "Sarthak Ahuja",
+     "len": "5:43",
+     "url": "https://www.youtube.com/watch?v=GjmWcDDm1bc"
+    },
+    {
+     "id": "6w6ndoe3UH4",
+     "role": "deep",
+     "title": "Startup India Seed Fund Scheme I JustStart",
+     "channel": "JustStart",
+     "len": "8:39",
+     "url": "https://www.youtube.com/watch?v=6w6ndoe3UH4"
+    }
+   ]
+  },
+  {
+   "no": 32,
+   "title": "How investors think: valuation, SAFEs & term sheets",
+   "type": "Concept + Practical",
+   "co": "CO5",
+   "bloom": "L4",
+   "goals": [
+    "Explain valuation, dilution and cap tables",
+    "Understand SAFEs and priced rounds",
+    "Read the key terms in a term sheet"
+   ],
+   "teach": [
+    "How VCs decide: team, market, product, traction (Stanford GSB research)",
+    "SAFEs and priced equity rounds (Kirsty Nathoo, YC); valuation caps",
+    "Pre-money vs post-money valuation, dilution, option pool",
+    "Key term-sheet terms: liquidation preference, pro-rata, board seats, vesting",
+    "Indian context: instruments such as CCPS and convertible notes (seek legal advice)"
+   ],
+   "hook": "Show a simple cap table and ask: 'After two rounds, what % do the founders own?'",
+   "lab": "Cap table simulation",
+   "steps": [
+    "Build a cap table for the founders (with vesting)",
+    "Simulate a SAFE with a valuation cap, then a priced seed round",
+    "Calculate dilution after each round",
+    "Negotiation role-play: founders vs investor on 3 term-sheet clauses"
+   ],
+   "output": "Cap table model + negotiation notes",
+   "tools": "Cap-table template (Sheets), sample term sheet",
+   "exit": "How much of the company do the founders own after the seed round in your model?",
+   "tips": "Stress that this is educational; real deals in India need a lawyer and a CA.",
+   "india": "Indian startups commonly use CCPS / CCDs rather than US SAFEs. Keep the concepts and adapt the instrument.",
+   "read": [
+    {
+     "key": "safe",
+     "title": "The SAFE: standard seed documents",
+     "by": "Y Combinator",
+     "url": "https://www.ycombinator.com/documents"
+    },
+    {
+     "key": "pg_equity",
+     "title": "The Equity Equation",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/equity.html"
+    },
+    {
+     "key": "pg_convince",
+     "title": "How to Convince Investors",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/convince.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Show a simple cap table and ask: 'After two rounds, what % do the founders own?'"
+    ],
+    [
+     "10–40",
+     "Teach: How VCs decide; SAFEs and priced equity rounds; Pre-money vs post-money valuation, dilution, option pool; Key term-sheet terms"
+    ],
+    [
+     "40–90",
+     "Practical: Cap table simulation"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U4",
+   "week": 11,
+   "videos": [
+    {
+     "id": "Dk6JNTDec9I",
+     "role": "deep",
+     "title": "Understanding SAFEs and Priced Equity Rounds by Kirsty Nathoo",
+     "channel": "Y Combinator",
+     "len": "45:03",
+     "url": "https://www.youtube.com/watch?v=Dk6JNTDec9I"
+    },
+    {
+     "id": "wH3TKpALlw4",
+     "role": "pre",
+     "title": "Starting A Company? The Key Terms You Should Know | Startup School",
+     "channel": "Y Combinator",
+     "len": "17:55",
+     "url": "https://www.youtube.com/watch?v=wH3TKpALlw4"
+    },
+    {
+     "id": "fcrsoartpFU",
+     "role": "cls",
+     "title": "Startup financing 101: What's a valuation cap? SAFEs and convertible notes explained",
+     "channel": "Carta",
+     "len": "5:48",
+     "url": "https://www.youtube.com/watch?v=fcrsoartpFU"
+    },
+    {
+     "id": "I6iQU4355Ng",
+     "role": "cls",
+     "title": "Quick Study: How Venture Capitalists Make Decisions",
+     "channel": "Stanford Graduate School of Business",
+     "len": "6:16",
+     "url": "https://www.youtube.com/watch?v=I6iQU4355Ng"
+    }
+   ]
+  },
+  {
+   "no": 33,
+   "title": "Legal foundations: company formation & founders' agreement",
+   "type": "Concept + Practical",
+   "co": "CO5",
+   "bloom": "L3",
+   "goals": [
+    "Compare business structures in India",
+    "List the steps to incorporate",
+    "Draft the key terms of a founders' agreement"
+   ],
+   "teach": [
+    "Structures: sole proprietorship, partnership, LLP, private limited company: liability, compliance, fundraising suitability",
+    "Incorporation through the MCA SPICe+ process (check the official portal)",
+    "Founders' agreement: roles, equity split, vesting and cliff, IP assignment, exit / leaver clauses",
+    "Legal and accounting basics for startups (YC); co-founder equity (Michael Seibel)"
+   ],
+   "hook": "Ask: 'Two co-founders split 50/50; one quits after 3 months. What happens to their shares?'",
+   "lab": "Founders' agreement term sheet",
+   "steps": [
+    "Compare LLP vs private limited for the venture (table)",
+    "List the incorporation steps and documents",
+    "Draft the founders' agreement key terms (equity, vesting, roles, IP, exit)",
+    "Peer review: spot missing clauses"
+   ],
+   "output": "Structure decision + founders' agreement term sheet (draft)",
+   "tools": "Templates, the MCA portal (official)",
+   "exit": "Which clause in your founders' agreement matters most, and why?",
+   "tips": "This is not legal advice; invite a startup lawyer or CA as a guest if possible.",
+   "india": "Private limited is usually preferred for raising equity in India; LLPs suit service businesses. Verify current rules on MCA.",
+   "read": [
+    {
+     "key": "mca",
+     "title": "Company incorporation (SPICe+)",
+     "by": "Ministry of Corporate Affairs",
+     "url": "https://www.mca.gov.in/"
+    },
+    {
+     "key": "recog",
+     "title": "DPIIT startup recognition",
+     "by": "Startup India",
+     "url": "https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Ask: 'Two co-founders split 50/50; one quits after 3 months. What happens to their shares?'"
+    ],
+    [
+     "10–40",
+     "Teach: Structures; Incorporation through the MCA SPICe+ process; Founders' agreement; Legal and accounting basics for startups"
+    ],
+    [
+     "40–90",
+     "Practical: Founders' agreement term sheet"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U4",
+   "week": 11,
+   "videos": [
+    {
+     "id": "sd9yLmJ1Jfk",
+     "role": "deep",
+     "title": "Legal and Accounting Basics for Startups with Kirsty Nathoo and Carolynn Levy  (HtSaS 2014: 18)",
+     "channel": "Y Combinator",
+     "len": "48:26",
+     "url": "https://www.youtube.com/watch?v=sd9yLmJ1Jfk"
+    },
+    {
+     "id": "9NhEBVPlJs4",
+     "role": "cls",
+     "title": "How Much Equity to Give Your Cofounder - Michael Seibel",
+     "channel": "Y Combinator",
+     "len": "4:18",
+     "url": "https://www.youtube.com/watch?v=9NhEBVPlJs4"
+    },
+    {
+     "id": "dlfjs_eEEzs",
+     "role": "pre",
+     "title": "Co-Founder Mistakes That Kill Companies & How To Avoid Them",
+     "channel": "Y Combinator",
+     "len": "8:45",
+     "url": "https://www.youtube.com/watch?v=dlfjs_eEEzs"
+    },
+    {
+     "id": "BTShgZxiNV8",
+     "role": "deep",
+     "title": "Carolynn Levy And Panel (Jon Levy, Jason Kwon) - Startup Legal Mechanics",
+     "channel": "Y Combinator",
+     "len": "57:45",
+     "url": "https://www.youtube.com/watch?v=BTShgZxiNV8"
+    }
+   ]
+  },
+  {
+   "no": 34,
+   "title": "Intellectual property & DPIIT recognition",
+   "type": "Concept + Practical",
+   "co": "CO5",
+   "bloom": "L3",
+   "goals": [
+    "Identify the IP in a venture",
+    "Tell patents, trademarks, copyright and designs apart",
+    "Know the benefits of DPIIT startup recognition"
+   ],
+   "teach": [
+    "IP strategy for startups (Kauffman Founders School): patents, trademarks, copyright, trade secrets",
+    "India: IP India for filings; startup fee concessions (check IP India)",
+    "Prior-art and trademark searches",
+    "DPIIT recognition: eligibility and benefits (check Startup India)"
+   ],
+   "hook": "Show 2 logos that look similar and ask: 'Is this infringement?'",
+   "lab": "IP audit + trademark search",
+   "steps": [
+    "List all the IP assets of the venture (name, logo, code, content, processes)",
+    "Run a trademark search for the venture name on IP India's public search",
+    "Run a basic prior-art search (Google Patents) if the venture has a technical invention",
+    "Draft the IP protection plan and the DPIIT recognition checklist"
+   ],
+   "output": "IP audit, search results and IP plan",
+   "tools": "IP India public search, Google Patents",
+   "exit": "What is your most valuable IP asset, and how will you protect it?",
+   "tips": "Remind students to assign IP to the company in the founders' agreement.",
+   "india": "Students should check institutional IP policies at SKIPS for inventions created using university resources.",
+   "read": [
+    {
+     "key": "ipindia",
+     "title": "Patents, trademarks, designs",
+     "by": "IP India",
+     "url": "https://ipindia.gov.in/"
+    },
+    {
+     "key": "recog",
+     "title": "DPIIT startup recognition",
+     "by": "Startup India",
+     "url": "https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Show 2 logos that look similar and ask: 'Is this infringement?'"
+    ],
+    [
+     "10–40",
+     "Teach: IP strategy for startups; India; Prior-art and trademark searches; DPIIT recognition"
+    ],
+    [
+     "40–90",
+     "Practical: IP audit + trademark search"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U4",
+   "week": 12,
+   "videos": [
+    {
+     "id": "XgF_k4uGUtk",
+     "role": "pre",
+     "title": "Intellectual Property: Building Your IP Strategy",
+     "channel": "Kauffman FoundersSchool",
+     "len": "3:29",
+     "url": "https://www.youtube.com/watch?v=XgF_k4uGUtk"
+    },
+    {
+     "id": "bleme1yyLgk",
+     "role": "cls",
+     "title": "Intellectual Property: Patents",
+     "channel": "Kauffman FoundersSchool",
+     "len": "5:07",
+     "url": "https://www.youtube.com/watch?v=bleme1yyLgk"
+    },
+    {
+     "id": "QJheM-nIQD0",
+     "role": "cls",
+     "title": "Intellectual Property: Trademarks",
+     "channel": "Kauffman FoundersSchool",
+     "len": "6:29",
+     "url": "https://www.youtube.com/watch?v=QJheM-nIQD0"
+    },
+    {
+     "id": "WvduZOWoft0",
+     "role": "deep",
+     "title": "Lecture 01: Introduction to IPR",
+     "channel": "NPTEL IIT Kharagpur",
+     "len": "24:21",
+     "url": "https://www.youtube.com/watch?v=WvduZOWoft0"
+    },
+    {
+     "id": "W7Af3ePTzaI",
+     "role": "deep",
+     "title": "DPIIT Recognition for Startups - Benefits, Eligibility, Application Process | Startup India Schemes",
+     "channel": "CareerRide Hindi",
+     "len": "12:42",
+     "url": "https://www.youtube.com/watch?v=W7Af3ePTzaI"
+    }
+   ]
+  },
+  {
+   "no": 35,
+   "title": "Compliance, taxation & ethics",
+   "type": "Concept + Practical",
+   "co": "CO5, CO6",
+   "bloom": "L3",
+   "goals": [
+    "List the basic compliance for an early-stage startup",
+    "Understand GST registration and startup tax benefits at a high level",
+    "Apply ethical reasoning to startup dilemmas"
+   ],
+   "teach": [
+    "Compliance basics: registrations (GST, Udyam where applicable), bookkeeping, statutory filings, labour rules",
+    "GST thresholds and registration (check the GST portal for current rules)",
+    "Startup tax benefits such as Section 80-IAC (check Startup India for eligibility)",
+    "Ethics: honesty with customers and investors, data privacy, fair treatment of staff; building an ethical startup (Stanford)"
+   ],
+   "hook": "Dilemma: 'Your MVP's growth jumps if you inflate the user count in the pitch.' What do you do?",
+   "lab": "Compliance checklist + ethics case",
+   "steps": [
+    "Build a compliance calendar for the first year",
+    "Identify the applicable registrations for the venture (with official links)",
+    "Discuss 3 ethics cases in teams (data misuse, fake reviews, over-promising investors)",
+    "Write the team's ethics code (5 principles)"
+   ],
+   "output": "Compliance calendar + registration list + team ethics code",
+   "tools": "GST portal, Udyam portal, case cards",
+   "exit": "Which ethical line will your team never cross?",
+   "tips": "Avoid giving tax advice; teach students where to check and when to consult a CA.",
+   "india": "Many Indian small businesses start informally; discuss why formal compliance matters for funding and trust.",
+   "read": [
+    {
+     "key": "gst",
+     "title": "GST portal",
+     "by": "GSTN, Government of India",
+     "url": "https://www.gst.gov.in/"
+    },
+    {
+     "key": "udyam",
+     "title": "Udyam (MSME) registration",
+     "by": "Ministry of MSME",
+     "url": "https://www.udyamregistration.gov.in/"
+    },
+    {
+     "key": "f80iac",
+     "title": "Section 80-IAC tax exemption (form)",
+     "by": "Startup India",
+     "url": "https://www.startupindia.gov.in/content/sih/en/form80iac.html"
+    },
+    {
+     "key": "pg_good",
+     "title": "Be Good",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/good.html"
+    }
+   ],
+   "asg": [
+    "A10",
+    "Legal, IP & compliance pack",
+    "Submit the structure decision, founders' agreement term sheet, IP audit and plan, compliance calendar and team ethics code.",
+    "PDF pack (4–6 pages)",
+    "Session 37"
+   ],
+   "flow": [
+    [
+     "0–10",
+     "Hook: Dilemma: 'Your MVP's growth jumps if you inflate the user count in the pitch.' What do you do?"
+    ],
+    [
+     "10–40",
+     "Teach: Compliance basics; GST thresholds and registration; Startup tax benefits such as Section 80-IAC; Ethics"
+    ],
+    [
+     "40–90",
+     "Practical: Compliance checklist + ethics case"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U4",
+   "week": 12,
+   "videos": [
+    {
+     "id": "urzvNtKTNys",
+     "role": "cls",
+     "title": "How to Build an Ethical Startup",
+     "channel": "Stanford eCorner",
+     "len": "1:33",
+     "url": "https://www.youtube.com/watch?v=urzvNtKTNys"
+    },
+    {
+     "id": "cUzBV8SSxcY",
+     "role": "deep",
+     "title": "Stanford Webinar - The Innovator’s Guide to Ethics, Tom Byers and Jack Fuchs",
+     "channel": "Stanford Online",
+     "len": "58:43",
+     "url": "https://www.youtube.com/watch?v=cUzBV8SSxcY"
+    },
+    {
+     "id": "mnUi1jo_gTE",
+     "role": "pre",
+     "title": "Startup India Registration Process: DPIIT Recognition for Startups & Tax Exemption | Cashfree",
+     "channel": "Cashfree ",
+     "len": "2:24",
+     "url": "https://www.youtube.com/watch?v=mnUi1jo_gTE"
+    }
+   ]
+  },
+  {
+   "no": 36,
+   "title": "Unit 4 review: financial model & funding plan",
+   "type": "Review",
+   "co": "CO5",
+   "bloom": "L5",
+   "goals": [
+    "Present a defensible financial model and funding plan",
+    "Answer investor-style questions on the numbers",
+    "Improve the model from feedback"
+   ],
+   "teach": [
+    "Fundraising fundamentals (Geoff Ralston, YC)",
+    "Common fundraising mistakes",
+    "Why investors say no"
+   ],
+   "hook": "Play the TEDx talk 'Why VCs and Angel Investors Say No' (short segment).",
+   "lab": "Investor-style finance review",
+   "steps": [
+    "Each team presents its model, unit economics and funding plan in 5 minutes",
+    "A panel (faculty + finance faculty / CA) asks 5 minutes of tough questions",
+    "Teams log the weak assumptions found",
+    "Update the model and funding timeline"
+   ],
+   "output": "Reviewed model, logged weak points, updated funding plan",
+   "tools": "Models, rubric",
+   "exit": "Which assumption did the panel challenge most?",
+   "tips": "Run Quiz 4 (Unit 4) at the end. Ask a finance colleague to sit on the panel.",
+   "india": "Invite an angel-network member from Ahmedabad if possible (check availability).",
+   "read": [
+    {
+     "key": "pg_fund",
+     "title": "A Fundraising Survival Guide",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/fundraising.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–5",
+     "Set-up"
+    ],
+    [
+     "5–85",
+     "Team finance reviews (10 min each)"
+    ],
+    [
+     "85–95",
+     "Quiz 4 (Unit 4)"
+    ],
+    [
+     "95–100",
+     "Next steps"
+    ]
+   ],
+   "unit": "U4",
+   "week": 12,
+   "videos": [
+    {
+     "id": "gcevHkNGrWQ",
+     "role": "deep",
+     "title": "Fundraising Fundamentals By Geoff Ralston",
+     "channel": "Y Combinator",
+     "len": "52:43",
+     "url": "https://www.youtube.com/watch?v=gcevHkNGrWQ"
+    },
+    {
+     "id": "6606a2ka-jQ",
+     "role": "pre",
+     "title": "YC Founders Made These Fundraising Mistakes",
+     "channel": "Y Combinator",
+     "len": "7:34",
+     "url": "https://www.youtube.com/watch?v=6606a2ka-jQ"
+    },
+    {
+     "id": "IK7HkSp1KBI",
+     "role": "cls",
+     "title": "Why VCs and Angel Investors Say \"No\" to entrepreneurs | Alicia Syrett | TEDxFultonStreet",
+     "channel": "TEDx Talks",
+     "len": "9:02",
+     "url": "https://www.youtube.com/watch?v=IK7HkSp1KBI"
+    },
+    {
+     "id": "mJtU5f6qHlU",
+     "role": "deep",
+     "title": "Why do Venture Capitalists behave the way they do? | Ajeet Khurana | TEDxIIMIndoreMumbai",
+     "channel": "TEDx Talks",
+     "len": "18:40",
+     "url": "https://www.youtube.com/watch?v=mJtU5f6qHlU"
+    }
+   ]
+  },
+  {
+   "no": 37,
+   "title": "Building the team: co-founders & first hires",
+   "type": "Concept + Practical",
+   "co": "CO6",
+   "bloom": "L3",
+   "goals": [
+    "Plan the first hires for the venture",
+    "Avoid common hiring mistakes",
+    "Decide equity for early employees"
+   ],
+   "teach": [
+    "Hiring mistakes to avoid (YC)",
+    "Equity for first employees; ESOPs (concepts)",
+    "Recruiting and hiring in a startup (Kauffman)",
+    "Advisors, mentors and boards"
+   ],
+   "hook": "Ask: 'Would you hire your best friend?' Debate the pros and cons.",
+   "lab": "Org & hiring plan",
+   "steps": [
+    "Draw the 12-month org chart (founders, first hires, advisors)",
+    "Write one job description for the first hire",
+    "Design a simple hiring process (sourcing, test task, interview, reference)",
+    "Decide the equity / ESOP pool in the cap table"
+   ],
+   "output": "Org chart, first job description, hiring process, ESOP pool",
+   "tools": "Org chart template, JD template",
+   "exit": "Who is your first hire, and why that role?",
+   "tips": "Link back to the team charter from Session 9: is it still working?",
+   "india": "Campus internships and SSIP-supported student roles are realistic early talent pools.",
+   "read": [
+    {
+     "key": "pg_mean",
+     "title": "Mean People Fail",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/mean.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Ask: 'Would you hire your best friend?' Debate the pros and cons."
+    ],
+    [
+     "10–40",
+     "Teach: Hiring mistakes to avoid; Equity for first employees; ESOPs; Recruiting and hiring in a startup; Advisors, mentors and boards"
+    ],
+    [
+     "40–90",
+     "Practical: Org & hiring plan"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U5",
+   "week": 13,
+   "videos": [
+    {
+     "id": "CUZ6PKJZvXE",
+     "role": "pre",
+     "title": "Don't Make These Hiring Mistakes",
+     "channel": "Y Combinator",
+     "len": "19:45",
+     "url": "https://www.youtube.com/watch?v=CUZ6PKJZvXE"
+    },
+    {
+     "id": "B2QdN0-fAbw",
+     "role": "cls",
+     "title": "Tim Brady - How Much Equity Should I Give My First Employees?",
+     "channel": "Y Combinator",
+     "len": "4:40",
+     "url": "https://www.youtube.com/watch?v=B2QdN0-fAbw"
+    },
+    {
+     "id": "DvZAewVHAZA",
+     "role": "cls",
+     "title": "Startup CEO: Building Your Team - Recruiting & Hiring",
+     "channel": "Kauffman FoundersSchool",
+     "len": "4:41",
+     "url": "https://www.youtube.com/watch?v=DvZAewVHAZA"
+    },
+    {
+     "id": "vts7vU0rOvQ",
+     "role": "deep",
+     "title": "Harvard i-lab | Startup Secrets: Hiring and Team Building",
+     "channel": "Harvard Innovation Labs",
+     "len": "1:56:40",
+     "url": "https://www.youtube.com/watch?v=vts7vU0rOvQ"
+    }
+   ]
+  },
+  {
+   "no": 38,
+   "title": "Culture, leadership & founder resilience",
+   "type": "Concept + Practical",
+   "co": "CO6",
+   "bloom": "L3",
+   "goals": [
+    "Define the values and culture of the venture",
+    "Recognise founder stress and build resilience habits",
+    "Handle co-founder conflict"
+   ],
+   "teach": [
+    "Building culture (Tim Brady, YC)",
+    "Entrepreneurial resilience (Stanford eCorner)",
+    "Common first-time founder mistakes (Michael Seibel)",
+    "Lifestyle habits of founders: sleep, exercise, focus, relationships"
+   ],
+   "hook": "Anonymous poll: 'How stressed has the venture made you this semester?' (1–5). Discuss the results openly.",
+   "lab": "Culture code & resilience plan",
+   "steps": [
+    "Write 5 team values with the behaviours that show each one",
+    "Run a structured team retrospective (start, stop, continue)",
+    "Each student writes a personal resilience plan",
+    "Agree on a conflict-resolution protocol"
+   ],
+   "output": "Culture code, retrospective notes, resilience plans",
+   "tools": "Retrospective board, templates",
+   "exit": "One habit you will keep after this course.",
+   "tips": "Share SKIPS counselling support details. Normalise talking about stress.",
+   "india": "Family expectations about careers can add pressure on Indian student founders; discuss openly and respectfully.",
+   "read": [
+    {
+     "key": "pg_determ",
+     "title": "The Anatomy of Determination",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/determination.html"
+    },
+    {
+     "key": "pg_die",
+     "title": "How Not to Die",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/die.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Anonymous poll: 'How stressed has the venture made you this semester?' (1–5). Discuss the results openly."
+    ],
+    [
+     "10–40",
+     "Teach: Building culture; Entrepreneurial resilience; Common first-time founder mistakes; Lifestyle habits of founders"
+    ],
+    [
+     "40–90",
+     "Practical: Culture code & resilience plan"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U5",
+   "week": 13,
+   "videos": [
+    {
+     "id": "qnNHW6TYv5I",
+     "role": "pre",
+     "title": "Tim Brady - Building Culture",
+     "channel": "Y Combinator",
+     "len": "18:02",
+     "url": "https://www.youtube.com/watch?v=qnNHW6TYv5I"
+    },
+    {
+     "id": "-08dWJb66J8",
+     "role": "cls",
+     "title": "A Beginner’s Guide to Entrepreneurial Resilience",
+     "channel": "Stanford eCorner",
+     "len": "2:45",
+     "url": "https://www.youtube.com/watch?v=-08dWJb66J8"
+    },
+    {
+     "id": "D56QeyyQMLI",
+     "role": "cls",
+     "title": "The Biggest Mistakes First-Time Founders Make - Michael Seibel",
+     "channel": "Y Combinator",
+     "len": "7:03",
+     "url": "https://www.youtube.com/watch?v=D56QeyyQMLI"
+    },
+    {
+     "id": "0IShllkCHtY",
+     "role": "deep",
+     "title": "Most Important Lifestyle Habits Of Successful Founders",
+     "channel": "Y Combinator",
+     "len": "32:01",
+     "url": "https://www.youtube.com/watch?v=0IShllkCHtY"
+    }
+   ]
+  },
+  {
+   "no": 39,
+   "title": "Social entrepreneurship, sustainability & intrapreneurship",
+   "type": "Concept + Practical",
+   "co": "CO1, CO6",
+   "bloom": "L4",
+   "goals": [
+    "Explain social entrepreneurship models",
+    "Measure social / environmental impact",
+    "Apply entrepreneurial thinking inside organisations and family businesses"
+   ],
+   "teach": [
+    "Social entrepreneurship (Bill Drayton, Ashoka)",
+    "Models: non-profit, hybrid, for-profit social enterprise",
+    "Impact measurement: theory of change, outputs vs outcomes",
+    "Sustainability-driven innovation; intrapreneurship and family-business renewal"
+   ],
+   "hook": "Play the Bill Drayton clip (1.5 min) and ask: 'Can profit and purpose co-exist?'",
+   "lab": "Impact canvas",
+   "steps": [
+    "Draw the theory of change for your venture (inputs → activities → outputs → outcomes → impact)",
+    "Pick 3 impact metrics",
+    "Identify relevant SDGs",
+    "For family-business students: an intrapreneurship opportunity map for the family firm"
+   ],
+   "output": "Theory of change + impact metrics (+ family-business opportunity map)",
+   "tools": "Theory-of-change template",
+   "exit": "What positive change will your venture create beyond profit?",
+   "tips": "Many students come from family businesses. Invite them to apply the course tools to their family firm.",
+   "india": "Gujarat has a strong family-business and cooperative tradition, including the dairy cooperative model; use them as discussion cases.",
+   "read": [
+    {
+     "key": "ecorner",
+     "title": "Stanford eCorner (talks library)",
+     "by": "Stanford Technology Ventures Program",
+     "url": "https://ecorner.stanford.edu/"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Play the Bill Drayton clip (1.5 min) and ask: 'Can profit and purpose co-exist?'"
+    ],
+    [
+     "10–40",
+     "Teach: Social entrepreneurship; Models; Impact measurement; Sustainability-driven innovation; intrapreneurship and family-business renewal"
+    ],
+    [
+     "40–90",
+     "Practical: Impact canvas"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U5",
+   "week": 13,
+   "videos": [
+    {
+     "id": "Pj1XWtHUTYM",
+     "role": "cls",
+     "title": "Bill Drayton: Dimensions of Social Entrepreneurship",
+     "channel": "Stanford eCorner",
+     "len": "1:29",
+     "url": "https://www.youtube.com/watch?v=Pj1XWtHUTYM"
+    },
+    {
+     "id": "M3fl1R2lZFk",
+     "role": "pre",
+     "title": "How to create a successful social enterprise | Marquis Cabrera | TEDxTeachersCollege",
+     "channel": "TEDx Talks",
+     "len": "16:46",
+     "url": "https://www.youtube.com/watch?v=M3fl1R2lZFk"
+    },
+    {
+     "id": "j3ofYIdhKHw",
+     "role": "deep",
+     "title": "Harvard i-lab | Doing Well by Doing Good: Starting a Social Venture",
+     "channel": "Harvard Innovation Labs",
+     "len": "1:06:07",
+     "url": "https://www.youtube.com/watch?v=j3ofYIdhKHw"
+    },
+    {
+     "id": "CO4pqC6LDtU",
+     "role": "deep",
+     "title": "Innovation Driven by Sustainability [Entire Talk]",
+     "channel": "Stanford eCorner",
+     "len": "43:29",
+     "url": "https://www.youtube.com/watch?v=CO4pqC6LDtU"
+    }
+   ]
+  },
+  {
+   "no": 40,
+   "title": "Scaling & operations",
+   "type": "Concept + Practical",
+   "co": "CO4, CO6",
+   "bloom": "L4",
+   "goals": [
+    "Identify what breaks when a startup scales",
+    "Plan the operations and systems for growth",
+    "Plan the expansion to new segments / cities"
+   ],
+   "teach": [
+    "Scaling the unscalable (Stanley Tang, DoorDash)",
+    "From product to company (Harvard i-lab)",
+    "Funding growth (Kauffman)",
+    "Operations: processes, quality, supply chain, customer support, tools"
+   ],
+   "hook": "Ask: 'What would break first if you had 100× more users tomorrow?'",
+   "lab": "Scale-readiness plan",
+   "steps": [
+    "Map the core process end to end; mark the bottlenecks",
+    "Decide what to automate, outsource or standardise",
+    "Plan the next 2 expansion segments / cities with the criteria",
+    "Set the 12-month milestones"
+   ],
+   "output": "Process map, bottleneck list, 12-month milestone plan",
+   "tools": "Process-mapping template",
+   "exit": "What is your biggest scaling bottleneck?",
+   "tips": "Keep this grounded; most teams are still pre-PMF. Scaling plans should depend on milestones.",
+   "india": "Expansion from Ahmedabad to other Gujarat cities, then other states, is a common path; language and distribution differ.",
+   "read": [
+    {
+     "key": "pg_growth",
+     "title": "Startup = Growth",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/growth.html"
+    }
+   ],
+   "asg": [
+    "A11",
+    "Team, culture & scaling plan",
+    "Submit the org chart and hiring plan, culture code, impact canvas and 12-month scaling milestones.",
+    "PDF (4 pages)",
+    "Session 42"
+   ],
+   "flow": [
+    [
+     "0–10",
+     "Hook: Ask: 'What would break first if you had 100× more users tomorrow?'"
+    ],
+    [
+     "10–40",
+     "Teach: Scaling the unscalable; From product to company; Funding growth; Operations"
+    ],
+    [
+     "40–90",
+     "Practical: Scale-readiness plan"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U5",
+   "week": 14,
+   "videos": [
+    {
+     "id": "3WURk4ItjtQ",
+     "role": "pre",
+     "title": "Stanley Tang (DoorDash) - Scaling the Unscalable [Entire Talk]",
+     "channel": "Stanford eCorner",
+     "len": "47:56",
+     "url": "https://www.youtube.com/watch?v=3WURk4ItjtQ"
+    },
+    {
+     "id": "3bB0eNsKTCc",
+     "role": "cls",
+     "title": "Scaling Your Company: Funding Your Growth",
+     "channel": "Kauffman FoundersSchool",
+     "len": "4:43",
+     "url": "https://www.youtube.com/watch?v=3bB0eNsKTCc"
+    },
+    {
+     "id": "r-98YRAF1dY",
+     "role": "deep",
+     "title": "How to Build a Product that Scales into a Company",
+     "channel": "Harvard Innovation Labs",
+     "len": "1:05:03",
+     "url": "https://www.youtube.com/watch?v=r-98YRAF1dY"
+    },
+    {
+     "id": "pkAum45ubWc",
+     "role": "deep",
+     "title": "How to Be a Great Founder with Reid Hoffman (How to Start a Startup 2014: Lecture 13)",
+     "channel": "Y Combinator",
+     "len": "49:58",
+     "url": "https://www.youtube.com/watch?v=pkAum45ubWc"
+    }
+   ]
+  },
+  {
+   "no": 41,
+   "title": "Storytelling & the pitch deck",
+   "type": "Concept + Practical",
+   "co": "CO6",
+   "bloom": "L6",
+   "goals": [
+    "Structure a pitch deck",
+    "Tell the venture's story clearly",
+    "Tailor the pitch to investors vs customers"
+   ],
+   "teach": [
+    "How to pitch your startup (Kevin Hale, YC): clarity first",
+    "Deck structure: problem, solution, demo, market, business model, traction, competition, team, financials, ask",
+    "Investors vs customers: different pitches (Michael Seibel)",
+    "Storytelling: hook, conflict, resolution; a 60-second story"
+   ],
+   "hook": "Play TED's 'The Secret to Successfully Pitching an Idea' (5 min).",
+   "lab": "Deck build",
+   "steps": [
+    "Write the one-line description (who, what, why now)",
+    "Storyboard 10–12 slides on paper first",
+    "Build the deck with real data from the venture",
+    "Practise a 60-second version in pairs"
+   ],
+   "output": "Pitch deck v1 + 60-second pitch",
+   "tools": "Slides, deck template",
+   "exit": "What is your one-sentence pitch?",
+   "tips": "One idea per slide; big fonts; real numbers. Ban walls of text.",
+   "india": "Consider a bilingual version (English + Gujarati/Hindi) for local customers and partners.",
+   "read": [
+    {
+     "key": "pg_convince",
+     "title": "How to Convince Investors",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/convince.html"
+    },
+    {
+     "key": "yclib",
+     "title": "YC Startup Library",
+     "by": "Y Combinator",
+     "url": "https://www.ycombinator.com/library"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Play TED's 'The Secret to Successfully Pitching an Idea' (5 min)."
+    ],
+    [
+     "10–40",
+     "Teach: How to pitch your startup; Deck structure; Investors vs customers; Storytelling"
+    ],
+    [
+     "40–90",
+     "Practical: Deck build"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U5",
+   "week": 14,
+   "videos": [
+    {
+     "id": "17XZGUX_9iM",
+     "role": "pre",
+     "title": "Kevin Hale - How to Pitch Your Startup",
+     "channel": "Y Combinator",
+     "len": "27:47",
+     "url": "https://www.youtube.com/watch?v=17XZGUX_9iM"
+    },
+    {
+     "id": "l0hVIH3EnlQ",
+     "role": "cls",
+     "title": "The Secret to Successfully Pitching an Idea | The Way We Work, a TED series",
+     "channel": "TED",
+     "len": "4:47",
+     "url": "https://www.youtube.com/watch?v=l0hVIH3EnlQ"
+    },
+    {
+     "id": "pQnOBHNKlgs",
+     "role": "cls",
+     "title": "How Pitching Investors is Different Than Pitching Customers - Michael Seibel",
+     "channel": "Y Combinator",
+     "len": "6:20",
+     "url": "https://www.youtube.com/watch?v=pQnOBHNKlgs"
+    },
+    {
+     "id": "YkH-NvWHpRo",
+     "role": "deep",
+     "title": "Harvard i-lab | Startup Secrets: Getting Behind the Perfect Pitch",
+     "channel": "Harvard Innovation Labs",
+     "len": "1:07:36",
+     "url": "https://www.youtube.com/watch?v=YkH-NvWHpRo"
+    }
+   ]
+  },
+  {
+   "no": 42,
+   "title": "Pitch practice lab",
+   "type": "Lab",
+   "co": "CO6",
+   "bloom": "L6",
+   "goals": [
+    "Deliver a 5-minute pitch under time pressure",
+    "Use feedback to improve the deck and delivery",
+    "Practise answering hard questions"
+   ],
+   "teach": [
+    "Pitch practice with experienced investors (YC Startup School)",
+    "Delivery: voice, pace, eye contact, demo hand-offs",
+    "Handling Q&A: answer, evidence, bridge back"
+   ],
+   "hook": "Play a segment of 'Pitch Practice with Paul Buchheit and Sam Altman' to show the kind of feedback investors give.",
+   "lab": "Pitch clinic",
+   "steps": [
+    "Teams pitch in small groups (5 min pitch + 5 min feedback)",
+    "Observers use the Demo Day rubric",
+    "Teams rotate through 2 rounds with different reviewers",
+    "Revise the deck and record a practice video"
+   ],
+   "output": "Feedback sheets (2 rounds) + revised deck v2 + practice video",
+   "tools": "Timers, rubric, phone for recording",
+   "exit": "The top 2 changes to your pitch after today.",
+   "tips": "Use the Demo Day rubric so teams know exactly how they will be judged.",
+   "india": "Invite seniors or alumni who have pitched at SSIP / i-Hub events as reviewers.",
+   "read": [
+    {
+     "key": "pg_convince",
+     "title": "How to Convince Investors",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/convince.html"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Brief: rubric and rotation"
+    ],
+    [
+     "10–50",
+     "Round 1 pitches + feedback"
+    ],
+    [
+     "50–85",
+     "Round 2 with new reviewers"
+    ],
+    [
+     "85–100",
+     "Revision plan"
+    ]
+   ],
+   "unit": "U5",
+   "week": 14,
+   "videos": [
+    {
+     "id": "fcyf9z4gSeI",
+     "role": "pre",
+     "title": "Pitch Practice with Paul Buchheit and Sam Altman at Startup School SV 2016",
+     "channel": "Y Combinator",
+     "len": "33:05",
+     "url": "https://www.youtube.com/watch?v=fcyf9z4gSeI"
+    },
+    {
+     "id": "ZmNpeXTj2c4",
+     "role": "cls",
+     "title": "The Secret to Telling a Great Story — in Less Than 60 Seconds | Jenny Hoyos | TED",
+     "channel": "TED",
+     "len": "4:00",
+     "url": "https://www.youtube.com/watch?v=ZmNpeXTj2c4"
+    },
+    {
+     "id": "WKIZ0bicfFw",
+     "role": "deep",
+     "title": "Business Storytelling Made Easy | Kelly Parker | TEDxBalchStreet",
+     "channel": "TEDx Talks",
+     "len": "12:49",
+     "url": "https://www.youtube.com/watch?v=WKIZ0bicfFw"
+    }
+   ]
+  },
+  {
+   "no": 43,
+   "title": "Investor Q&A & accelerator applications",
+   "type": "Concept + Practical",
+   "co": "CO5, CO6",
+   "bloom": "L6",
+   "goals": [
+    "Prepare for investor and jury questions",
+    "Write a strong accelerator / incubator application",
+    "Plan the post-course pathway"
+   ],
+   "teach": [
+    "How to apply and succeed at Y Combinator (Dalton Caldwell; YC Startup School)",
+    "What juries and accelerators look for: team, progress, insight",
+    "Application videos (e.g. DoorDash's YC S13 application video)",
+    "Indian pathways: SKIPS pre-incubation, SSIP 2.0, i-Hub, SISFS incubators, national programmes"
+   ],
+   "hook": "Play DoorDash's 90-second YC application video.",
+   "lab": "Application sprint",
+   "steps": [
+    "Pick 1–2 target programmes (YC, i-Hub, SSIP, an incubator) and read their application form",
+    "Draft answers to the core questions (what, why, progress, team, insight)",
+    "Record a 1-minute founder video",
+    "Mock Q&A: 20 rapid-fire investor questions"
+   ],
+   "output": "Application draft + 1-minute founder video + Q&A prep sheet",
+   "tools": "Official application pages, the Q&A question bank",
+   "exit": "Which programme will you apply to after the course, and by when?",
+   "tips": "Use the project's programme database to match teams to programmes by stage and eligibility.",
+   "india": "Students can apply to SSIP-supported pre-incubation at their institute; check SKIPS' registration status.",
+   "read": [
+    {
+     "key": "ycapply",
+     "title": "Apply to YC",
+     "by": "Y Combinator",
+     "url": "https://www.ycombinator.com/apply/"
+    },
+    {
+     "key": "ssip",
+     "title": "Student Startup & Innovation Policy (SSIP 2.0)",
+     "by": "Government of Gujarat",
+     "url": "https://ssipgujarat.in/index"
+    },
+    {
+     "key": "ihub",
+     "title": "i-Hub Gujarat",
+     "by": "Government of Gujarat",
+     "url": "https://ihubgujarat.in/about"
+    },
+    {
+     "key": "sisfs",
+     "title": "Startup India Seed Fund Scheme",
+     "by": "Startup India",
+     "url": "https://seedfund.startupindia.gov.in/"
+    }
+   ],
+   "asg": [
+    "A12",
+    "Accelerator / incubator application draft",
+    "Submit a complete application draft for one real programme, the 1-minute founder video and the Q&A prep sheet.",
+    "Application PDF + video link",
+    "Session 45"
+   ],
+   "flow": [
+    [
+     "0–10",
+     "Hook: Play DoorDash's 90-second YC application video."
+    ],
+    [
+     "10–40",
+     "Teach: How to apply and succeed at Y Combinator; What juries and accelerators look for; Application videos; Indian pathways"
+    ],
+    [
+     "40–90",
+     "Practical: Application sprint"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U5",
+   "week": 15,
+   "videos": [
+    {
+     "id": "B5tU2447OK8",
+     "role": "pre",
+     "title": "How to Apply And Succeed at Y Combinator | Startup School",
+     "channel": "Y Combinator",
+     "len": "24:52",
+     "url": "https://www.youtube.com/watch?v=B5tU2447OK8"
+    },
+    {
+     "id": "Rzlr2tNSl0U",
+     "role": "cls",
+     "title": "DoorDash's Application Video for YC S13",
+     "channel": "Y Combinator",
+     "len": "1:30",
+     "url": "https://www.youtube.com/watch?v=Rzlr2tNSl0U"
+    },
+    {
+     "id": "8yiOcCPvyNE",
+     "role": "deep",
+     "title": "How to Apply and Succeed at Y Combinator by Dalton Caldwell",
+     "channel": "Y Combinator",
+     "len": "40:21",
+     "url": "https://www.youtube.com/watch?v=8yiOcCPvyNE"
+    },
+    {
+     "id": "EEy2MYHxAe8",
+     "role": "deep",
+     "title": "When is the Right Time to Apply to Y Combinator? - Jared Friedman",
+     "channel": "Y Combinator",
+     "len": "2:01",
+     "url": "https://www.youtube.com/watch?v=EEy2MYHxAe8"
+    }
+   ]
+  },
+  {
+   "no": 44,
+   "title": "Final Demo Day",
+   "type": "Pitch event",
+   "co": "CO6",
+   "bloom": "L6",
+   "goals": [
+    "Pitch the venture to an external jury",
+    "Demonstrate the traction and learning of the semester",
+    "Celebrate and network with the ecosystem"
+   ],
+   "teach": [
+    "Demo Day format: 5-minute pitch + 5-minute Q&A",
+    "The jury scores with the Demo Day rubric (20 marks)",
+    "Awards: best traction, best learning journey, best social impact (optional)"
+   ],
+   "hook": "Open with a short reel of each team's journey (photos from Sessions 1–43).",
+   "lab": "Demo Day",
+   "steps": [
+    "Teams pitch (5 min) + jury Q&A (5 min)",
+    "The jury scores live; the audience votes for a 'people's choice'",
+    "Networking with invited incubators, mentors and alumni",
+    "Results and recognition"
+   ],
+   "output": "Demo Day pitch (graded, 20 marks), jury feedback",
+   "tools": "Auditorium, projector, jury rubric sheets, livestream (optional)",
+   "exit": "The best feedback you received today.",
+   "tips": "Invite a jury of 3: incubator manager, investor / angel, alumni founder. Brief them on the rubric in advance. Extend the time slot if more than 8 teams.",
+   "india": "Invite SSIP, i-Hub and local incubator representatives; strong teams can be fast-tracked to pre-incubation.",
+   "read": [
+    {
+     "key": "ycapply",
+     "title": "Apply to YC",
+     "by": "Y Combinator",
+     "url": "https://www.ycombinator.com/apply/"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Welcome, jury introduction, rules"
+    ],
+    [
+     "10–90",
+     "Team pitches (10 min each incl. Q&A)"
+    ],
+    [
+     "90–100",
+     "Jury deliberation, people's choice, awards"
+    ]
+   ],
+   "unit": "U5",
+   "week": 15,
+   "videos": [
+    {
+     "id": "YNAOXokK--o",
+     "role": "cls",
+     "title": "DoorDash at YC Summer 2013 Demo Day",
+     "channel": "Y Combinator",
+     "len": "2:41",
+     "url": "https://www.youtube.com/watch?v=YNAOXokK--o"
+    },
+    {
+     "id": "S_xwQNHOuSI",
+     "role": "deep",
+     "title": "'Snitch' के Founder ने कैसे जीती सभी Sharks की Respect? | Shark Tank India 2 | 300 Crore Valuation",
+     "channel": "Sony LIV",
+     "len": "15:54",
+     "url": "https://www.youtube.com/watch?v=S_xwQNHOuSI"
+    },
+    {
+     "id": "IpaTJVbt_tg",
+     "role": "deep",
+     "title": "Proof - YC Demo Day (W18) - Y Combinator",
+     "channel": "Proof",
+     "len": "2:11",
+     "url": "https://www.youtube.com/watch?v=IpaTJVbt_tg"
+    }
+   ]
+  },
+  {
+   "no": 45,
+   "title": "Reflection, venture dossier & next steps",
+   "type": "Review + Practical",
+   "co": "CO1–CO6",
+   "bloom": "L5",
+   "goals": [
+    "Reflect on personal and team learning",
+    "Submit the complete venture dossier",
+    "Commit to a post-course pathway"
+   ],
+   "teach": [
+    "The entrepreneurial journey continues: most careers involve repeated attempts",
+    "Learning from failure (Randy Komisar)",
+    "Pathways: continue the venture, join a startup, intrapreneurship, further programmes",
+    "The course evaluation and the student feedback loop"
+   ],
+   "hook": "Play an excerpt of Steve Jobs' Stanford commencement address ('connecting the dots').",
+   "lab": "Reflection & pathway planning",
+   "steps": [
+    "Individual reflection: the 3 biggest lessons and 1 belief that changed (from the founder journal)",
+    "Team retrospective: what worked, what didn't, what's next",
+    "Finalise and submit the Venture Dossier",
+    "Sign up for the next steps: pre-incubation, SSIP application, mentor matching"
+   ],
+   "output": "Venture Dossier submitted, reflections, pathway commitments",
+   "tools": "Dossier checklist, pathway sign-up form",
+   "exit": "Where will your venture (or you) be in 6 months?",
+   "tips": "Schedule the individual vivas in the following week. Collect course feedback for continuous improvement.",
+   "india": "Connect the strongest teams with the SKIPS incubation pathway and the SSIP nodal officer.",
+   "read": [
+    {
+     "key": "pg_notnot",
+     "title": "Why to Not Not Start a Startup",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/notnot.html"
+    },
+    {
+     "key": "pg_determ",
+     "title": "The Anatomy of Determination",
+     "by": "Paul Graham",
+     "url": "https://paulgraham.com/determination.html"
+    },
+    {
+     "key": "ss",
+     "title": "YC Startup School (free online course)",
+     "by": "Y Combinator",
+     "url": "https://www.startupschool.org/"
+    }
+   ],
+   "asg": null,
+   "flow": [
+    [
+     "0–10",
+     "Hook: Play an excerpt of Steve Jobs' Stanford commencement address ('connecting the dots')."
+    ],
+    [
+     "10–40",
+     "Teach: The entrepreneurial journey continues; Learning from failure; Pathways; The course evaluation and the student feedback loop"
+    ],
+    [
+     "40–90",
+     "Practical: Reflection & pathway planning"
+    ],
+    [
+     "90–100",
+     "Debrief + exit ticket"
+    ]
+   ],
+   "unit": "U5",
+   "week": 15,
+   "videos": [
+    {
+     "id": "UF8uR6Z6KLc",
+     "role": "pre",
+     "title": "Steve Jobs' 2005 Stanford Commencement Address",
+     "channel": "Stanford",
+     "len": "15:05",
+     "url": "https://www.youtube.com/watch?v=UF8uR6Z6KLc"
+    },
+    {
+     "id": "0RP1sS8rMsQ",
+     "role": "cls",
+     "title": "Randy Komisar: The Biggest Successes are Often Bred from Failures",
+     "channel": "Stanford",
+     "len": "8:28",
+     "url": "https://www.youtube.com/watch?v=0RP1sS8rMsQ"
+    },
+    {
+     "id": "5bxp78i96S8",
+     "role": "deep",
+     "title": "Paul Graham On Startups, Ambition, and Great Founders",
+     "channel": "Y Combinator",
+     "len": "21:25",
+     "url": "https://www.youtube.com/watch?v=5bxp78i96S8"
+    },
+    {
+     "id": "BUE-icVYRFU",
+     "role": "deep",
+     "title": "Should You Start A Startup? | Startup School",
+     "channel": "Y Combinator",
+     "len": "17:14",
+     "url": "https://www.youtube.com/watch?v=BUE-icVYRFU"
+    }
+   ]
+  }
+ ],
+ "playlists": [
+  {
+   "id": "PLQ-uHSnFig5M9fW16o2l35jrfdsxGknNB",
+   "title": "Startup School",
+   "channel": "Y Combinator",
+   "url": "https://www.youtube.com/playlist?list=PLQ-uHSnFig5M9fW16o2l35jrfdsxGknNB",
+   "note": "YC's current Startup School lectures. The backbone video resource for Units 1–5"
+  },
+  {
+   "id": "PLQ-uHSnFig5MaafmEhFox7rO-b0RxQth-",
+   "title": "How to Start a Startup (2014 Lectures)",
+   "channel": "Y Combinator",
+   "url": "https://www.youtube.com/playlist?list=PLQ-uHSnFig5MaafmEhFox7rO-b0RxQth-",
+   "note": "How to Start a Startup (Stanford CS183B, 2014), taught by YC partners and famous founders. Full lecture series"
+  },
+  {
+   "id": "PLoROMvodv4rNpMrTeeh-627Lajh6uSUgY",
+   "title": "Startup School: The First 100 Days - Stanford CS183F - Spring 2017",
+   "channel": "Stanford Online",
+   "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rNpMrTeeh-627Lajh6uSUgY",
+   "note": "Stanford CS183F Startup School: The First 100 Days (2017)"
+  },
+  {
+   "id": "PLQ-uHSnFig5OMuEYI4rnNz08BIHxhxdHG",
+   "title": "Startup School 2019",
+   "channel": "Y Combinator",
+   "url": "https://www.youtube.com/playlist?list=PLQ-uHSnFig5OMuEYI4rnNz08BIHxhxdHG",
+   "note": "YC Startup School 2019: classic talks on ideas, users, MVP, KPIs, pitching"
+  },
+  {
+   "id": "PLQ-uHSnFig5NVnJ_cLWM7dLuMQRDeekoX",
+   "title": "Startup School 2018",
+   "channel": "Y Combinator",
+   "url": "https://www.youtube.com/playlist?list=PLQ-uHSnFig5NVnJ_cLWM7dLuMQRDeekoX",
+   "note": "YC Startup School 2018"
+  },
+  {
+   "id": "PLQ-uHSnFig5NPx4adxl97CZb8vU4numwi",
+   "title": "AI Startup School",
+   "channel": "Y Combinator",
+   "url": "https://www.youtube.com/playlist?list=PLQ-uHSnFig5NPx4adxl97CZb8vU4numwi",
+   "note": "YC AI Startup School: building startups with AI"
+  },
+  {
+   "id": "PLoROMvodv4rPE-kcGtKBgYtSMqEJKbESC",
+   "title": "MS&E472 - Entrepreneurial Thought Leaders - Stanford Seminars",
+   "channel": "Stanford Online",
+   "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rPE-kcGtKBgYtSMqEJKbESC",
+   "note": "Stanford Entrepreneurial Thought Leaders (MS&E472): weekly founder talks"
+  },
+  {
+   "id": "PLAwxTw4SYaPnxzSuovATBMrNowGaaEBmW",
+   "title": "How to Build a Startup",
+   "channel": "Udacity",
+   "url": "https://www.youtube.com/playlist?list=PLAwxTw4SYaPnxzSuovATBMrNowGaaEBmW",
+   "note": "Steve Blank's 'How to Build a Startup' (Udacity): customer development in short videos"
+  },
+  {
+   "id": "PLysM940HUUsAutvEcx9JdcejACk-Ia0b9",
+   "title": "Customer Discovery Best Practice | Steve Blank",
+   "channel": "LaunchPad Central",
+   "url": "https://www.youtube.com/playlist?list=PLysM940HUUsAutvEcx9JdcejACk-Ia0b9",
+   "note": "Customer Discovery Best Practice: Steve Blank (LaunchPad Central)"
+  },
+  {
+   "id": "PLxpB5Hi17Tp1QSXJhyJEH1dJlWEct_81q",
+   "title": "2012 Startup Secrets with Michael Skok at the Harvard i-lab",
+   "channel": "Harvard Innovation Labs",
+   "url": "https://www.youtube.com/playlist?list=PLxpB5Hi17Tp1QSXJhyJEH1dJlWEct_81q",
+   "note": "Harvard i-lab Startup Secrets (Michael Skok): go-to-market, hiring, pitching"
+  },
+  {
+   "id": "PLUl4u3cNGP63CLq-GxVm4VSr-0iKAS-07",
+   "title": "MIT 15.390 New Enterprises, Spring 2013",
+   "channel": "MIT OpenCourseWare",
+   "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63CLq-GxVm4VSr-0iKAS-07",
+   "note": "MIT 15.390 New Enterprises (OpenCourseWare)"
+  },
+  {
+   "id": "PLyqSpQzTE6M8EGZbmNUuUM7Vh2GkdbB1R",
+   "title": "Entrepreneurship | IIT Madras",
+   "channel": "NPTEL-NOC IITM",
+   "url": "https://www.youtube.com/playlist?list=PLyqSpQzTE6M8EGZbmNUuUM7Vh2GkdbB1R",
+   "note": "NPTEL Entrepreneurship (IIT Madras): Indian context, free, with certification exam"
+  },
+  {
+   "id": "PLbRMhDVUMngcukfJf-ChqlbjZzthAbRPw",
+   "title": "NOC Jan 2019 : Entrepreneurship Essentials",
+   "channel": "NPTEL IIT Kharagpur",
+   "url": "https://www.youtube.com/playlist?list=PLbRMhDVUMngcukfJf-ChqlbjZzthAbRPw",
+   "note": "NPTEL Entrepreneurship Essentials (IIT Kharagpur)"
+  },
+  {
+   "id": "PLOzRYVm0a65fThlISXRQHzP-CHqZLPcQM",
+   "title": "July 2026 - Foundations of Entrepreneurship",
+   "channel": "NPTEL IIT Bombay",
+   "url": "https://www.youtube.com/playlist?list=PLOzRYVm0a65fThlISXRQHzP-CHqZLPcQM",
+   "note": "NPTEL Foundations of Entrepreneurship (IIT Bombay, July 2026 run)"
+  },
+  {
+   "id": "PLOzRYVm0a65fe9_dKp8AzsmTgbImtX1DR",
+   "title": "Jan 2025 - Business Fundamentals for Entrepreneurs",
+   "channel": "NPTEL IIT Bombay",
+   "url": "https://www.youtube.com/playlist?list=PLOzRYVm0a65fe9_dKp8AzsmTgbImtX1DR",
+   "note": "NPTEL Business Fundamentals for Entrepreneurs (IIT Bombay, Jan 2025 run)"
+  },
+  {
+   "id": "PLyqSpQzTE6M8PuzP1p2hNPXgpbOBhFgja",
+   "title": "Intellectual Property | IIT Madras",
+   "channel": "NPTEL-NOC IITM",
+   "url": "https://www.youtube.com/playlist?list=PLyqSpQzTE6M8PuzP1p2hNPXgpbOBhFgja",
+   "note": "NPTEL Intellectual Property (IIT Madras): for Session 34"
+  }
+ ]
+}

@@ -201,7 +201,7 @@ READER = r"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta na
 <div class="main">
   <div class="topbar"><button id="menu" aria-label="Menu"></button>
     <div class="search"><span id="sic"></span><input id="q" placeholder="Search the whole book, e.g. Hub71, grant, Gujarat, pitch deck" autocomplete="off"><div id="results"></div></div>
-    <a class="tbtn pri" id="dashbtn" href="index.html"></a><button class="tbtn" id="lockbtn" title="Lock this site"></button></div>
+    <a class="tbtn" id="crsbtn" href="16_Course_Plan_5_Credit_45_Sessions.html"></a><a class="tbtn pri" id="dashbtn" href="index.html"></a><button class="tbtn" id="lockbtn" title="Lock this site"></button></div>
   <div class="content" id="main"></div>
 </div></div>
 <script>
@@ -292,7 +292,7 @@ $("#q").oninput=()=>{const q=$("#q").value.toLowerCase().trim(),box=$("#results"
   box.querySelectorAll("[data-i]").forEach(d=>d.onclick=()=>{const h=hits[+d.dataset.i];box.style.display="none";$("#q").value="";go(...h.go.slice(0,3),String(h.go[3]).slice(0,60))});};
 document.addEventListener("click",e=>{if(!e.target.closest(".search"))$("#results").style.display="none"});
 $("#mk").innerHTML=ic("book",22);$("#sic").outerHTML=ic("search",17);$("#menu").innerHTML=ic("menu",20);
-$("#dashbtn").innerHTML=ic("chart",16)+"<span>Dashboard</span>";$("#lockbtn").innerHTML=ic("lock",16)+"<span>Lock</span>";
+$("#dashbtn").innerHTML=ic("chart",16)+"<span>Dashboard</span>";$("#crsbtn").innerHTML=ic("list",16)+"<span>45-session course</span>";$("#lockbtn").innerHTML=ic("lock",16)+"<span>Lock</span>";
 $("#lockbtn").onclick=()=>{try{sessionStorage.removeItem("skips_key")}catch(e){}location.reload()};
 $("#foot").innerHTML=`Built ${esc(D.built)}<br>SKIPS University, Ahmedabad`;
 $("#menu").onclick=()=>{$("#side").classList.add("open");$("#scrim").classList.add("open")};$("#scrim").onclick=closeNav;

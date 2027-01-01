@@ -819,7 +819,9 @@ DELIVERABLES = [("00_Research_Progress_Tracker.xlsx", "Research progress tracker
                 ("12_Final_SKIPS_Entrepreneurship_Proposal.docx", "Final strategic proposal"),
                 ("14_Complete_Research_Sources_and_References.xlsx", "Sources & references"),
                 ("15_SKIPS_Entrepreneurship_Master_Book.html", "Master Book (all chapters, HTML)"),
-                ("15_SKIPS_Entrepreneurship_Master_Book.docx", "Master Book (all chapters, Word)")]
+                ("15_SKIPS_Entrepreneurship_Master_Book.docx", "Master Book (all chapters, Word)"),
+                ("16_Course_Plan_5_Credit_45_Sessions.html", "5-credit course: 45 session plans, labs, assignments, videos (HTML)"),
+                ("16_Course_Plan_5_Credit_45_Sessions.xlsx", "5-credit course: 45 session plans (Excel for faculty)")]
 
 
 def build_13(trk, inst, prg, ptn, eco, src):
@@ -855,6 +857,8 @@ def main():
             build_08(), build_09(), build_10(), build_11(), build_12(), build_14(src)]
     from build_book import build_book
     made += build_book()
+    from build_course import build_course
+    made += build_course()
     made.append(build_13(trk, inst, prg, ptn, eco, src))
     # project brief: static source page, copied fresh so it is never encrypted twice
     brief = ROOT / "_tools" / "brief_source.html"
@@ -862,7 +866,8 @@ def main():
         (ROOT / "00_Project_Brief.html").write_text(brief.read_text(encoding="utf-8"), encoding="utf-8")
     from protect import protect_files
     protect_files([ROOT / f for f in ("index.html", "13_Master_Research_Dashboard.html",
-                                      "15_SKIPS_Entrepreneurship_Master_Book.html", "00_Project_Brief.html")])
+                                      "15_SKIPS_Entrepreneurship_Master_Book.html", "00_Project_Brief.html",
+                                      "16_Course_Plan_5_Credit_45_Sessions.html")])
     for p in made:
         print("built", p.name)
 
