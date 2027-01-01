@@ -70,13 +70,17 @@ const SEC = [
   ["programmes", "🚀", "Startup programmes", D.programmes.length], ["universities", "🎓", "Universities studied", D.institutions.length],
   ["partners", "🌍", "International partners", D.partners.length], ["ecosystem", "📍", "India & Gujarat support", D.ecosystem.length],
   ["courses", "📚", "Courses we propose", 3], ["plan", "🗺️", "Roadmap & money"], ["files", "📁", "Download files", D.deliverables.length],
-  ["sources", "🔗", "Sources", D.sources.length]];
+  ["sources", "🔗", "Sources", D.sources.length], ["how", "ℹ️", "How the project works"]];
+const HASH = {how: "how-the-project-works"};
 const S = {s: "home", f: ""};
 function nav() {
   $("#nav").innerHTML = SEC.map(([k, i, l, c]) => `<button data-s="${k}" class="${S.s === k ? "on" : ""}">${i} ${esc(l)}${c !== undefined ? `<span class="cnt">${c}</span>` : ""}</button>`).join("");
   document.querySelectorAll("nav button").forEach(b => b.onclick = () => { go(b.dataset.s); $("#nav").classList.remove("open"); });
 }
-function go(s, f = "") { S.s = s; S.f = f; nav(); ({home, progress, programmes, universities, partners, ecosystem, courses, plan, files, sources})[s]($("#main")); window.scrollTo(0, 0); }
+function go(s, f = "") { S.s = s; S.f = f; nav(); ({home, progress, programmes, universities, partners, ecosystem, courses, plan, files, sources, how})[s]($("#main"));
+  const h = "#" + (HASH[s] || s); if (location.hash !== h) history.replaceState(null, "", s === "home" ? location.pathname : h); window.scrollTo(0, 0); }
+function fromHash() { const h = decodeURIComponent(location.hash.slice(1)); const k = Object.keys(HASH).find(k => HASH[k] === h) || (SEC.some(x => x[0] === h) ? h : "home"); go(k); }
+window.addEventListener("hashchange", fromHash);
 const head = (icon, t, lead) => `<h1>${icon} ${esc(t)}</h1>${lead ? `<p class="lead">${lead}</p>` : ""}`;
 const count = (a, k) => a.reduce((m, r) => (m[r[k]] = (m[r[k]] || 0) + 1, m), {});
 
@@ -206,6 +210,20 @@ function plan(m) {
     <h2>🎓 Student journey</h2><div class="time">${(D.journey || []).map((j, i) => `<div class="card"><div class="tags"><span class="tag ok">Step ${i + 1}</span></div><h3>${esc(j[0])}</h3><div class="sub">${esc(j[1])}</div><div style="font-size:14px">${esc(j[2])}</div><div style="font-size:13px;color:var(--mute)">Success: ${esc(j[4])}</div></div>`).join("")}</div>`;
 }
 
+function how(m) {
+  const r = (D.update || {}).last || {};
+  m.innerHTML = head("ℹ️", "How the project works", "How the research is collected, checked, turned into these pages and kept up to date.") +
+    `<div class="time">
+      <div class="card"><div class="tags"><span class="tag ok">Step 1</span></div><h3>Research data</h3><div style="font-size:14px">All research lives in <code>_data/*.json</code>: universities, programmes, partners, the India &amp; Gujarat ecosystem, curriculum and plan. Every fact has a source link and a date.</div></div>
+      <div class="card"><div class="tags"><span class="tag ok">Step 2</span></div><h3>Checked, not guessed</h3><div style="font-size:14px">Entries are marked Verified, Partially verified or Outdated. Figures from news sites say “(reported)”. Nothing is filled in from memory, and no partnership is claimed.</div></div>
+      <div class="card"><div class="tags"><span class="tag ok">Step 3</span></div><h3>One build makes everything</h3><div style="font-size:14px"><code>python _tools/build.py</code> rebuilds all 14 Excel/Word deliverables, the Master Book and this dashboard from the data. Nobody edits the generated files by hand.</div></div>
+      <div class="card"><div class="tags"><span class="tag ok">Step 4</span></div><h3>Daily check at 07:00</h3><div style="font-size:14px">A scheduled task runs <code>_tools/daily_update.py</code>: it tests every link, flags records older than 90 days, logs problems for the chapter owner and rebuilds everything.</div></div>
+      <div class="card"><div class="tags"><span class="tag ok">Step 5</span></div><h3>Owners fix and publish</h3><div style="font-size:14px">Each chapter has an owner (Incubation Manager, International Relations, Finance…). They fix flagged records in <code>_data/</code>. The updated files are then pushed to GitHub, and this website updates.</div></div></div>
+    <h2>Latest automatic check</h2>${r.date ? `<div class="tiles"><div class="tile"><b>${esc(r.checked)}</b><span>links checked on ${esc(r.date)}</span></div><div class="tile"><b>${esc(D.update.issues)}</b><span>problems for owners to fix</span></div><div class="tile"><b>${esc(r.stale)}</b><span>records due for re-checking</span></div></div><p class="lead">${esc(r.summary)}</p>` : `<p class="lead">No automatic check has run yet.</p>`}
+    <h2>Who updates what</h2><div class="tw"><table><thead><tr><th>Chapter</th><th>Owner</th><th>How often</th><th>Task</th></tr></thead><tbody>${((D.update || {}).owners || []).map(o => `<tr><td>${esc(o.ch)} · ${esc(o.title)}</td><td>${esc(o.owner_name || o.owner_role)}</td><td>${esc(o.frequency)}</td><td>${esc(o.daily_task)}</td></tr>`).join("")}</tbody></table></div>
+    <h2>What the labels mean</h2><p class="lead">✅ <b>Verified fact</b>: checked on an official source · 🟡 <b>Partially verified</b>: from official pages found by search, with details still to confirm · 💡 <b>Recommendation</b>: our proposal for SKIPS · 🔢 <b>Assumption</b>: a planning number (fees, salaries) to replace with SKIPS actuals.</p>`;
+}
+
 function files(m) {
   m.innerHTML = head("📁", "Download files", "Every deliverable in the project folder. The Master Book holds everything in one place.") +
     `<div class="files">${D.deliverables.map(d => { const ext = d.file.split(".").pop(); return `<a href="${esc(d.file)}" ${ext === "html" ? "" : "download"}><span class="ext ${ext}">${ext.toUpperCase()}</span><span><b>${esc(d.label)}</b><br><small>${esc(d.file)}${d.exists ? "" : " · not built yet"}</small></span></a>`; }).join("")}</div>`;
@@ -233,6 +251,6 @@ $("#q").oninput = () => { const q = $("#q").value.toLowerCase().trim(), box = $(
   box.querySelectorAll("[data-i]").forEach(d => d.onclick = () => { const h = hits[+d.dataset.i]; box.style.display = "none"; go(h.s, String(h.l).slice(0, 60)); }); };
 document.addEventListener("click", e => { if (!e.target.closest(".sbox")) $("#results").style.display = "none"; });
 $("#menu").onclick = () => $("#nav").classList.toggle("open");
-nav(); home($("#main"));
+fromHash();
 </script>
 </body></html>

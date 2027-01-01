@@ -830,11 +830,14 @@ def build_13(trk, inst, prg, ptn, eco, src):
                "ventures": opt("ventures", {"models": []})["models"], "top": opt("analysis", {"top": []})["top"],
                "proj": opt("plan", {"proj": {}})["proj"], "journey": opt("plan", {"journey": []})["journey"], "stages": opt("plan", {"stages": []})["stages"], "ecosystem": eco["records"], "sources": src["records"],
                "roadmap": [{"window": w, "activity": a} for w, a in ROADMAP],
+               "update": {"last": (opt("update_log", {"runs": []})["runs"] or [{}])[-1], "issues": len(opt("update_log", {"open_issues": []})["open_issues"]),
+                          "owners": opt("owners", {"chapters": []})["chapters"]},
                "checklist": [f"{c} — {trk.get('checklist', {}).get(str(i), ['Not met', ''])[0]}: {trk.get('checklist', {}).get(str(i), ['', ''])[1]}".rstrip(": ") for i, c in enumerate(CHECKLIST, 1)], "deliverables": [{"file": f, "label": l, "exists": (ROOT / f).exists()} for f, l in DELIVERABLES]}
     tpl = (ROOT / "_tools" / "dashboard_template.html").read_text(encoding="utf-8")
     data = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
     out = ROOT / "13_Master_Research_Dashboard.html"
     out.write_text(tpl.replace("/*__DATA__*/null", data), encoding="utf-8")
+    (ROOT / "index.html").write_text(tpl.replace("/*__DATA__*/null", data), encoding="utf-8")  # GitHub Pages entry page
     return out
 
 
