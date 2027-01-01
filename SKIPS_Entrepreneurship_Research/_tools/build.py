@@ -834,6 +834,8 @@ def build_13(trk, inst, prg, ptn, eco, src):
                           "owners": opt("owners", {"chapters": []})["chapters"]},
                "checklist": [f"{c} — {trk.get('checklist', {}).get(str(i), ['Not met', ''])[0]}: {trk.get('checklist', {}).get(str(i), ['', ''])[1]}".rstrip(": ") for i, c in enumerate(CHECKLIST, 1)], "deliverables": [{"file": f, "label": l, "exists": (ROOT / f).exists()} for f, l in DELIVERABLES]}
     tpl = (ROOT / "_tools" / "dashboard_template.html").read_text(encoding="utf-8")
+    tpl = tpl.replace("/*__CSS__*/", (ROOT / "_tools" / "ui_base.css").read_text(encoding="utf-8"))
+    tpl = tpl.replace("/*__ICONS__*/", (ROOT / "_tools" / "ui_icons.js").read_text(encoding="utf-8"))
     data = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
     out = ROOT / "13_Master_Research_Dashboard.html"
     out.write_text(tpl.replace("/*__DATA__*/null", data), encoding="utf-8")
@@ -854,6 +856,13 @@ def main():
     from build_book import build_book
     made += build_book()
     made.append(build_13(trk, inst, prg, ptn, eco, src))
+    # project brief: static source page, copied fresh so it is never encrypted twice
+    brief = ROOT / "_tools" / "brief_source.html"
+    if brief.exists():
+        (ROOT / "00_Project_Brief.html").write_text(brief.read_text(encoding="utf-8"), encoding="utf-8")
+    from protect import protect_files
+    protect_files([ROOT / f for f in ("index.html", "13_Master_Research_Dashboard.html",
+                                      "15_SKIPS_Entrepreneurship_Master_Book.html", "00_Project_Brief.html")])
     for p in made:
         print("built", p.name)
 

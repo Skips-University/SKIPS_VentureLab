@@ -1,0 +1,5 @@
+# local site password for the HTML lock – never commit
+SKIPS_Entrepreneurship_Research/_tools/.site_password
+# unencrypted source of the project brief page – kept local so the lock is not bypassed
+SKIPS_Entrepreneurship_Research/_tools/brief_source.html
+__pycache__/

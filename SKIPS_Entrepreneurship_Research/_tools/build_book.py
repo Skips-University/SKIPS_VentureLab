@@ -114,15 +114,15 @@ def collect():
 E = lambda s: html.escape(str(s))
 
 GROUPS = [  # key, nav label, icon, chapters (by no) shown as parts
-    ("programmes", "Startup programmes", "🚀", ["3"]),
-    ("universities", "Universities we studied", "🎓", ["2"]),
-    ("partners", "International partners", "🌍", ["4"]),
-    ("ecosystem", "India & Gujarat support", "📍", ["5"]),
-    ("curriculum", "Courses we propose", "📚", ["6", "7", "8", "9", "10"]),
-    ("plan", "Incubation, money & roadmap", "🗺️", ["11", "12"]),
-    ("proposal", "Full proposal (text)", "📄", []),
-    ("sources", "Sources", "🔗", ["13"]),
-    ("updates", "Updates & owners", "🔄", ["1"]),
+    ("programmes", "Startup programmes", "rocket", ["3"]),
+    ("universities", "Universities we studied", "cap", ["2"]),
+    ("partners", "International partners", "globe", ["4"]),
+    ("ecosystem", "India & Gujarat support", "pin", ["5"]),
+    ("curriculum", "Courses we propose", "book", ["6", "7", "8", "9", "10"]),
+    ("plan", "Incubation, money & roadmap", "map", ["11", "12"]),
+    ("proposal", "Full proposal (text)", "file", []),
+    ("sources", "Sources", "link", ["13"]),
+    ("updates", "Updates & owners", "refresh", ["1"]),
 ]
 PART_LABEL = {"3": "Programmes", "2": "Universities", "4": "Partners", "5": "Ecosystem", "6": "Programme A · 12 weeks",
               "7": "Programme B · 24 weeks", "8": "Programme C · 3 trimesters", "9": "Session plans", "10": "Assessment",
@@ -176,7 +176,8 @@ def build_html(owners, chapters, prop, log):
     payload = {"built": TODAY, "groups": groups, "programmes": [{k: r.get(k, "") for k in keep} for r in prg],
                "proposal": prop, "runs": log.get("runs", [])[-1:], "issues": len(log.get("open_issues", []))}
     data = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
-    doc = READER.replace("/*DATA*/null", data)
+    doc = (READER.replace("/*__CSS__*/", (ROOT / "_tools" / "ui_base.css").read_text(encoding="utf-8"))
+           .replace("/*__ICONS__*/", (ROOT / "_tools" / "ui_icons.js").read_text(encoding="utf-8")).replace("/*DATA*/null", data))
     path = ROOT / f"{OUT}.html"
     path.write_text(doc, encoding="utf-8")
     return path
@@ -185,73 +186,50 @@ def build_html(owners, chapters, prop, log):
 READER = r"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SKIPS Entrepreneurship – Master Book</title>
 <style>
-:root{--ink:#1c2230;--mute:#667085;--line:#e4e7ee;--bg:#f5f6f9;--card:#fff;--brand:#1f3a68;--acc:#e8891c;--soft:#eef2f8}
-*{box-sizing:border-box}body{margin:0;font:16px/1.6 "Segoe UI",system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg)}
-a{color:var(--brand)}button{font:inherit;cursor:pointer}
-header{position:sticky;top:0;z-index:20;background:var(--brand);color:#fff;display:flex;align-items:center;gap:16px;padding:10px 20px}
-header .logo{font-weight:700;font-size:17px;white-space:nowrap;cursor:pointer}header .logo small{display:block;font-weight:400;opacity:.75;font-size:12px}
-.sbox{flex:1;max-width:560px;position:relative}.sbox input{width:100%;padding:10px 14px;border-radius:10px;border:0;font-size:15px}
-#results{position:absolute;top:46px;left:0;right:0;background:#fff;color:var(--ink);border-radius:10px;box-shadow:0 10px 30px #0003;max-height:70vh;overflow:auto;display:none}
-#results div{padding:9px 14px;border-bottom:1px solid var(--line);cursor:pointer}#results div:hover{background:var(--soft)}#results small{color:var(--mute);display:block}
-.layout{display:flex}
-nav{width:250px;flex:none;padding:18px 12px;position:sticky;top:60px;height:calc(100vh - 60px);overflow:auto;background:#fff;border-right:1px solid var(--line)}
-nav button{display:flex;gap:10px;align-items:center;width:100%;text-align:left;border:0;background:none;padding:10px 12px;border-radius:10px;font-size:15px;color:var(--ink)}
-nav button:hover{background:var(--soft)}nav button.on{background:var(--brand);color:#fff}nav .cnt{margin-left:auto;font-size:12px;opacity:.7}
-main{flex:1;min-width:0;padding:26px 34px 80px;max-width:1250px}
-h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:26px 0 8px}.lead{color:var(--mute);margin:0 0 18px}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.pills button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:14px}
-.pills button.on{background:var(--acc);border-color:var(--acc);color:#fff}.pills.parts button.on{background:var(--brand);border-color:var(--brand)}
-.note{background:#fff8ec;border-left:4px solid var(--acc);padding:8px 12px;border-radius:6px;font-size:14px;color:#5b4a2e;margin:8px 0 14px}
-.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0 14px}.tools input,.tools select{padding:9px 12px;border:1px solid var(--line);border-radius:10px;font-size:14px;background:#fff}
-.tools input{flex:1;min-width:220px}.tools input[type=checkbox]{flex:none;min-width:0;width:18px;height:18px}.tools label{display:flex;gap:8px;align-items:center;white-space:nowrap;font-size:14px}.count{color:var(--mute);font-size:14px}
-.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:12px}table{border-collapse:collapse;width:100%;font-size:14px}
-th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}th{background:var(--soft);font-weight:600;white-space:nowrap}
-tr:last-child td{border-bottom:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
-.card h3{margin:0;font-size:17px}.card .sub{color:var(--mute);font-size:13.5px}
-.tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font-size:12px;background:var(--soft);color:var(--brand);padding:2px 9px;border-radius:999px}.tag.a{background:#e6f6ec;color:#17713a}
-.kv{display:grid;grid-template-columns:118px 1fr;gap:4px 10px;font-size:14px;margin:0}.kv dt{color:var(--mute)}.kv dd{margin:0}
-.btns{display:flex;gap:8px;margin-top:auto;padding-top:6px;flex-wrap:wrap}.btn{display:inline-block;padding:7px 14px;border-radius:9px;background:var(--brand);color:#fff;text-decoration:none;font-size:14px}
-.btn.o{background:#fff;color:var(--brand);border:1px solid var(--brand)}details.more summary{cursor:pointer;color:var(--brand);font-size:14px}
-details.more .kv{margin-top:8px}
-.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin:18px 0}
-.tile{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;text-align:left}.tile:hover{border-color:var(--brand)}
-.tile b{display:block;font-size:30px;color:var(--brand)}.tile span{color:var(--mute);font-size:14px}
-.steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
-.legend span{display:inline-block;margin-right:14px;font-size:14px}.hl{background:#fff1a8}
-.prop h3{margin:22px 0 6px;font-size:17px}.prop li{margin:4px 0}.empty{color:var(--mute);padding:20px;background:#fff;border-radius:12px;border:1px dashed var(--line)}
-#menu{display:none;background:none;border:0;color:#fff;font-size:22px}
-@media(max-width:860px){#menu{display:block}nav{position:fixed;left:0;top:60px;z-index:15;transform:translateX(-100%);transition:.2s;box-shadow:0 0 30px #0003}nav.open{transform:none}main{padding:18px}.grid{grid-template-columns:1fr}}
-@media print{header,nav,.tools,.pills{display:none}main{padding:0}}
+/*__CSS__*/
+.steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.hero{background:linear-gradient(120deg,var(--navy),#24467f);color:#fff;border-radius:16px;padding:24px 26px;margin-bottom:18px;display:flex;gap:20px;align-items:center}
+.hero h1{margin:0;font-size:23px}.hero p{margin:6px 0 0;color:#c9d5ec;max-width:820px}.hero .mark{width:54px;height:54px;border-radius:14px}
+.prop{background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px 26px 20px;box-shadow:var(--shadow)}.prop h3{margin:24px 0 6px;font-size:16.5px;color:var(--brand)}.prop li{margin:5px 0}
+.legend{display:flex;flex-wrap:wrap;gap:10px}
 </style></head><body>
-<header><button id="menu" aria-label="Menu">☰</button><div class="logo" onclick="go('start')">SKIPS Entrepreneurship · Master Book<small>SKIPS University, Ahmedabad</small></div>
-<div class="sbox"><input id="q" placeholder="🔍 Search everything – e.g. Hub71, grant, Gujarat, pitch deck" autocomplete="off"><div id="results"></div></div></header>
-<div class="layout"><nav id="nav"></nav><main id="main"></main></div>
+<div class="app">
+<aside class="side" id="side">
+  <div class="brand" onclick="go('start')"><div class="mark" id="mk"></div><div><b>SKIPS Entrepreneurship</b><small>Master Book</small></div></div>
+  <nav id="nav"></nav><div class="foot" id="foot"></div>
+</aside><div class="scrim" id="scrim"></div>
+<div class="main">
+  <div class="topbar"><button id="menu" aria-label="Menu"></button>
+    <div class="search"><span id="sic"></span><input id="q" placeholder="Search the whole book, e.g. Hub71, grant, Gujarat, pitch deck" autocomplete="off"><div id="results"></div></div>
+    <a class="tbtn pri" id="dashbtn" href="index.html"></a><button class="tbtn" id="lockbtn" title="Lock this site"></button></div>
+  <div class="content" id="main"></div>
+</div></div>
 <script>
+/*__ICONS__*/
 const D=/*DATA*/null;
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const isUrl=v=>/^https?:\/\//.test(v||"");
-const dom=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return u}};
-const val=v=>isUrl(v)?`<a href="${esc(v)}" target="_blank" rel="noopener">${esc(dom(v))} ↗</a>`:esc(v);
+const isUrl=v=>/^https?:\/\//.test(v||""), dom=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return u}};
+const val=v=>isUrl(v)?`<a href="${esc(v)}" target="_blank" rel="noopener">${esc(dom(v))} ${ic("ext",13)}</a>`:esc(v);
 const S={g:"start",p:0,s:0,f:""};
-const count=g=>g.n;
-
-function nav(){ $("#nav").innerHTML=`<button data-g="start" class="${S.g==="start"?"on":""}">🏠 Start here</button>`+
-  D.groups.map(g=>`<button data-g="${g.key}" class="${S.g===g.key?"on":""}">${g.icon} ${esc(g.label)}${g.key==="proposal"?"":`<span class="cnt">${count(g)}</span>`}</button>`).join("");
-  document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{go(b.dataset.g);$("#nav").classList.remove("open")});}
+const head=(icon,t,lead)=>`<div class="phead"><div class="chip">${ic(icon,22)}</div><div><h1>${esc(t)}</h1>${lead?`<p>${lead}</p>`:""}</div></div>`;
+const sec=(icon,t)=>`<h2 class="sec">${ic(icon,19)} ${t}</h2>`;
+const fbox=(id,ph)=>`<div class="fbox">${ic("filter",16)}<input type="text" id="${id}" placeholder="${ph}" value="${esc(S.f)}"></div>`;
+function nav(){ $("#nav").innerHTML=`<div class="navlabel">Book</div><button data-g="start" class="${S.g==="start"?"on":""}">${ic("home",18)}<span>Start here</span></button>`+
+  D.groups.map((g,i)=>(i===0?`<div class="navlabel">Research</div>`:i===4?`<div class="navlabel">Plan</div>`:i===7?`<div class="navlabel">Reference</div>`:"")+
+   `<button data-g="${g.key}" class="${S.g===g.key?"on":""}">${ic(g.icon,18)}<span>${esc(g.label)}</span>${g.key==="proposal"?"":`<span class="cnt">${g.n}</span>`}</button>`).join("");
+  document.querySelectorAll("#nav button").forEach(b=>b.onclick=()=>{go(b.dataset.g);closeNav()});}
+const closeNav=()=>{$("#side").classList.remove("open");$("#scrim").classList.remove("open")};
 function go(g,p=0,s=0,f=""){Object.assign(S,{g,p,s,f});nav();render();window.scrollTo(0,0);}
 
 function render(){const m=$("#main");
   if(S.g==="start")return start(m);
   const g=D.groups.find(x=>x.key===S.g);
   if(g.key==="proposal")return proposal(m);
-  let h=`<h1>${g.icon} ${esc(g.label)}</h1>`;
-  if(g.key==="programmes")h+=`<p class="lead">Every programme with its website, what it gives, what it invests in, who can apply and its track record.</p>`;
-  const tabs=[];if(g.key==="programmes")tabs.push({label:"All programmes",cards:true});
+  let h=head(g.icon,g.label,g.key==="programmes"?"Every programme with its website, what it gives, what it invests in, who can apply and its track record.":"");
+  const tabs=[];if(g.key==="programmes")tabs.push({name:"All programmes",cards:true});
   if(g.parts.length>1)h+=`<div class="pills parts">${g.parts.map((p,i)=>`<button data-p="${i}" class="${i===S.p?"on":""}">${esc(p.label)}</button>`).join("")}</div>`;
   const part=g.parts[S.p]||{sheets:[]};const sheets=[...tabs,...part.sheets];
-  if(sheets.length>1)h+=`<div class="pills">${sheets.map((s,i)=>`<button data-s="${i}" class="${i===S.s?"on":""}">${esc(s.name||s.label)}</button>`).join("")}</div>`;
+  if(sheets.length>1)h+=`<div class="pills">${sheets.map((s,i)=>`<button data-s="${i}" class="${i===S.s?"on":""}">${esc(s.name)}</button>`).join("")}</div>`;
   const sh=sheets[S.s]||sheets[0];
   m.innerHTML=h+`<div id="body"></div>`;
   m.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>go(S.g,+b.dataset.p,0));
@@ -259,42 +237,41 @@ function render(){const m=$("#main");
   if(!sh)return $("#body").innerHTML=`<div class="empty">Nothing here yet.</div>`;
   sh.cards?programmes($("#body")):sheet($("#body"),sh);}
 
-function start(m){const t=D.groups.filter(g=>g.key!=="proposal");const r=D.runs[0]||{};
-  m.innerHTML=`<h1>Welcome 👋</h1><p class="lead">Everything researched for setting up the <b>SKIPS School of Entrepreneurship & Venture Creation</b>, in one place. Updated automatically every morning (last built ${esc(D.built)}).</p>
-  <div class="tiles">${t.map(g=>`<button class="tile" data-g="${g.key}"><b>${count(g).toLocaleString()}</b><span>${esc(g.unit)}</span><br><span><b style="display:inline;font-size:14px;color:var(--ink)">${g.icon} ${esc(g.label)}</b></span></button>`).join("")}</div>
-  <h2>Where should I start?</h2><div class="steps">
-   <div class="step"><b>🎓 Student or founder</b><p>Open <a href="#" data-go="programmes">Startup programmes</a> and tick <i>“Students can apply directly”</i>. Each card shows the website and an Apply button.</p></div>
-   <div class="step"><b>👩‍🏫 Faculty</b><p>Open <a href="#" data-go="curriculum">Courses we propose</a>. Pick Programme A, B or C, then the weekly plan, session plans or assessment.</p></div>
-   <div class="step"><b>🏛️ Director / management</b><p>Read the <a href="#" data-go="proposal">Full proposal</a>, then <a href="#" data-go="plan">Incubation, money & roadmap</a>.</p></div>
-   <div class="step"><b>🔄 Chapter owner</b><p>Open <a href="#" data-go="updates">Updates & owners</a>, which lists ${D.issues} problems found by the daily check, with the owner of each.</p></div></div>
-  <h2>How to read the information</h2><p class="legend"><span>✅ <b>Fact</b>: comes with a source link and date</span><span>💡 <b>Recommendation</b>: our proposal for SKIPS</span><span>🔢 <b>Assumption</b>: a planning number to replace with SKIPS actuals</span></p>
-  <p class="lead">“(reported)” means the figure comes from news or a directory, not the official site, so check the website before acting. No partnership with any organisation is claimed.</p>`;
+function start(m){const t=D.groups.filter(g=>g.key!=="proposal");
+  m.innerHTML=`<div class="hero"><div class="mark">${ic("book",28)}</div><div><h1>SKIPS School of Entrepreneurship &amp; Venture Creation: Master Book</h1><p>Everything researched for the new school, in one place. Updated automatically every morning (last built ${esc(D.built)}).</p></div></div>
+  <div class="tiles">${t.map(g=>`<button class="tile click" data-g="${g.key}"><div class="tico">${ic(g.icon,19)}</div><b>${g.n.toLocaleString()}</b><span class="t">${esc(g.label)}</span><span>${esc(g.unit)}</span></button>`).join("")}</div>
+  ${sec("compass","Where should I start?")}<div class="steps">
+   <div class="card"><h3>${ic("cap",17)} Student or founder</h3><div>Open <a href="#" data-go="programmes">Startup programmes</a> and tick <i>Students can apply directly</i>. Every card has a Website and an Apply button.</div></div>
+   <div class="card"><h3>${ic("users",17)} Faculty</h3><div>Open <a href="#" data-go="curriculum">Courses we propose</a>. Pick Programme A, B or C, then the weekly plan, session plans or assessment.</div></div>
+   <div class="card"><h3>${ic("building",17)} Director / management</h3><div>Read the <a href="#" data-go="proposal">Full proposal</a>, then <a href="#" data-go="plan">Incubation, money &amp; roadmap</a>.</div></div>
+   <div class="card"><h3>${ic("refresh",17)} Chapter owner</h3><div>Open <a href="#" data-go="updates">Updates &amp; owners</a> for the ${D.issues} problems found by the daily check, each with its owner.</div></div></div>
+  ${sec("shield","How to read the information")}<div class="legend"><span class="tag ok">Fact: has a source link and date</span><span class="tag">Recommendation: our proposal for SKIPS</span><span class="tag acc">Assumption: a planning number to replace with SKIPS actuals</span><span class="tag warn">(reported): from news or a directory, so check the website</span></div>`;
   m.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>go(b.dataset.g));
   m.querySelectorAll("[data-go]").forEach(a=>a.onclick=e=>{e.preventDefault();go(a.dataset.go)});}
 
-function proposal(m){m.innerHTML=`<h1>📄 Full proposal</h1><p class="lead">The strategic proposal, section by section (same text as deliverable 12).</p>
-  <div class="pills">${Object.keys(D.proposal).map((k,i)=>`<button data-j="${i}">${i+1}. ${esc(k)}</button>`).join("")}</div>
-  <div class="prop card">${Object.entries(D.proposal).map(([k,v],i)=>`<h3 id="pp${i}">${i+1}. ${esc(k)}</h3><ul>${v.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`).join("")}</div>`;
+function proposal(m){m.innerHTML=head("file","Full proposal","The strategic proposal, section by section (the same text as deliverable 12).")+
+  `<div class="pills">${Object.keys(D.proposal).map((k,i)=>`<button data-j="${i}">${i+1}. ${esc(k)}</button>`).join("")}</div>
+  <div class="prop">${Object.entries(D.proposal).map(([k,v],i)=>`<h3 id="pp${i}">${i+1}. ${esc(k)}</h3><ul>${v.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`).join("")}</div>`;
   m.querySelectorAll("[data-j]").forEach(b=>b.onclick=()=>document.getElementById("pp"+b.dataset.j).scrollIntoView({behavior:"smooth",block:"start"}));}
 
 const LBL={gives:"What they give",invests_in:"Invests in",stage:"Stage",founder_elig:"Who can apply",portfolio:"Track record"};
 const MORE={equity:"Equity",funding:"Funding",duration:"Duration",deadline:"Deadline",fees:"Fees",format:"Format",student_elig:"Students",app_reqs:"What to submit",selection:"Selection",curriculum:"Activities",mentorship:"Mentorship",alumni:"Alumni",indian:"Indian students eligible",skips_path:"How SKIPS students use it",status:"Status",research_date:"Researched",id:"ID"};
-function programmes(el){const P=D.programmes;const opts=(k)=>[...new Set(P.map(r=>r[k]).filter(Boolean))].sort();
-  el.innerHTML=`<div class="tools"><input id="pf" placeholder="Filter programmes…" value="${esc(S.f)}"><select id="pr"><option value="">All regions</option>${opts("region").map(o=>`<option>${esc(o)}</option>`).join("")}</select>
+function programmes(el){const P=D.programmes;const opts=k=>[...new Set(P.map(r=>r[k]).filter(Boolean))].sort();
+  el.innerHTML=`<div class="tools">${fbox("pf","Filter programmes…")}<select id="pr"><option value="">All regions</option>${opts("region").map(o=>`<option>${esc(o)}</option>`).join("")}</select>
   <select id="pc"><option value="">All types</option>${opts("category").map(o=>`<option>${esc(o)}</option>`).join("")}</select>
   <label><input type="checkbox" id="pa"> Students can apply directly</label><span class="count" id="pn"></span></div><div class="grid" id="pg"></div>`;
   const draw=()=>{const f=$("#pf").value.toLowerCase(),r=$("#pr").value,c=$("#pc").value,a=$("#pa").checked;
    const L=P.filter(x=>(!r||x.region===r)&&(!c||x.category===c)&&(!a||/\bA\b/.test(x.classification))&&(!f||Object.values(x).join(" ").toLowerCase().includes(f)));
    $("#pn").textContent=`${L.length} of ${P.length}`;
-   $("#pg").innerHTML=L.map(x=>`<div class="card"><h3>${esc(x.name)}</h3><div class="sub">${esc(x.organisation)} · ${esc([x.city,x.country].filter(Boolean).join(", "))}</div>
-    <div class="tags"><span class="tag">${esc(x.region)}</span><span class="tag">${esc(x.category)}</span>${/\bA\b/.test(x.classification)?'<span class="tag a">Students apply directly</span>':""}</div>
+   $("#pg").innerHTML=L.map(x=>`<div class="card"><h3>${esc(x.name)}</h3><div class="sub">${ic("building",14)} ${esc(x.organisation)}</div><div class="sub">${ic("pin",14)} ${esc([x.city,x.country].filter(Boolean).join(", "))}</div>
+    <div class="tags"><span class="tag">${esc(x.region)}</span><span class="tag">${esc(x.category)}</span>${/\bA\b/.test(x.classification)?`<span class="tag ok">${ic("cap",12)} Students apply directly</span>`:""}</div>
     <dl class="kv">${Object.entries(LBL).map(([k,l])=>`<dt>${l}</dt><dd>${esc(x[k]||"Not published")}</dd>`).join("")}</dl>
     <details class="more"><summary>More details</summary><dl class="kv">${Object.entries(MORE).filter(([k])=>x[k]).map(([k,l])=>`<dt>${l}</dt><dd>${val(x[k])}</dd>`).join("")}</dl></details>
-    <div class="btns">${x.website?`<a class="btn" href="${esc(x.website)}" target="_blank" rel="noopener">🌐 Website</a>`:""}${x.app_url?`<a class="btn o" href="${esc(x.app_url)}" target="_blank" rel="noopener">Apply ↗</a>`:""}</div></div>`).join("")||`<div class="empty">No programme matches.</div>`;};
+    <div class="btns">${x.website?`<a class="btn" href="${esc(x.website)}" target="_blank" rel="noopener">${ic("globe",15)} Website</a>`:""}${x.app_url?`<a class="btn o" href="${esc(x.app_url)}" target="_blank" rel="noopener">Apply ${ic("ext",14)}</a>`:""}</div></div>`).join("")||`<div class="empty">No programme matches.</div>`;};
   ["pf","pr","pc","pa"].forEach(i=>$("#"+i).oninput=draw);draw();}
 
 function sheet(el,sh){const wide=sh.hdr.length>7;
-  el.innerHTML=(sh.note?`<div class="note">${esc(sh.note)}</div>`:"")+`<div class="tools"><input id="sf" placeholder="Filter this list…" value="${esc(S.f)}"><span class="count" id="sn"></span></div><div id="sb"></div>`;
+  el.innerHTML=(sh.note?`<div class="note">${ic("info",17)}<div>${esc(sh.note)}</div></div>`:"")+`<div class="tools">${fbox("sf","Filter this list…")}<span class="count" id="sn"></span></div><div id="sb"></div>`;
   const draw=()=>{const f=$("#sf").value.toLowerCase();const R=sh.rows.filter(r=>!f||r.join(" ").toLowerCase().includes(f));
    $("#sn").textContent=`${R.length} of ${sh.rows.length}`;
    if(!sh.rows.length){$("#sb").innerHTML=`<div class="empty">No entries yet.</div>`;return}
@@ -302,20 +279,23 @@ function sheet(el,sh){const wide=sh.hdr.length>7;
    $("#sb").innerHTML=`<div class="grid">${R.map(r=>{const F=sh.hdr.map((h,i)=>[h,r[i]]).filter(([h,v])=>v&&!/^(ID|#|Rank|Resource ID)$/.test(h)&&!/^[A-Z]{3}-\d+$/.test(v));
      const title=F[0]?.[1]||"Record";const PL=/^(Country|City|Region|State)$/;const place=F.filter(([h])=>PL.test(h)).map(([,v])=>v);
      const rest=F.slice(1).filter(([h])=>!PL.test(h));const top=rest.slice(0,5),more=rest.slice(5);
-     return `<div class="card"><h3>${esc(title)}</h3>${place.length?`<div class="sub">📍 ${esc([...new Set(place)].join(" · "))}</div>`:""}<dl class="kv">${top.map(([h,v])=>`<dt>${esc(h)}</dt><dd>${val(v)}</dd>`).join("")}</dl>
+     return `<div class="card"><h3>${esc(title)}</h3>${place.length?`<div class="sub">${ic("pin",14)} ${esc([...new Set(place)].join(" · "))}</div>`:""}<dl class="kv">${top.map(([h,v])=>`<dt>${esc(h)}</dt><dd>${val(v)}</dd>`).join("")}</dl>
       ${more.length?`<details class="more"><summary>More details (${more.length})</summary><dl class="kv">${more.map(([h,v])=>`<dt>${esc(h)}</dt><dd>${val(v)}</dd>`).join("")}</dl></details>`:""}</div>`}).join("")}</div>`;};
   $("#sf").oninput=draw;draw();}
 
-// global search across every list
 const IDX=[];D.programmes.forEach(x=>IDX.push({t:Object.values(x).join(" ").toLowerCase(),l:x.name,w:"Startup programmes",go:["programmes",0,0,x.name]}));
 D.groups.forEach(g=>g.parts.forEach((p,pi)=>p.sheets.forEach((s,si)=>s.rows.forEach(r=>{const off=g.key==="programmes"?1:0;
   const lab=r.find(v=>v&&!/^[A-Z]{3}-\d+$/.test(v)&&!/^\d+$/.test(v))||r[0];IDX.push({t:r.join(" ").toLowerCase(),l:lab,w:`${g.label} › ${g.parts.length>1?p.label+" › ":""}${s.name}`,go:[g.key,pi,si+off,lab]})}))));
 $("#q").oninput=()=>{const q=$("#q").value.toLowerCase().trim(),box=$("#results");if(q.length<2){box.style.display="none";return}
   const hits=IDX.filter(x=>x.t.includes(q)).slice(0,40);
   box.innerHTML=hits.length?hits.map((h,i)=>`<div data-i="${i}">${esc(String(h.l).slice(0,90))}<small>${esc(h.w)}</small></div>`).join(""):`<div>No results</div>`;box.style.display="block";
-  box.querySelectorAll("[data-i]").forEach(d=>d.onclick=()=>{const h=hits[+d.dataset.i];box.style.display="none";go(...h.go.slice(0,3),String(h.go[3]).slice(0,60))});};
-document.addEventListener("click",e=>{if(!e.target.closest(".sbox"))$("#results").style.display="none"});
-$("#menu").onclick=()=>$("#nav").classList.toggle("open");
+  box.querySelectorAll("[data-i]").forEach(d=>d.onclick=()=>{const h=hits[+d.dataset.i];box.style.display="none";$("#q").value="";go(...h.go.slice(0,3),String(h.go[3]).slice(0,60))});};
+document.addEventListener("click",e=>{if(!e.target.closest(".search"))$("#results").style.display="none"});
+$("#mk").innerHTML=ic("book",22);$("#sic").outerHTML=ic("search",17);$("#menu").innerHTML=ic("menu",20);
+$("#dashbtn").innerHTML=ic("chart",16)+"<span>Dashboard</span>";$("#lockbtn").innerHTML=ic("lock",16)+"<span>Lock</span>";
+$("#lockbtn").onclick=()=>{try{sessionStorage.removeItem("skips_key")}catch(e){}location.reload()};
+$("#foot").innerHTML=`Built ${esc(D.built)}<br>SKIPS University, Ahmedabad`;
+$("#menu").onclick=()=>{$("#side").classList.add("open");$("#scrim").classList.add("open")};$("#scrim").onclick=closeNav;
 nav();render();
 </script></body></html>"""
 
